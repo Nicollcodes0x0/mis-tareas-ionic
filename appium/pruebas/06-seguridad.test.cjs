@@ -3,7 +3,7 @@
  * datos cifrados en el almacenamiento real de Android, copias de seguridad desactivadas,
  * inyección de código y acceso a páginas privadas sin sesión.
  */
-const { abrirApp, cerrar, crearCuenta, esperar, esperarUrl, escribirTarea, guardarTarea, registrarUbicacion, shell, tocar } = require('../ayudantes.cjs');
+const { abrirApp, capturar, cerrar, crearCuenta, esperar, esperarUrl, escribirTarea, guardarTarea, registrarUbicacion, shell, tocar } = require('../ayudantes.cjs');
 const { PAQUETE } = require('../configuracion.cjs');
 
 describe('Seguridad de la app en el emulador', () => {
@@ -35,7 +35,10 @@ describe('Seguridad de la app en el emulador', () => {
   test('un título con código HTML se muestra como texto y no se ejecuta', async () => {
     await escribirTarea(driver, '<img src=x onerror="document.title=\'hackeado\'">Pan');
     await guardarTarea(driver);
-    await driver.waitUntil(async () => (await driver.$('app-home ion-item.tarea').getText()).includes('Pan'));
+    await driver.waitUntil(async () =>
+      driver.execute(() => [...document.querySelectorAll('app-home ion-item.tarea')].some(t => t.textContent.includes('Pan'))),
+    );
+    await capturar(driver, '12-codigo-malicioso-como-texto');
     expect(await driver.getTitle()).not.toBe('hackeado');
     expect(await driver.$$('app-home ion-item.tarea img[src="x"]').length).toBe(0);
   });

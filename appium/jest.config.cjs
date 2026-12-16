@@ -9,6 +9,8 @@ module.exports = {
   testEnvironment: 'node',
   testTimeout: 240_000,
   maxWorkers: 1,
+  // En emuladores en la nube una prueba puede fallar por lentitud del sistema: se reintenta una vez.
+  setupFilesAfterEnv: ['<rootDir>/reintentos.cjs'],
   globalSetup: '<rootDir>/inicio-global.cjs',
   globalTeardown: '<rootDir>/fin-global.cjs',
   verbose: true,

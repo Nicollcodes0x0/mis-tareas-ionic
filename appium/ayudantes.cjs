@@ -40,6 +40,8 @@ async function abrirApp({ limpiar = true, esperarApp = true } = {}) {
     port: PUERTO_APPIUM,
     path: '/',
     logLevel: 'error',
+    // Varios elementos pueden coincidir (por ejemplo, la lista de tareas): se usa el primero.
+    strictSelectors: false,
     connectionRetryTimeout: 240_000,
     capabilities: {
       platformName: 'Android',
@@ -131,22 +133,39 @@ async function responderAlerta(driver, texto, timeout = 15_000) {
 }
 
 /**
+ * Cierra los avisos del sistema que a veces aparecen en emuladores lentos
+ * ("X no responde"): se elige "Esperar" para que no tapen la app.
+ */
+async function cerrarDialogosSistema(driver) {
+  const esperarBoton = await driver.$('//*[@resource-id="android:id/aerr_wait"]');
+  if (await esperarBoton.isExisting().catch(() => false)) {
+    await esperarBoton.click().catch(() => undefined);
+    return true;
+  }
+  return false;
+}
+
+/**
  * Responde el diálogo de permisos de Android (es nativo, no está en el WebView).
  * Devuelve false si el diálogo no apareció.
  */
 async function responderPermiso(driver, respuesta = 'permitir', timeout = 15_000) {
   await irANativo(driver);
-  const patron =
+  const xpath =
     respuesta === 'permitir'
-      ? '.*:id/permission_allow_(foreground_only_)?button'
-      : '.*:id/permission_deny(_and_dont_ask_again)?_button';
-  const boton = await driver.$(`android=new UiSelector().resourceIdMatches("${patron}")`);
-  let aparecio = true;
-  try {
-    await boton.waitForDisplayed({ timeout });
-    await boton.click();
-  } catch {
-    aparecio = false;
+      ? '//*[contains(@resource-id,"permission_allow_foreground_only_button") or contains(@resource-id,"permission_allow_button")]'
+      : '//*[contains(@resource-id,"permission_deny_button") or contains(@resource-id,"permission_deny_and_dont_ask_again_button")]';
+  let aparecio = false;
+  const limite = Date.now() + timeout;
+  while (Date.now() < limite) {
+    await cerrarDialogosSistema(driver);
+    const boton = await driver.$(xpath);
+    if (await boton.isDisplayed().catch(() => false)) {
+      await boton.click();
+      aparecio = true;
+      break;
+    }
+    await new Promise(r => setTimeout(r, 700));
   }
   await irAWeb(driver);
   return aparecio;
@@ -213,6 +232,7 @@ module.exports = {
   avisos,
   capturar,
   cerrar,
+  cerrarDialogosSistema,
   correoUnico,
   crearCuenta,
   escribir,

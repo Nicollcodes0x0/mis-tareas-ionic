@@ -4,6 +4,12 @@
 FILTRO="$1"
 mkdir -p reportes/capturas
 
+# Emulador más estable en la nube: sin avisos de "no responde" y sin el launcher, que consume recursos.
+adb shell settings put global hide_error_dialogs 1 || true
+adb shell pm disable-user --user 0 com.google.android.apps.nexuslauncher || true
+adb shell input keyevent 82 || true
+sleep 15
+
 # El emulador llega al json-server y al emulador de Firebase del computador por "localhost".
 adb reverse tcp:3000 tcp:3000
 adb reverse tcp:9099 tcp:9099
