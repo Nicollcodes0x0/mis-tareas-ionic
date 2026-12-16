@@ -67,28 +67,30 @@ jobs:
           path: reportes/
 
   emulador:
-    name: Android ${{ matrix.version }} (API ${{ matrix.api }}) · ${{ matrix.dispositivo }}
+    # Cada suite de pruebas corre en su propio emulador recién encendido y todas en paralelo:
+    # así una suite no depende del estado que dejó otra y un emulador lento no afecta al resto.
+    name: Android ${{ matrix.emulador.version }} · ${{ matrix.emulador.dispositivo }} · ${{ matrix.suite }}
     needs: compilar
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 45
     strategy:
       fail-fast: false
       matrix:
+        emulador:
+          - { api: 35, version: '15', dispositivo: pixel_7_pro }
+          - { api: 34, version: '14', dispositivo: medium_tablet }
+        suite:
+          - 00-compatibilidad
+          - 01-arranque
+          - 02-autenticacion
+          - 03-gps-permisos
+          - 04-camara
+          - 05-sin-conexion
+          - 06-seguridad
         include:
           # Android 11 de fábrica: su WebView es antiguo; se prueba que la app avise en vez de quedar en blanco.
-          - api: 30
-            version: '11'
-            dispositivo: pixel_4
-            pruebas: '00-compatibilidad'
-          - api: 35
-            version: '15'
-            dispositivo: pixel_7_pro
-            pruebas: ''
-          # Tablet: pantalla grande, todas las pruebas.
-          - api: 34
-            version: '14'
-            dispositivo: medium_tablet
-            pruebas: ''
+          - emulador: { api: 30, version: '11', dispositivo: pixel_4 }
+            suite: 00-compatibilidad
     steps:
       - uses: actions/checkout@v4
 
@@ -127,22 +129,22 @@ jobs:
       - name: Abrir el emulador y ejecutar las pruebas de Appium
         uses: reactivecircus/android-emulator-runner@v2
         env:
-          VERSION_ANDROID: ${{ matrix.version }}
-          NOMBRE_DISPOSITIVO: ${{ matrix.dispositivo }}
+          VERSION_ANDROID: ${{ matrix.emulador.version }}
+          NOMBRE_DISPOSITIVO: ${{ matrix.emulador.dispositivo }}
         with:
-          api-level: ${{ matrix.api }}
+          api-level: ${{ matrix.emulador.api }}
           target: google_apis
           arch: x86_64
-          profile: ${{ matrix.dispositivo }}
+          profile: ${{ matrix.emulador.dispositivo }}
           disable-animations: true
           emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim -camera-back emulated
-          script: bash scripts/ci-emulador.sh "${{ matrix.pruebas }}"
+          script: bash scripts/ci-emulador.sh "${{ matrix.suite }}"
 
       - name: Guardar resultados de este emulador
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: resultados-api${{ matrix.api }}-${{ matrix.dispositivo }}
+          name: resultados-api${{ matrix.emulador.api }}-${{ matrix.emulador.dispositivo }}-${{ matrix.suite }}
           path: reportes/
 
   publicar:
