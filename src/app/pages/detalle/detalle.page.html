@@ -1,0 +1,193 @@
+<ion-header class="ion-no-border">
+  <ion-toolbar class="barra-superior">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/home" text="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Editar tarea</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding contenido">
+  <div class="contenedor">
+
+    @if (tarea) {
+      <!-- Cabecera de la tarea -->
+      <section class="cabecera" [attr.data-prioridad]="prioridad">
+        <app-avatar-tarea
+          [imagen]="imagen"
+          [avatar]="avatar"
+          [categoria]="categoria"
+          [tamano]="76">
+        </app-avatar-tarea>
+        <div class="cabecera-texto">
+          <span class="estado" [class.lista]="completada">
+            {{ completada ? 'Completada' : 'Pendiente' }}
+          </span>
+          <h1>{{ titulo.trim() || 'Sin título' }}</h1>
+          <p class="meta">
+            <ion-icon name="calendar-outline"></ion-icon>
+            Creada el {{ tarea.creada | date: 'dd/MM/yyyy' }} a las {{ tarea.creada | date: 'HH:mm' }}
+          </p>
+          <p class="meta">
+            <ion-icon [name]="tareaActual()?.sincronizada ? 'cloud-done-outline' : 'cloud-upload-outline'"></ion-icon>
+            {{ tareaActual()?.sincronizada ? 'Sincronizada con el servidor' : 'Pendiente de sincronizar' }}
+            @if (tarea.origen === 'importada') {
+              · Importada
+            }
+          </p>
+        </div>
+      </section>
+
+      <!-- Ubicación registrada con el GPS -->
+      <ion-card class="tarjeta-formulario tarjeta-ubicacion">
+        <ion-card-content>
+          <div class="ubicacion-encabezado">
+            <span class="icono-ubicacion"><ion-icon name="location-outline"></ion-icon></span>
+            <div>
+              <h2 class="titulo-seccion">Ubicación</h2>
+              <p class="subtitulo-ubicacion">Lugar donde se creó la tarea</p>
+            </div>
+          </div>
+
+          @if (tareaActual()?.ubicacion; as u) {
+            <p class="direccion">{{ u.direccion || 'Buscando la dirección...' }}</p>
+            <div class="datos-ubicacion">
+              <span><b>Latitud</b>{{ u.latitud }}</span>
+              <span><b>Longitud</b>{{ u.longitud }}</span>
+              <span [class.imprecisa]="!ubicacionPrecisa"><b>Precisión</b>± {{ u.precision }} m</span>
+              <span><b>Registrada</b>{{ u.fecha | date: 'dd/MM HH:mm' }}</span>
+            </div>
+            @if (!ubicacionPrecisa) {
+              <p class="aviso-precision">La señal del GPS era débil: la ubicación puede no ser exacta.</p>
+            }
+            <div class="botones-ubicacion">
+              <ion-button fill="outline" size="small" class="boton-ubicacion" [href]="enlaceMapa" target="_blank" rel="noopener noreferrer">
+                <ion-icon slot="start" name="map-outline"></ion-icon>
+                Ver en el mapa
+              </ion-button>
+              <ion-button fill="clear" size="small" class="boton-texto" [disabled]="obteniendoUbicacion()" (click)="registrarUbicacion()">
+                <ion-icon slot="start" name="navigate-outline"></ion-icon>
+                Actualizar
+              </ion-button>
+            </div>
+          } @else {
+            <p class="sin-ubicacion">Esta tarea no tiene una ubicación registrada.</p>
+            <ion-button fill="outline" size="small" class="boton-ubicacion" [disabled]="obteniendoUbicacion()" (click)="registrarUbicacion()">
+              @if (obteniendoUbicacion()) {
+                <ion-spinner slot="start" name="crescent"></ion-spinner>
+                Obteniendo ubicación...
+              } @else {
+                <ion-icon slot="start" name="navigate-outline"></ion-icon>
+                Registrar mi ubicación actual
+              }
+            </ion-button>
+          }
+        </ion-card-content>
+      </ion-card>
+
+      <!-- Formulario de edición -->
+      <ion-card class="tarjeta-formulario">
+        <ion-card-content>
+          <h2 class="titulo-seccion">Datos de la tarea</h2>
+
+          <ion-item lines="none" class="campo">
+            <ion-input
+              label="Título"
+              labelPlacement="stacked"
+              [(ngModel)]="titulo"
+              [maxlength]="60"
+              [counter]="true">
+            </ion-input>
+          </ion-item>
+
+          <ion-item lines="none" class="campo">
+            <ion-input
+              label="Descripción"
+              labelPlacement="stacked"
+              placeholder="Agrega una descripción"
+              [(ngModel)]="descripcion"
+              [maxlength]="140"
+              [counter]="true">
+            </ion-input>
+          </ion-item>
+
+          <div class="grupo">
+            <span class="grupo-titulo">Imagen</span>
+            <app-selector-imagen
+              [(imagen)]="imagen"
+              [(avatar)]="avatar"
+              [categoria]="categoria">
+            </app-selector-imagen>
+          </div>
+
+          <div class="grupo">
+            <span class="grupo-titulo">Prioridad</span>
+            <div class="opciones-prioridad">
+              @for (p of prioridades; track p.valor) {
+                <ion-chip
+                  class="chip-prioridad"
+                  [attr.data-prioridad]="p.valor"
+                  [class.activa]="prioridad === p.valor"
+                  (click)="prioridad = p.valor">
+                  <ion-icon name="flag-outline"></ion-icon>
+                  <ion-label>{{ p.etiqueta }}</ion-label>
+                </ion-chip>
+              }
+            </div>
+          </div>
+
+          <ion-item lines="none" class="campo">
+            <ion-select
+              label="Categoría"
+              labelPlacement="stacked"
+              interface="popover"
+              [(ngModel)]="categoria">
+              @for (c of categorias; track c.valor) {
+                <ion-select-option [value]="c.valor">{{ c.etiqueta }}</ion-select-option>
+              }
+            </ion-select>
+          </ion-item>
+
+          <ion-item lines="none" class="campo campo-toggle">
+            <ion-toggle [(ngModel)]="completada" justify="space-between">
+              Marcar como completada
+            </ion-toggle>
+          </ion-item>
+
+          <ion-button
+            expand="block"
+            class="boton-principal"
+            (click)="guardar()"
+            [disabled]="!titulo.trim() || !hayCambios">
+            <ion-icon slot="start" name="save-outline"></ion-icon>
+            Guardar cambios
+          </ion-button>
+
+          <div class="botones-secundarios">
+            <ion-button fill="clear" class="boton-texto" (click)="restablecer()" [disabled]="!hayCambios">
+              <ion-icon slot="start" name="refresh-outline"></ion-icon>
+              Deshacer cambios
+            </ion-button>
+            <ion-button fill="clear" class="boton-texto peligro" (click)="confirmarEliminar()">
+              <ion-icon slot="start" name="trash-outline"></ion-icon>
+              Eliminar
+            </ion-button>
+          </div>
+        </ion-card-content>
+      </ion-card>
+    } @else if (!cargando()) {
+      <div class="no-encontrada">
+        <div class="icono">
+          <ion-icon name="alert-circle-outline"></ion-icon>
+        </div>
+        <h2>No encontramos esta tarea</h2>
+        <p>Puede que haya sido eliminada.</p>
+        <ion-button class="boton-principal" (click)="volver()">
+          <ion-icon slot="start" name="arrow-back-outline"></ion-icon>
+          Volver a mis tareas
+        </ion-button>
+      </div>
+    }
+
+  </div>
+</ion-content>

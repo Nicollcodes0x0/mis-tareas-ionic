@@ -1,0 +1,10 @@
+@if (imagen()) {
+  <img class="foto" [src]="imagen()" alt="Imagen de la tarea">
+} @else {
+  <div
+    class="ilustracion"
+    [style.background]="datosAvatar().fondo"
+    [style.color]="datosAvatar().color">
+    <ion-icon [name]="datosAvatar().icono"></ion-icon>
+  </div>
+}

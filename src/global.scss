@@ -1,13 +1,13 @@
 /*
- * App Global CSS
- * ----------------------------------------------------------------------------
- * Put style rules here that you want to apply globally. These styles are for
- * the entire app and not just one component. Additionally, this file can be
- * used as an entry point to import other CSS/Sass files to be included in the
- * output CSS.
- * For more information on global stylesheets, visit the documentation:
- * https://ionicframework.com/docs/layout/global-stylesheets
+ * Estilos globales de la aplicación.
+ * Aquí se definen la paleta pastel, la tipografía y los estilos que
+ * comparten varias páginas (encabezado, tarjetas, campos y botones).
  */
+
+/* Tipografía incluida en la app (sin depender de Google Fonts): funciona sin conexión en el emulador */
+@import "@fontsource/quicksand/latin-500.css";
+@import "@fontsource/quicksand/latin-600.css";
+@import "@fontsource/quicksand/latin-700.css";
 
 /* Core CSS required for Ionic components to work properly */
 @import "@ionic/angular/css/core.css";
@@ -18,20 +18,197 @@
 @import "@ionic/angular/css/typography.css";
 @import "@ionic/angular/css/display.css";
 
-/* Optional CSS utils that can be commented out */
+/* Optional CSS utils */
 @import "@ionic/angular/css/padding.css";
 @import "@ionic/angular/css/float-elements.css";
 @import "@ionic/angular/css/text-alignment.css";
 @import "@ionic/angular/css/text-transformation.css";
 @import "@ionic/angular/css/flex-utils.css";
 
-/**
- * Ionic Dark Mode
- * -----------------------------------------------------
- * For more info, please see:
- * https://ionicframework.com/docs/theming/dark-mode
- */
+/* Modo oscuro desactivado para mantener la paleta pastel */
+/* @import "@ionic/angular/css/palettes/dark.system.css"; */
 
-/* @import "@ionic/angular/css/palettes/dark.always.css"; */
-/* @import "@ionic/angular/css/palettes/dark.class.css"; */
-@import '@ionic/angular/css/palettes/dark.system.css';
+/* ---------- Paleta y variables ---------- */
+:root {
+  --ion-font-family: 'Quicksand', sans-serif;
+  --ion-color-primary: #5fc08d;
+  --ion-color-primary-rgb: 95, 192, 141;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-shade: #54a97c;
+  --ion-color-primary-tint: #6fc698;
+
+  --pastel-fondo: #fffaf6;
+  --pastel-texto: #4f4257;
+  --pastel-texto-suave: #8f8196;
+  --pastel-menta-suave: #eefaf3;
+  --pastel-menta-fuerte: #5fc08d;
+  --pastel-rosa-fuerte: #e0789f;
+
+  --radio-grande: 26px;
+  --radio-medio: 20px;
+  --sombra-suave: 0 8px 22px rgba(190, 160, 205, 0.18);
+}
+
+/* ---------- Estructura compartida ---------- */
+.barra-superior {
+  --background: linear-gradient(120deg, #c9f2dc 0%, #b8e8d0 45%, #d7ecfb 100%);
+  --color: var(--pastel-texto);
+  --min-height: 64px;
+
+  ion-title {
+    font-weight: 700;
+    font-size: 20px;
+    letter-spacing: 0.2px;
+  }
+
+  ion-menu-button,
+  ion-back-button {
+    --color: var(--pastel-texto);
+  }
+
+  ion-back-button {
+    text-transform: none;
+    font-weight: 600;
+  }
+}
+
+.contenido {
+  --background: var(--pastel-fondo);
+}
+
+.contenedor {
+  max-width: 680px;
+  margin: 0 auto;
+  padding-bottom: 32px;
+}
+
+/* ---------- Tarjetas y formularios ---------- */
+.tarjeta-formulario {
+  margin: 0 0 24px;
+  border-radius: var(--radio-grande);
+  background: #ffffff;
+  box-shadow: var(--sombra-suave);
+  border: 1px solid #f6e3ee;
+
+  ion-card-content {
+    padding: 22px;
+  }
+}
+
+.titulo-seccion,
+.tarjeta-formulario .titulo-seccion {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--pastel-texto);
+}
+
+.subtitulo-seccion {
+  margin: 4px 0 16px;
+  font-size: 13px;
+  color: var(--pastel-texto-suave);
+}
+
+.campo {
+  --background: var(--pastel-menta-suave);
+  --border-radius: 16px;
+  --color: var(--pastel-texto);
+  --highlight-color-focused: var(--pastel-menta-fuerte);
+  --padding-start: 14px;
+  margin-bottom: 12px;
+}
+
+.grupo {
+  margin: 4px 0 14px;
+}
+
+.grupo-titulo {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--pastel-texto-suave);
+  margin: 0 0 6px 4px;
+}
+
+.opciones-prioridad {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.chip-prioridad {
+  margin: 0;
+  cursor: pointer;
+  font-weight: 700;
+  border: 2px solid transparent;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+
+  &[data-prioridad='alta']  { --background: #ffe0ea; --color: #c2557f; }
+  &[data-prioridad='media'] { --background: #fff0d6; --color: #b9822d; }
+  &[data-prioridad='baja']  { --background: #dcf5e7; --color: #3f9e6f; }
+
+  &.activa {
+    border-color: currentColor;
+    transform: scale(1.04);
+  }
+}
+
+.boton-principal {
+  --background: linear-gradient(135deg, #8fdcb3 0%, #5fc08d 100%);
+  --background-activated: #4fae7e;
+  --background-hover: #5fc08d;
+  --color: #ffffff;
+  --border-radius: 999px;
+  --box-shadow: 0 8px 18px rgba(95, 192, 141, 0.38);
+  height: 50px;
+  margin-top: 8px;
+  font-weight: 700;
+  text-transform: none;
+  letter-spacing: 0.2px;
+  transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  &:hover:not([disabled]) {
+    transform: translateY(-2px);
+  }
+
+  &:active:not([disabled]) {
+    transform: scale(0.97);
+  }
+}
+
+/* ---------- Mensajes emergentes y alertas ---------- */
+ion-toast.toast-pastel {
+  --background: #fff0f6;
+  --color: #4f4257;
+  --border-radius: 18px;
+  --box-shadow: 0 10px 26px rgba(190, 160, 205, 0.4);
+  font-weight: 700;
+}
+
+ion-alert.alerta-pastel {
+  --background: #fffaf6;
+  --backdrop-opacity: 0.3;
+
+  .alert-wrapper {
+    border-radius: 24px;
+  }
+
+  .alert-title {
+    color: #4f4257;
+    font-weight: 700;
+  }
+
+  .alert-message {
+    color: #8f8196;
+  }
+
+  .alert-button {
+    font-weight: 700;
+    text-transform: none;
+    color: #5fc08d;
+  }
+
+  .alert-button-role-destructive {
+    color: #db6f9b;
+  }
+}

@@ -1,10 +1,31 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="utf-8" />
-    <title>Ionic App</title>
+    <title>Mis Tareas</title>
 
     <base href="/" />
+
+    <!--
+      Política de seguridad de contenido (CSP): el navegador solo ejecuta código de la propia app
+      y solo se conecta con los servicios que la app necesita. Bloquea scripts inyectados (XSS).
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self';
+        script-src 'self';
+        style-src 'self' 'unsafe-inline';
+        img-src 'self' data: blob:;
+        font-src 'self' data:;
+        media-src 'self' blob:;
+        worker-src 'self' blob:;
+        connect-src 'self' data: blob: http://localhost:* ws://localhost:* http://127.0.0.1:* ws://127.0.0.1:*
+          https://identitytoolkit.googleapis.com https://securetoken.googleapis.com
+          https://jsonplaceholder.typicode.com https://nominatim.openstreetmap.org;
+        object-src 'none';
+        base-uri 'self';
+        form-action 'self'"
+    />
 
     <meta name="color-scheme" content="light dark" />
     <meta
@@ -15,6 +36,9 @@
     <meta name="msapplication-tap-highlight" content="no" />
 
     <link rel="icon" type="image/png" href="assets/icon/favicon.png" />
+
+    <!-- Avisa si el WebView del dispositivo es demasiado antiguo para la app -->
+    <script src="assets/compatibilidad.js"></script>
 
     <!-- add to homescreen for ios -->
     <meta name="mobile-web-app-capable" content="yes" />

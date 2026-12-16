@@ -1,0 +1,221 @@
+/* ---------- Cabecera de la tarea ---------- */
+.cabecera {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 22px 24px;
+  animation: entrada-cabecera 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+  border-radius: var(--radio-grande);
+  background: linear-gradient(135deg, #dcf5e7 0%, #e6f1fd 100%);
+  box-shadow: var(--sombra-suave);
+  margin-bottom: 18px;
+  transition: background 0.3s ease;
+
+  &[data-prioridad='alta']  { background: linear-gradient(135deg, #ffe0ea 0%, #f3e6fb 100%); }
+  &[data-prioridad='media'] { background: linear-gradient(135deg, #fff0d6 0%, #ffe6ef 100%); }
+
+  .cabecera-texto {
+    min-width: 0;
+  }
+
+  h1 {
+    margin: 10px 0 6px;
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--pastel-texto);
+    word-break: break-word;
+  }
+}
+
+.estado {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.75);
+  color: #b9822d;
+
+  &.lista {
+    color: #3f9e6f;
+  }
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  font-size: 13px;
+  color: var(--pastel-texto-suave);
+}
+
+.titulo-seccion {
+  margin-bottom: 16px;
+}
+
+.campo-toggle {
+  --padding-end: 14px;
+  font-weight: 600;
+
+  ion-toggle {
+    --track-background-checked: #a8e6c1;
+    --handle-background-checked: var(--pastel-menta-fuerte);
+  }
+}
+
+.botones-secundarios {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.boton-texto {
+  --color: var(--pastel-texto-suave);
+  font-weight: 700;
+  text-transform: none;
+
+  &.peligro {
+    --color: #db6f9b;
+  }
+}
+
+/* ---------- Tarea no encontrada ---------- */
+.no-encontrada {
+  text-align: center;
+  padding: 48px 16px;
+
+  .icono {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    background: #ffe0ea;
+
+    ion-icon {
+      font-size: 42px;
+      color: var(--pastel-rosa-fuerte);
+    }
+  }
+
+  h2 {
+    margin: 16px 0 4px;
+    font-weight: 700;
+    color: var(--pastel-texto);
+  }
+
+  p {
+    margin: 0 0 20px;
+    color: var(--pastel-texto-suave);
+  }
+}
+
+.tarjeta-formulario {
+  animation: entrada-cabecera 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) 0.08s both;
+}
+
+@keyframes entrada-cabecera {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------- Ubicación ---------- */
+.ubicacion-encabezado {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+
+  .titulo-seccion {
+    margin: 0;
+  }
+}
+
+.icono-ubicacion {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 14px;
+  font-size: 20px;
+  color: var(--pastel-rosa-fuerte);
+  background: #ffe8f0;
+}
+
+.subtitulo-ubicacion {
+  margin: 2px 0 0;
+  font-size: 12px;
+  color: var(--pastel-texto-suave);
+}
+
+.direccion {
+  margin: 0 0 12px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--pastel-texto);
+}
+
+.datos-ubicacion {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 10px;
+
+  span {
+    display: flex;
+    flex-direction: column;
+    padding: 8px 10px;
+    border-radius: 12px;
+    font-size: 13px;
+    color: var(--pastel-texto);
+    background: var(--pastel-menta-suave);
+
+    &.imprecisa {
+      background: #fff3e4;
+    }
+  }
+
+  b {
+    font-size: 11px;
+    color: var(--pastel-texto-suave);
+  }
+}
+
+.aviso-precision {
+  margin: 0 0 10px;
+  font-size: 12px;
+  color: #b9822d;
+}
+
+.sin-ubicacion {
+  margin: 0 0 10px;
+  font-size: 13px;
+  color: var(--pastel-texto-suave);
+}
+
+.botones-ubicacion {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.boton-ubicacion {
+  --border-color: #e3d5f5;
+  --border-width: 2px;
+  --border-radius: 999px;
+  --color: var(--pastel-texto);
+  margin: 0;
+  font-weight: 700;
+  text-transform: none;
+
+  ion-spinner {
+    width: 16px;
+    height: 16px;
+    margin-inline-end: 6px;
+  }
+}

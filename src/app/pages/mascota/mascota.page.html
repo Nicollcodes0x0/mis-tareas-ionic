@@ -1,0 +1,124 @@
+<ion-header class="ion-no-border">
+  <ion-toolbar class="barra-superior">
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+    <ion-title>Mi mascota</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding contenido">
+  <div class="contenedor">
+
+    <!-- Escenario -->
+    <section class="escenario" [attr.data-animo]="animo()">
+      <div class="burbuja">{{ mensaje() }}</div>
+
+      <button type="button" class="zona-mascota" aria-label="Acariciar a la mascota" (click)="acariciar()">
+        <app-mascota
+          [animo]="animo()"
+          [etapa]="etapa()"
+          [tamano]="200"
+          [alimentadaEn]="ultimaComida()"
+          [acariciadaEn]="ultimaCaricia()">
+        </app-mascota>
+      </button>
+
+      <h1>{{ nombre() }}</h1>
+      <div class="insignias">
+        <span class="insignia nivel">Nivel {{ nivel() }}</span>
+        <span class="insignia etapa">{{ nombreEtapa() }}</span>
+      </div>
+
+      <ion-button class="boton-caricia" fill="clear" (click)="acariciar()">
+        <ion-icon slot="start" name="hand-left-outline"></ion-icon>
+        Acariciar
+      </ion-button>
+    </section>
+
+    <!-- Barras -->
+    <ion-card class="tarjeta-formulario">
+      <ion-card-content>
+        <div class="barra-estado">
+          <div class="barra-titulo">
+            <span><ion-icon name="flash-outline"></ion-icon> Energía</span>
+            <strong>{{ energia() }}%</strong>
+          </div>
+          <div class="barra" [class.baja]="energia() < 40">
+            <div class="relleno energia" [style.width.%]="energia()"></div>
+          </div>
+        </div>
+
+        <div class="barra-estado">
+          <div class="barra-titulo">
+            <span><ion-icon name="trending-up-outline"></ion-icon> Experiencia</span>
+            <strong>{{ xpDelNivel() }} / {{ xpPorNivel }} XP</strong>
+          </div>
+          <div class="barra">
+            <div class="relleno experiencia" [style.width.%]="porcentajeXp()"></div>
+          </div>
+        </div>
+
+        <div class="datos">
+          <div>
+            <ion-icon name="restaurant-outline"></ion-icon>
+            <strong>{{ totalComidas() }}</strong>
+            <span>Comidas</span>
+          </div>
+          <div>
+            <ion-icon name="star-outline"></ion-icon>
+            <strong>{{ nivel() }}</strong>
+            <span>Nivel</span>
+          </div>
+        </div>
+
+        <ion-button expand="block" class="boton-principal" routerLink="/home" routerDirection="root">
+          <ion-icon slot="start" name="list-outline"></ion-icon>
+          Ir a mis tareas
+        </ion-button>
+      </ion-card-content>
+    </ion-card>
+
+    <!-- Nombre -->
+    <ion-card class="tarjeta-formulario">
+      <ion-card-content>
+        <h2 class="titulo-seccion">Ponle nombre</h2>
+        <ion-item lines="none" class="campo">
+          <ion-input
+            label="Nombre de la mascota"
+            labelPlacement="stacked"
+            [(ngModel)]="nuevoNombre"
+            [maxlength]="20"
+            [counter]="true"
+            (keyup.enter)="guardarNombre()">
+          </ion-input>
+        </ion-item>
+        <ion-button
+          expand="block"
+          fill="outline"
+          class="boton-nombre"
+          [disabled]="!nuevoNombre.trim() || nuevoNombre.trim() === nombre()"
+          (click)="guardarNombre()">
+          <ion-icon slot="start" name="create-outline"></ion-icon>
+          Guardar nombre
+        </ion-button>
+      </ion-card-content>
+    </ion-card>
+
+    <!-- Cómo funciona -->
+    <ion-card class="tarjeta-formulario">
+      <ion-card-content>
+        <h2 class="titulo-seccion">¿Cómo funciona?</h2>
+        <ul class="pasos">
+          @for (p of pasos; track p.texto) {
+            <li>
+              <span class="icono-paso"><ion-icon [name]="p.icono"></ion-icon></span>
+              {{ p.texto }}
+            </li>
+          }
+        </ul>
+      </ion-card-content>
+    </ion-card>
+
+  </div>
+</ion-content>

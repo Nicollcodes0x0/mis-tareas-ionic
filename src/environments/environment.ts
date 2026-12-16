@@ -1,16 +1,29 @@
-// This file can be replaced during build by using the `fileReplacements` array.
-// `ng build` replaces `environment.ts` with `environment.prod.ts`.
-// The list of file replacements can be found in `angular.json`.
-
+/**
+ * Configuración del entorno de desarrollo.
+ *
+ * Firebase Authentication: por defecto se usa el EMULADOR local de Firebase (npm run firebase),
+ * así se puede desarrollar y probar sin crear cuentas reales.
+ * Para usar tu proyecto real: copia aquí la configuración de la consola de Firebase
+ * (Configuración del proyecto > Tus apps > Web) y cambia firebaseEmulador a null.
+ *
+ * En el emulador de Android, "localhost" funciona gracias a "adb reverse" (npm run emulador -- puertos).
+ */
 export const environment = {
   production: false,
+  api: {
+    /** Servidor propio (json-server) donde se guardan las tareas sincronizadas. */
+    sincronizacion: 'http://localhost:3000',
+    /** API pública desde la que se importan tareas. */
+    importacion: 'https://jsonplaceholder.typicode.com',
+    /** API pública que convierte coordenadas en una dirección. */
+    geocodificacion: 'https://nominatim.openstreetmap.org',
+  },
+  firebase: {
+    apiKey: 'demo-clave',
+    authDomain: 'demo-mis-tareas.firebaseapp.com',
+    projectId: 'demo-mis-tareas',
+    appId: 'demo-mis-tareas',
+  },
+  /** Dirección del emulador de Firebase Authentication, o null para usar Firebase real. */
+  firebaseEmulador: 'http://localhost:9099' as string | null,
 };
-
-/*
- * For easier debugging in development mode, you can import the following file
- * to ignore zone related error stack frames such as `zone.run`, `zoneDelegate.invokeTask`.
- *
- * This import should be commented out in production mode because it will have a negative impact
- * on performance if an error is thrown.
- */
-// import 'zone.js/plugins/zone-error';  // Included with Angular CLI.

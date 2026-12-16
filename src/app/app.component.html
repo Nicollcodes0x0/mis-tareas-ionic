@@ -1,3 +1,56 @@
 <ion-app>
-  <ion-router-outlet></ion-router-outlet>
+  <!-- Menú lateral (solo con sesión iniciada) -->
+  <ion-menu contentId="contenido-principal" type="overlay" class="menu-pastel" [disabled]="!usuario()">
+    <ion-content>
+      <div class="menu-cabecera">
+        <div class="menu-logo">
+          <ion-icon name="checkmark-done-circle"></ion-icon>
+        </div>
+        <h2>Mis Tareas</h2>
+        <p>{{ pendientes() }} pendiente(s)</p>
+      </div>
+
+      @if (usuario(); as u) {
+        <div class="menu-usuario">
+          <span class="inicial">{{ inicial() }}</span>
+          <div>
+            <strong>{{ u.nombre }}</strong>
+            <span>{{ u.correo }}</span>
+          </div>
+        </div>
+        @if (!verificado()) {
+          <button type="button" class="aviso-verificacion" data-prueba="aviso-verificacion" (click)="reenviarVerificacion()">
+            <ion-icon name="mail-unread-outline"></ion-icon>
+            <span><b>Verifica tu correo.</b> Toca aquí para revisar o reenviar el enlace.</span>
+          </button>
+        }
+      }
+
+      <ion-list lines="none" class="menu-lista">
+        @for (pagina of paginas; track pagina.url) {
+          <ion-menu-toggle [autoHide]="false">
+            <ion-item
+              class="menu-item"
+              [routerLink]="pagina.url"
+              routerLinkActive="activo"
+              routerDirection="root"
+              [detail]="false">
+              <ion-icon slot="start" [name]="pagina.icono"></ion-icon>
+              <ion-label>{{ pagina.titulo }}</ion-label>
+              @if (pagina.url === '/sincronizacion' && porSincronizar() > 0) {
+                <span slot="end" class="insignia-menu">{{ porSincronizar() }}</span>
+              }
+            </ion-item>
+          </ion-menu-toggle>
+        }
+        <ion-item class="menu-item salir" button [detail]="false" (click)="cerrarSesion()">
+          <ion-icon slot="start" name="log-out-outline"></ion-icon>
+          <ion-label>Cerrar sesión</ion-label>
+        </ion-item>
+      </ion-list>
+    </ion-content>
+  </ion-menu>
+
+  <!-- Contenido de las páginas -->
+  <ion-router-outlet id="contenido-principal"></ion-router-outlet>
 </ion-app>

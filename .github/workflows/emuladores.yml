@@ -1,0 +1,176 @@
+# Pruebas en emuladores de Android en la nube (GitHub Actions).
+# 1. Compila la app y genera el APK de Android.
+# 2. Abre emuladores de distintas versiones de Android y ejecuta las pruebas de Jest + Appium en cada uno.
+# 3. Publica los resultados (matriz, capturas y registros de Logcat) en la rama "resultados".
+name: Pruebas en emuladores Android
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: emuladores
+  cancel-in-progress: true
+
+jobs:
+  compilar:
+    name: Compilar APK
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Instalar dependencias de la Unidad 3
+        run: |
+          mkdir -p reportes
+          npm install --no-audit --no-fund 2>&1 | tee -a reportes/compilar.log
+          node scripts/configurar-u3.mjs 2>&1 | tee -a reportes/compilar.log
+
+      - name: Compilar la app web
+        run: npx ng build 2>&1 | tee -a reportes/compilar.log
+
+      - name: Crear y configurar el proyecto Android
+        run: |
+          if [ ! -d android ]; then npx cap add android 2>&1 | tee -a reportes/compilar.log; fi
+          node scripts/configurar-android.mjs 2>&1 | tee -a reportes/compilar.log
+          npx cap sync android 2>&1 | tee -a reportes/compilar.log
+
+      - name: Compilar el APK de depuración
+        run: cd android && ./gradlew assembleDebug --no-daemon 2>&1 | tee -a ../reportes/compilar.log
+
+      - name: Auditoría de seguridad con el proyecto Android
+        if: always()
+        run: node scripts/auditoria-seguridad.mjs 2>&1 | tee -a reportes/auditoria.log || true
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: apk
+          path: android/app/build/outputs/apk/debug/app-debug.apk
+
+      - name: Guardar el registro de la compilación
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: resultados-00-compilacion
+          path: reportes/
+
+  emulador:
+    name: Android ${{ matrix.version }} (API ${{ matrix.api }}) · ${{ matrix.dispositivo }}
+    needs: compilar
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          # Android 11 de fábrica: su WebView es antiguo; se prueba que la app avise en vez de quedar en blanco.
+          - api: 30
+            version: '11'
+            dispositivo: pixel_4
+            pruebas: '00-compatibilidad'
+          - api: 34
+            version: '14'
+            dispositivo: pixel_6
+            pruebas: ''
+          - api: 35
+            version: '15'
+            dispositivo: pixel_7_pro
+            pruebas: ''
+          - api: 34
+            version: '14'
+            dispositivo: medium_tablet
+            pruebas: '01-arranque'
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Activar la aceleración por hardware (KVM) para el emulador
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+
+      - name: Instalar dependencias y el driver de Appium
+        run: |
+          npm install --no-audit --no-fund
+          node scripts/configurar-u3.mjs
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: apk
+          path: android/app/build/outputs/apk/debug
+
+      - name: Iniciar json-server y el emulador de Firebase
+        run: |
+          mkdir -p reportes/capturas
+          nohup npx json-server db.json --port 3000 > reportes/json-server.log 2>&1 &
+          nohup npx firebase emulators:start --only auth --project demo-mis-tareas > reportes/firebase.log 2>&1 &
+          npx --yes wait-on -t 120000 http-get://127.0.0.1:3000/tareas http-get://127.0.0.1:9099
+
+      - name: Abrir el emulador y ejecutar las pruebas de Appium
+        uses: reactivecircus/android-emulator-runner@v2
+        env:
+          VERSION_ANDROID: ${{ matrix.version }}
+          NOMBRE_DISPOSITIVO: ${{ matrix.dispositivo }}
+        with:
+          api-level: ${{ matrix.api }}
+          target: google_apis
+          arch: x86_64
+          profile: ${{ matrix.dispositivo }}
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim -camera-back emulated
+          script: bash scripts/ci-emulador.sh "${{ matrix.pruebas }}"
+
+      - name: Guardar resultados de este emulador
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: resultados-api${{ matrix.api }}-${{ matrix.dispositivo }}
+          path: reportes/
+
+  publicar:
+    name: Publicar resultados
+    needs: emulador
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: resultados-*
+          path: resultados
+
+      - name: Armar la matriz de resultados y publicarla en la rama "resultados"
+        run: |
+          mkdir -p resultados
+          node scripts/ci-resumen.mjs resultados > resultados/README.md
+          cat resultados/README.md
+          cd resultados
+          git init -q
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git checkout -q -b resultados
+          git add -A
+          git commit -q -m "Resultados de las pruebas en emuladores (${GITHUB_SHA::7})"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" resultados

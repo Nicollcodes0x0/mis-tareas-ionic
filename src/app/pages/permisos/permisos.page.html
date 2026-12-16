@@ -1,0 +1,65 @@
+<ion-header class="ion-no-border">
+  <ion-toolbar class="barra-superior">
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+    <ion-title>Permisos</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding contenido">
+  <div class="contenedor">
+
+    <section class="presentacion-permisos">
+      <div class="icono-escudo"><ion-icon name="shield-checkmark-outline"></ion-icon></div>
+      <h1>Tu privacidad</h1>
+      <p>Mis Tareas solo usa la cámara y la ubicación cuando tú lo pides, y te explica para qué antes de solicitarlas.</p>
+    </section>
+
+    @for (p of tipos; track p.tipo) {
+      <ion-card class="tarjeta-formulario tarjeta-permiso">
+        <ion-card-content>
+          <div class="permiso-encabezado">
+            <span class="icono-permiso" [attr.data-tipo]="p.tipo"><ion-icon [name]="p.icono"></ion-icon></span>
+            <h2 class="titulo-seccion">{{ info[p.tipo].nombre }}</h2>
+            <span class="estado-permiso" [attr.data-estado]="permisos.estados()[p.tipo]">
+              {{ textos[permisos.estados()[p.tipo]] }}
+            </span>
+          </div>
+          <p class="explicacion">{{ info[p.tipo].explicacion }}</p>
+
+          @if (permisos.estados()[p.tipo] !== 'concedido') {
+            <ion-button fill="outline" size="small" class="boton-permiso" (click)="activar(p.tipo)">
+              {{ permisos.estados()[p.tipo] === 'denegado' ? 'Cómo activarlo' : 'Permitir ahora' }}
+            </ion-button>
+          }
+        </ion-card-content>
+      </ion-card>
+    }
+
+    <ion-card class="tarjeta-formulario">
+      <ion-card-content>
+        <h2 class="titulo-seccion">Dónde se guardan tus datos</h2>
+        <ul class="datos-privacidad">
+          <li>
+            <ion-icon name="phone-portrait-outline"></ion-icon>
+            <span><b>En tu dispositivo:</b> tareas, fotos y ubicación, cifradas con AES-256.</span>
+          </li>
+          <li>
+            <ion-icon name="cloud-outline"></ion-icon>
+            <span><b>En el servidor de sincronización:</b> tareas y ubicación. Las fotos nunca se suben.</span>
+          </li>
+          <li>
+            <ion-icon name="lock-closed-outline"></ion-icon>
+            <span><b>Contraseña:</b> la verifica Firebase Authentication; nunca se guarda en el dispositivo.</span>
+          </li>
+        </ul>
+        <ion-button fill="clear" size="small" class="boton-texto" (click)="permisos.refrescar()">
+          <ion-icon slot="start" name="refresh-outline"></ion-icon>
+          Actualizar estado
+        </ion-button>
+      </ion-card-content>
+    </ion-card>
+
+  </div>
+</ion-content>

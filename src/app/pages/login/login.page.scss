@@ -1,0 +1,131 @@
+.contenido-login {
+  --background: linear-gradient(180deg, #dff3ff 0%, #ece1fa 45%, #fffaf6 100%);
+}
+
+.contenedor-login {
+  max-width: 440px;
+  margin: 0 auto;
+  padding: 32px 20px 40px;
+}
+
+.bienvenida-login {
+  text-align: center;
+  margin-bottom: 18px;
+  animation: entrada 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  h1 {
+    margin: 6px 0 4px;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--pastel-texto);
+  }
+
+  p {
+    margin: 0 auto;
+    max-width: 300px;
+    font-size: 14px;
+    color: var(--pastel-texto-suave);
+  }
+}
+
+.tarjeta-login {
+  padding: 18px;
+  border-radius: var(--radio-grande);
+  animation: entrada 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) 0.1s both;
+}
+
+.filtros {
+  background: #f7f2fa;
+  border-radius: 999px;
+  padding: 4px;
+  margin-bottom: 18px;
+
+  ion-segment-button {
+    --indicator-color: #ffffff;
+    --indicator-box-shadow: var(--sombra-suave);
+    --color: var(--pastel-texto-suave);
+    --color-checked: var(--pastel-texto);
+    --border-radius: 999px;
+    min-height: 40px;
+    font-weight: 700;
+    text-transform: none;
+  }
+}
+
+.error-login {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 4px 0 8px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #b04a75;
+  background: #ffe8f0;
+  animation: entrada 0.3s ease;
+
+  ion-icon {
+    flex-shrink: 0;
+    font-size: 18px;
+  }
+}
+
+.nota-seguridad {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin: 14px 0 0;
+  font-size: 12px;
+  text-align: center;
+  color: var(--pastel-texto-suave);
+}
+
+@keyframes entrada {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.requisitos {
+  list-style: none;
+  margin: -2px 4px 12px;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px 10px;
+
+  li {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 12px;
+    color: var(--pastel-texto-suave);
+
+    &.cumple {
+      color: #2f7f57;
+    }
+
+    ion-icon {
+      font-size: 14px;
+    }
+  }
+}
+
+.enlace-olvido {
+  display: block;
+  margin: 10px auto 0;
+  padding: 4px;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  color: #8b6cc7;
+  cursor: pointer;
+}
+
+.modo-desarrollo {
+  margin-top: 4px;
+  color: #6461c4;
+}

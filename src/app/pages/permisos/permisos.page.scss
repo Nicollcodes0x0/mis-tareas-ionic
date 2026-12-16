@@ -1,0 +1,127 @@
+.presentacion-permisos {
+  text-align: center;
+  padding: 24px 20px;
+  margin-bottom: 18px;
+  border-radius: var(--radio-grande);
+  background: linear-gradient(160deg, #ece1fa 0%, #ffe4ef 100%);
+  box-shadow: var(--sombra-suave);
+
+  h1 {
+    margin: 10px 0 4px;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--pastel-texto);
+  }
+
+  p {
+    margin: 0 auto;
+    max-width: 340px;
+    font-size: 13px;
+    color: var(--pastel-texto-suave);
+  }
+}
+
+.icono-escudo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  font-size: 34px;
+  color: #8b6cc7;
+  background: #ffffff;
+  box-shadow: var(--sombra-suave);
+}
+
+.permiso-encabezado {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+
+  .titulo-seccion {
+    flex: 1;
+    margin: 0;
+  }
+}
+
+.icono-permiso {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 14px;
+  font-size: 20px;
+  color: #3f9e6f;
+  background: #dcf5e7;
+
+  &[data-tipo='ubicacion'] {
+    color: var(--pastel-rosa-fuerte);
+    background: #ffe8f0;
+  }
+}
+
+.estado-permiso {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  color: #b9822d;
+  background: #fff0d6;
+
+  &[data-estado='concedido'] {
+    color: #2f7f57;
+    background: #e3f6ec;
+  }
+
+  &[data-estado='denegado'] {
+    color: #b04a75;
+    background: #ffe8f0;
+  }
+
+  &[data-estado='no-disponible'] {
+    color: var(--pastel-texto-suave);
+    background: #f3ecf6;
+  }
+}
+
+.explicacion {
+  margin: 0 0 10px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--pastel-texto-suave);
+}
+
+.boton-permiso {
+  --border-color: #e3d5f5;
+  --border-width: 2px;
+  --border-radius: 999px;
+  --color: var(--pastel-texto);
+  margin: 0;
+  font-weight: 700;
+  text-transform: none;
+}
+
+.datos-privacidad {
+  list-style: none;
+  margin: 10px 0 6px;
+  padding: 0;
+
+  li {
+    display: flex;
+    gap: 10px;
+    padding: 8px 0;
+    font-size: 13px;
+    line-height: 1.45;
+    color: var(--pastel-texto);
+  }
+
+  ion-icon {
+    flex-shrink: 0;
+    font-size: 18px;
+    margin-top: 1px;
+    color: #8b6cc7;
+  }
+}

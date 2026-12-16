@@ -1,0 +1,193 @@
+.encabezado-tarjeta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+
+  .titulo-seccion {
+    flex: 1;
+    margin: 0;
+  }
+}
+
+.icono-tarjeta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 14px;
+  font-size: 20px;
+  color: #6461c4;
+  background: #e8e7fb;
+
+  &[data-tipo='rendimiento'] {
+    color: #c9783f;
+    background: #ffe6d1;
+  }
+
+  &[data-tipo='estado'] {
+    color: #3f9e6f;
+    background: #dcf5e7;
+  }
+
+  &[data-tipo='registro'] {
+    color: var(--pastel-rosa-fuerte);
+    background: #ffe8f0;
+  }
+}
+
+.insignia {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  color: #2f7f57;
+  background: #e3f6ec;
+
+  &[data-tipo='emulador'] {
+    color: #6461c4;
+    background: #e8e7fb;
+  }
+
+  &[data-tipo='error'] {
+    color: #b04a75;
+    background: #ffe8f0;
+  }
+}
+
+.datos {
+  margin: 0;
+
+  div {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 7px 0;
+    border-bottom: 1px dashed #efe6f3;
+    font-size: 13px;
+
+    &:last-child {
+      border-bottom: 0;
+    }
+  }
+
+  dt {
+    color: var(--pastel-texto-suave);
+  }
+
+  dd {
+    margin: 0;
+    text-align: right;
+    font-weight: 600;
+    color: var(--pastel-texto);
+
+    ion-icon {
+      vertical-align: -2px;
+      color: #3f9e6f;
+    }
+
+    &.alerta {
+      color: #b9822d;
+    }
+  }
+}
+
+.filtros {
+  margin: 4px 0 10px;
+}
+
+.registro {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 360px;
+  overflow-y: auto;
+
+  li {
+    padding: 8px 10px;
+    margin-bottom: 6px;
+    border-radius: 12px;
+    background: #f8f4fb;
+    border-left: 4px solid #c9b8e6;
+
+    &[data-nivel='advertencia'] {
+      background: #fff7ea;
+      border-left-color: #e8b45a;
+    }
+
+    &[data-nivel='error'] {
+      background: #ffeff4;
+      border-left-color: var(--pastel-rosa-fuerte);
+    }
+
+    &[data-nivel='depuracion'] {
+      opacity: 0.8;
+    }
+
+    &.vacio {
+      border-left: 0;
+      text-align: center;
+      color: var(--pastel-texto-suave);
+      font-size: 13px;
+    }
+  }
+
+  .linea {
+    display: flex;
+    gap: 8px;
+    font-size: 11px;
+    color: var(--pastel-texto-suave);
+  }
+
+  .nivel {
+    font-weight: 700;
+  }
+
+  .origen {
+    margin-left: auto;
+    font-family: monospace;
+  }
+
+  p {
+    margin: 3px 0 0;
+    font-size: 13px;
+    color: var(--pastel-texto);
+    word-break: break-word;
+  }
+
+  pre {
+    margin: 6px 0 0;
+    font-size: 10px;
+    white-space: pre-wrap;
+    word-break: break-all;
+    color: #9a5a74;
+  }
+}
+
+.acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.boton-permiso {
+  --border-color: #e3d5f5;
+  --border-width: 2px;
+  --border-radius: 999px;
+  --color: var(--pastel-texto);
+  margin: 0;
+  font-weight: 700;
+  text-transform: none;
+}
+
+.vacio,
+.nota {
+  font-size: 12px;
+  color: var(--pastel-texto-suave);
+}
+
+.nota code {
+  font-size: 11px;
+}

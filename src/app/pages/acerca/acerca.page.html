@@ -1,0 +1,66 @@
+<ion-header class="ion-no-border">
+  <ion-toolbar class="barra-superior">
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+    <ion-title>Acerca de</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding contenido">
+  <div class="contenedor">
+
+    <section class="presentacion">
+      <div class="logo">
+        <ion-icon name="checkmark-done-circle"></ion-icon>
+      </div>
+      <h1>Mis Tareas</h1>
+      <p>Aplicación móvil para registrar, organizar y completar tareas pendientes.</p>
+      <span class="version">Versión 3.0</span>
+    </section>
+
+    <section class="resumen">
+      <div>
+        <strong>{{ total() }}</strong>
+        <span>Tareas registradas</span>
+      </div>
+      <div>
+        <strong>{{ completadas() }}</strong>
+        <span>Tareas completadas</span>
+      </div>
+    </section>
+
+    <ion-card class="tarjeta-formulario">
+      <ion-card-content>
+        <h2 class="titulo-seccion">Funcionalidades</h2>
+        <ion-list lines="none" class="lista-funciones">
+          @for (f of funciones; track f.titulo) {
+            <ion-item class="funcion">
+              <div slot="start" class="icono-funcion">
+                <ion-icon [name]="f.icono"></ion-icon>
+              </div>
+              <ion-label class="ion-text-wrap">
+                <h3>{{ f.titulo }}</h3>
+                <p>{{ f.detalle }}</p>
+              </ion-label>
+            </ion-item>
+          }
+        </ion-list>
+      </ion-card-content>
+    </ion-card>
+
+    <ion-card class="tarjeta-formulario">
+      <ion-card-content>
+        <h2 class="titulo-seccion">Tecnologías utilizadas</h2>
+        <div class="tecnologias">
+          @for (t of tecnologias; track t) {
+            <span class="tecnologia">{{ t }}</span>
+          }
+        </div>
+      </ion-card-content>
+    </ion-card>
+
+    <p class="pie">Evaluación Unidad 3 · Desarrollo de Aplicaciones Móviles</p>
+
+  </div>
+</ion-content>

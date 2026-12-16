@@ -1,0 +1,151 @@
+<ion-header class="ion-no-border">
+  <ion-toolbar class="barra-superior">
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+    <ion-title>Sincronización</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding contenido">
+  <div class="contenedor">
+
+    <!-- Estado -->
+    <section class="estado-nube" [attr.data-estado]="sincronizacion.estado()">
+      <div class="icono-estado" [class.girando]="sincronizacion.sincronizando()">
+        <ion-icon [name]="sincronizacion.sincronizando() ? 'sync-outline' : icono"></ion-icon>
+      </div>
+      <h1>{{ titulo }}</h1>
+      <p>{{ sincronizacion.mensaje() }}</p>
+
+      <div class="cifras-nube">
+        <div>
+          <strong>{{ sincronizacion.pendientes() }}</strong>
+          <span>Por enviar</span>
+        </div>
+        <div>
+          <strong>{{ sincronizacion.enLinea() ? 'Sí' : 'No' }}</strong>
+          <span>Internet</span>
+        </div>
+        <div>
+          <strong>{{ sincronizacion.ultimaSincronizacion() ? (sincronizacion.ultimaSincronizacion() | date: 'HH:mm') : '—' }}</strong>
+          <span>Última vez</span>
+        </div>
+      </div>
+
+      <ion-button expand="block" class="boton-principal" [disabled]="sincronizacion.sincronizando()" (click)="sincronizar()">
+        @if (sincronizacion.sincronizando()) {
+          <ion-spinner slot="start" name="crescent"></ion-spinner>
+        } @else {
+          <ion-icon slot="start" name="sync-outline"></ion-icon>
+        }
+        Sincronizar ahora
+      </ion-button>
+    </section>
+
+    <!-- Servidor -->
+    <ion-card class="tarjeta-formulario">
+      <ion-card-content>
+        <h2 class="titulo-seccion">Servidor de sincronización</h2>
+        <p class="subtitulo-seccion">Las tareas se respaldan en un servidor propio (json-server)</p>
+
+        <div class="dato">
+          <ion-icon name="server-outline"></ion-icon>
+          <div><b>Dirección</b><code>{{ servidor }}/tareas</code></div>
+        </div>
+
+        <ion-item lines="none" class="campo">
+          <ion-toggle
+            justify="space-between"
+            [checked]="sincronizacion.automatica()"
+            (ionChange)="sincronizacion.cambiarAutomatica($event.detail.checked)">
+            <span class="texto-toggle">
+              Sincronización automática
+              <small>Envía los cambios al momento y revisa el servidor cada 30 segundos</small>
+            </span>
+          </ion-toggle>
+        </ion-item>
+
+        <p class="nota">
+          <ion-icon name="information-circle-outline"></ion-icon>
+          Sin internet, los cambios se guardan en el dispositivo y se envían solos al recuperar la conexión.
+          Las fotos no se suben al servidor: se quedan solo en tu dispositivo.
+        </p>
+      </ion-card-content>
+    </ion-card>
+
+    <!-- Importación -->
+    <ion-card class="tarjeta-formulario">
+      <ion-card-content>
+        <h2 class="titulo-seccion">Importar tareas</h2>
+        <p class="subtitulo-seccion">Desde la API pública JSONPlaceholder ({{ apiImportacion }})</p>
+
+        <span class="grupo-titulo">¿Cuántas tareas quieres importar?</span>
+        <ion-segment class="filtros" [value]="cantidad()" (ionChange)="cambiarCantidad($event.detail.value)">
+          @for (c of cantidades; track c) {
+            <ion-segment-button [value]="c">
+              <ion-label>{{ c }}</ion-label>
+            </ion-segment-button>
+          }
+        </ion-segment>
+
+        <ion-button expand="block" fill="outline" class="boton-importar" [disabled]="importando()" (click)="importar()">
+          @if (importando()) {
+            <ion-spinner slot="start" name="crescent"></ion-spinner>
+            Importando...
+          } @else {
+            <ion-icon slot="start" name="download-outline"></ion-icon>
+            Importar desde la API
+          }
+        </ion-button>
+
+        @if (resultadoImportacion(); as r) {
+          <div class="resultado ok">
+            <ion-icon name="checkmark-circle-outline"></ion-icon>
+            <span>
+              {{ r.importadas }} importada(s)
+              @if (r.duplicadas) { · {{ r.duplicadas }} ya existía(n) }
+              @if (r.invalidas) { · {{ r.invalidas }} descartada(s) por datos inválidos }
+            </span>
+          </div>
+        }
+        @if (errorImportacion()) {
+          <div class="resultado error" role="alert">
+            <ion-icon name="alert-circle-outline"></ion-icon>
+            <span>{{ errorImportacion() }}</span>
+          </div>
+        }
+      </ion-card-content>
+    </ion-card>
+
+    <!-- Historial -->
+    <ion-card class="tarjeta-formulario">
+      <ion-card-content>
+        <h2 class="titulo-seccion">Actividad reciente</h2>
+        @if (sincronizacion.historial().length) {
+          <ul class="historial">
+            @for (evento of sincronizacion.historial(); track evento.fecha) {
+              <li [attr.data-tipo]="evento.tipo">
+                <span class="punto"></span>
+                <span class="detalle">{{ evento.detalle }}</span>
+                <time>{{ evento.fecha | date: 'HH:mm:ss' }}</time>
+              </li>
+            }
+          </ul>
+        } @else {
+          <p class="subtitulo-seccion">Aún no hay actividad en esta sesión.</p>
+        }
+      </ion-card-content>
+    </ion-card>
+
+    <!-- Ayuda -->
+    <ion-card class="tarjeta-formulario">
+      <ion-card-content>
+        <h2 class="titulo-seccion">¿Cómo encender el servidor?</h2>
+        <p class="subtitulo-seccion">En una terminal, dentro de la carpeta del proyecto:</p>
+        <pre class="comando"><ion-icon name="terminal-outline"></ion-icon> npm run api</pre>
+      </ion-card-content>
+    </ion-card>
+
+  </div>
+</ion-content>

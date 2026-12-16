@@ -1,0 +1,107 @@
+<ion-content class="contenido-login">
+  <div class="contenedor-login">
+
+    <section class="bienvenida-login">
+      <app-mascota animo="feliz" etapa="bebe" [tamano]="130" [acariciadaEn]="saludo()"></app-mascota>
+      <h1>Mis Tareas</h1>
+      <p>Organiza tu día y cuida a Mochi completando tus tareas</p>
+    </section>
+
+    <div class="tarjeta-formulario tarjeta-login">
+      <ion-segment class="filtros" [value]="modo()" (ionChange)="cambiarModo($event.detail.value)">
+        <ion-segment-button value="ingresar">
+          <ion-label>Ingresar</ion-label>
+        </ion-segment-button>
+        <ion-segment-button value="registrar">
+          <ion-label>Crear cuenta</ion-label>
+        </ion-segment-button>
+      </ion-segment>
+
+      <form (ngSubmit)="enviar()">
+        @if (modo() === 'registrar') {
+          <ion-item lines="none" class="campo">
+            <ion-input
+              label="Nombre"
+              labelPlacement="stacked"
+              name="nombre"
+              autocomplete="name"
+              placeholder="Cómo quieres que te llamemos"
+              [(ngModel)]="nombre"
+              [maxlength]="40">
+            </ion-input>
+          </ion-item>
+        }
+
+        <ion-item lines="none" class="campo">
+          <ion-input
+            label="Correo"
+            labelPlacement="stacked"
+            type="email"
+            name="correo"
+            autocomplete="email"
+            inputmode="email"
+            placeholder="tu@correo.cl"
+            [(ngModel)]="correo"
+            [maxlength]="120">
+          </ion-input>
+        </ion-item>
+
+        <ion-item lines="none" class="campo">
+          <ion-input
+            label="Contraseña"
+            labelPlacement="stacked"
+            type="password"
+            name="contrasena"
+            [autocomplete]="modo() === 'registrar' ? 'new-password' : 'current-password'"
+            [placeholder]="modo() === 'registrar' ? '8+ caracteres, mayúscula y número' : 'Tu contraseña'"
+            [(ngModel)]="contrasena"
+            [maxlength]="64">
+            <ion-input-password-toggle slot="end"></ion-input-password-toggle>
+          </ion-input>
+        </ion-item>
+
+        @if (modo() === 'registrar') {
+          <ul class="requisitos" data-prueba="requisitos">
+            @for (r of requisitos(); track r.texto) {
+              <li [class.cumple]="r.cumple">
+                <ion-icon [name]="r.cumple ? 'checkmark-circle' : 'ellipse-outline'"></ion-icon>{{ r.texto }}
+              </li>
+            }
+          </ul>
+        }
+
+        @if (error()) {
+          <p class="error-login" role="alert">
+            <ion-icon name="alert-circle-outline"></ion-icon>
+            {{ error() }}
+          </p>
+        }
+
+        <ion-button type="submit" expand="block" class="boton-principal" data-prueba="enviar-login" [disabled]="!formularioCompleto || cargando()">
+          @if (cargando()) {
+            <ion-spinner name="crescent"></ion-spinner>
+          } @else {
+            <ion-icon slot="start" [name]="modo() === 'registrar' ? 'person-add-outline' : 'log-in-outline'"></ion-icon>
+            {{ modo() === 'registrar' ? 'Crear cuenta' : 'Ingresar' }}
+          }
+        </ion-button>
+      </form>
+
+      @if (modo() === 'ingresar') {
+        <button type="button" class="enlace-olvido" (click)="olvideContrasena()">¿Olvidaste tu contraseña?</button>
+      }
+
+      <p class="nota-seguridad">
+        <ion-icon name="lock-closed-outline"></ion-icon>
+        Inicio de sesión protegido con Firebase Authentication. Tus tareas se guardan cifradas en este dispositivo.
+      </p>
+      @if (usaEmulador) {
+        <p class="nota-seguridad modo-desarrollo" data-prueba="modo-emulador">
+          <ion-icon name="flask-outline"></ion-icon>
+          Modo desarrollo: usando el emulador local de Firebase.
+        </p>
+      }
+    </div>
+
+  </div>
+</ion-content>

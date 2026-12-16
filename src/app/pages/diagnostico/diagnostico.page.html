@@ -1,0 +1,136 @@
+<ion-header class="ion-no-border">
+  <ion-toolbar class="barra-superior">
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+    <ion-title>Diagnóstico</ion-title>
+    <ion-buttons slot="end">
+      <ion-button aria-label="Actualizar" (click)="actualizar()">
+        <ion-icon slot="icon-only" name="refresh-outline"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding contenido">
+  <div class="contenedor">
+
+    <!-- Dispositivo -->
+    <ion-card class="tarjeta-formulario" data-prueba="tarjeta-dispositivo">
+      <ion-card-content>
+        <div class="encabezado-tarjeta">
+          <span class="icono-tarjeta"><ion-icon name="phone-portrait-outline"></ion-icon></span>
+          <h2 class="titulo-seccion">Dispositivo</h2>
+          @if (info(); as i) {
+            <span class="insignia" [attr.data-tipo]="i.isVirtual ? 'emulador' : 'real'" data-prueba="tipo-dispositivo">
+              {{ i.isVirtual ? 'Emulador' : (i.platform === 'web' ? 'Navegador' : 'Dispositivo real') }}
+            </span>
+          }
+        </div>
+        @if (info(); as i) {
+          <dl class="datos">
+            <div><dt>Sistema</dt><dd data-prueba="sistema">{{ sistema(i) }}</dd></div>
+            <div><dt>Modelo</dt><dd>{{ i.manufacturer }} {{ i.model }}</dd></div>
+            <div><dt>WebView</dt><dd>{{ i.webViewVersion || 'No informado' }}</dd></div>
+            <div><dt>Batería</dt><dd>
+              @if (bateria()?.batteryLevel !== undefined && bateria()?.batteryLevel !== null) {
+                {{ (bateria()!.batteryLevel! * 100) | number: '1.0-0' }} %{{ bateria()!.isCharging ? ' · cargando' : '' }}
+              } @else { No disponible }
+            </dd></div>
+          </dl>
+        } @else {
+          <p class="vacio">Leyendo información del dispositivo…</p>
+        }
+      </ion-card-content>
+    </ion-card>
+
+    <!-- Rendimiento -->
+    <ion-card class="tarjeta-formulario" data-prueba="tarjeta-rendimiento">
+      <ion-card-content>
+        <div class="encabezado-tarjeta">
+          <span class="icono-tarjeta" data-tipo="rendimiento"><ion-icon name="speedometer-outline"></ion-icon></span>
+          <h2 class="titulo-seccion">Rendimiento</h2>
+        </div>
+        <dl class="datos">
+          <div><dt>Arranque de la app</dt><dd data-prueba="arranque">{{ resumen().arranqueMs ?? '—' }} ms</dd></div>
+          @for (op of operaciones(); track op[0]) {
+            <div><dt>{{ op[0] }}</dt><dd>{{ op[1] }} ms</dd></div>
+          }
+          <div><dt>Peticiones a APIs</dt><dd>
+            {{ resumen().peticiones }}
+            @if (resumen().promedioPeticionMs !== null) { · promedio {{ resumen().promedioPeticionMs }} ms · máx. {{ resumen().peticionMasLentaMs }} ms }
+          </dd></div>
+          <div><dt>Bloqueos de pantalla (&gt; 50 ms)</dt><dd [class.alerta]="resumen().tareasLargas > 0">
+            {{ resumen().tareasLargas }}@if (resumen().tareasLargas) { · máx. {{ resumen().tareaLargaMaximaMs }} ms }
+          </dd></div>
+          <div><dt>Memoria usada</dt><dd>{{ resumen().memoriaMb !== null ? resumen().memoriaMb + ' MB' : 'No disponible' }}</dd></div>
+        </dl>
+      </ion-card-content>
+    </ion-card>
+
+    <!-- Estado -->
+    <ion-card class="tarjeta-formulario">
+      <ion-card-content>
+        <div class="encabezado-tarjeta">
+          <span class="icono-tarjeta" data-tipo="estado"><ion-icon name="pulse-outline"></ion-icon></span>
+          <h2 class="titulo-seccion">Estado</h2>
+        </div>
+        <dl class="datos">
+          <div><dt>Conexión</dt><dd data-prueba="conexion">{{ sincronizacion.enLinea() ? 'En línea' : 'Sin conexión' }}</dd></div>
+          <div><dt>Cambios por sincronizar</dt><dd>{{ sincronizacion.pendientes() }}</dd></div>
+          <div><dt>Permiso de cámara</dt><dd>{{ textosPermiso[permisos.estados().camara] }}</dd></div>
+          <div><dt>Permiso de ubicación</dt><dd>{{ textosPermiso[permisos.estados().ubicacion] }}</dd></div>
+          <div><dt>Autenticación</dt><dd>Firebase{{ auth.usaEmulador ? ' (emulador local)' : '' }} · {{ auth.verificado() ? 'correo verificado' : 'correo sin verificar' }}</dd></div>
+          <div><dt>Datos locales</dt><dd><ion-icon name="lock-closed-outline"></ion-icon> Cifrados con AES-GCM 256 · {{ tareas.total() }} tarea(s)</dd></div>
+        </dl>
+      </ion-card-content>
+    </ion-card>
+
+    <!-- Registro -->
+    <ion-card class="tarjeta-formulario" data-prueba="tarjeta-registro">
+      <ion-card-content>
+        <div class="encabezado-tarjeta">
+          <span class="icono-tarjeta" data-tipo="registro"><ion-icon name="bug-outline"></ion-icon></span>
+          <h2 class="titulo-seccion">Registro de eventos</h2>
+          @if (totalErrores()) { <span class="insignia" data-tipo="error">{{ totalErrores() }} error(es)</span> }
+        </div>
+
+        <ion-segment class="filtros" [value]="filtro()" (ionChange)="cambiarFiltro($event.detail.value)">
+          <ion-segment-button value="todos"><ion-label>Todos</ion-label></ion-segment-button>
+          <ion-segment-button value="advertencia"><ion-label>Advertencias</ion-label></ion-segment-button>
+          <ion-segment-button value="error"><ion-label>Errores</ion-label></ion-segment-button>
+        </ion-segment>
+
+        <ul class="registro" data-prueba="registro">
+          @for (e of entradas(); track e.id) {
+            <li [attr.data-nivel]="e.nivel">
+              <div class="linea">
+                <span class="hora">{{ e.fecha | date: 'HH:mm:ss' }}</span>
+                <span class="nivel">{{ etiquetas[e.nivel] }}</span>
+                <span class="origen">{{ e.origen }}</span>
+              </div>
+              <p>{{ e.mensaje }}</p>
+              @if (e.detalle && e.nivel === 'error') { <pre>{{ e.detalle }}</pre> }
+            </li>
+          } @empty {
+            <li class="vacio">No hay eventos con este filtro.</li>
+          }
+        </ul>
+
+        <div class="acciones">
+          <ion-button fill="outline" size="small" class="boton-permiso" (click)="copiar()">
+            <ion-icon slot="start" name="copy-outline"></ion-icon> Copiar
+          </ion-button>
+          <ion-button fill="outline" size="small" class="boton-permiso" (click)="limpiar()">
+            <ion-icon slot="start" name="trash-outline"></ion-icon> Limpiar
+          </ion-button>
+          <ion-button fill="outline" size="small" class="boton-permiso" data-prueba="provocar-error" (click)="provocarError()">
+            <ion-icon slot="start" name="flash-outline"></ion-icon> Probar error
+          </ion-button>
+        </div>
+        <p class="nota">Cada evento también aparece en Logcat y en chrome://inspect con el prefijo <code>[MisTareas]</code>.</p>
+      </ion-card-content>
+    </ion-card>
+
+  </div>
+</ion-content>

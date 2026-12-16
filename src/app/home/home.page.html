@@ -1,21 +1,368 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-title> Blank </ion-title>
+<ion-header class="ion-no-border">
+  <ion-toolbar class="barra-superior">
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+    <ion-title>Mis Tareas</ion-title>
+    <ion-buttons slot="end">
+      <ion-button
+        class="boton-nube"
+        aria-label="Sincronizar ahora"
+        [attr.data-estado]="sincronizacion.estado()"
+        [disabled]="sincronizacion.sincronizando()"
+        (click)="sincronizarAhora()">
+        @if (sincronizacion.sincronizando()) {
+          <ion-spinner name="crescent"></ion-spinner>
+        } @else {
+          <ion-icon slot="icon-only" [name]="iconoSincronizacion"></ion-icon>
+        }
+        @if (sincronizacion.pendientes() > 0 && !sincronizacion.sincronizando()) {
+          <ion-badge class="badge-nube">{{ sincronizacion.pendientes() }}</ion-badge>
+        }
+      </ion-button>
+    </ion-buttons>
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Blank</ion-title>
-    </ion-toolbar>
-  </ion-header>
+<ion-content class="ion-padding contenido">
+  <div class="contenedor">
 
-  <div id="container">
-    <strong>Ready to create an app?</strong>
-    <p>
-      Start with Ionic
-      <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a>
-    </p>
+    <!-- Bienvenida y progreso -->
+    <section class="bienvenida">
+      <div class="bienvenida-texto">
+        <span class="saludo">
+          <ion-icon [name]="iconoSaludo"></ion-icon>
+          {{ saludo }}
+        </span>
+        <h1>Organiza tu día</h1>
+        <p class="fecha">{{ fechaHoy }}</p>
+      </div>
+
+      <div class="anillo" [attr.aria-label]="'Progreso ' + porcentaje() + ' por ciento'">
+        <svg viewBox="0 0 80 80">
+          <circle class="anillo-fondo" cx="40" cy="40" r="34"></circle>
+          <circle
+            class="anillo-valor"
+            cx="40" cy="40" r="34"
+            [attr.stroke-dasharray]="circunferencia"
+            [attr.stroke-dashoffset]="desfaseCirculo()">
+          </circle>
+        </svg>
+        <span class="anillo-numero" [appSalto]="porcentaje()">{{ porcentaje() }}%</span>
+      </div>
+    </section>
+
+    <!-- Estadísticas -->
+    <section class="estadisticas">
+      <div class="estadistica lavanda">
+        <ion-icon name="list-outline"></ion-icon>
+        <strong [appSalto]="total()">{{ total() }}</strong>
+        <span>Total</span>
+      </div>
+      <div class="estadistica durazno">
+        <ion-icon name="time-outline"></ion-icon>
+        <strong [appSalto]="pendientes()">{{ pendientes() }}</strong>
+        <span>Pendientes</span>
+      </div>
+      <div class="estadistica menta">
+        <ion-icon name="checkmark-done-outline"></ion-icon>
+        <strong [appSalto]="completadas()">{{ completadas() }}</strong>
+        <span>Completadas</span>
+      </div>
+    </section>
+
+    <!-- Mascota -->
+    <a class="tarjeta-mascota" routerLink="/mascota" [attr.data-animo]="mascota.animo()">
+      <app-mascota
+        [animo]="mascota.animo()"
+        [etapa]="mascota.etapa()"
+        [tamano]="96"
+        [alimentadaEn]="mascota.ultimaComida()">
+      </app-mascota>
+
+      <div class="mascota-info">
+        <div class="mascota-titulo">
+          <strong>{{ mascota.nombre() }}</strong>
+          <span class="nivel-mascota">Nivel {{ mascota.nivel() }}</span>
+        </div>
+        <p class="mascota-mensaje">{{ mascota.mensaje() }}</p>
+
+        <div class="mini-barra" [class.baja]="mascota.energia() < 40">
+          <span class="mini-etiqueta">Energía</span>
+          <div class="mini-pista"><div class="mini-relleno" [style.width.%]="mascota.energia()"></div></div>
+        </div>
+        <div class="mini-barra xp">
+          <span class="mini-etiqueta">XP</span>
+          <div class="mini-pista">
+            <div class="mini-relleno" [style.width.%]="(mascota.xpDelNivel() / mascota.xpPorNivel) * 100"></div>
+          </div>
+        </div>
+      </div>
+    </a>
+
+    <!-- Formulario de nueva tarea -->
+    <ion-card class="tarjeta-formulario">
+      <ion-card-content>
+        <h2 class="titulo-seccion">Nueva tarea</h2>
+        <p class="subtitulo-seccion">Completa los datos y presiona guardar</p>
+
+        <ion-item lines="none" class="campo">
+          <ion-input
+            name="titulo"
+            label="Título"
+            labelPlacement="stacked"
+            placeholder="Ej: Estudiar para la prueba"
+            [(ngModel)]="titulo"
+            [maxlength]="60"
+            [counter]="true"
+            [clearInput]="true">
+          </ion-input>
+        </ion-item>
+
+        <ion-item lines="none" class="campo">
+          <ion-input
+            name="descripcion"
+            label="Descripción"
+            labelPlacement="stacked"
+            placeholder="Ej: Repasar componentes de Ionic"
+            [(ngModel)]="descripcion"
+            [maxlength]="140"
+            [counter]="true"
+            [clearInput]="true"
+            (keyup.enter)="guardar()">
+          </ion-input>
+        </ion-item>
+
+        <div class="grupo">
+          <span class="grupo-titulo">Imagen</span>
+          <app-selector-imagen
+            [(imagen)]="imagen"
+            [(avatar)]="avatar"
+            [categoria]="categoria">
+          </app-selector-imagen>
+        </div>
+
+        <div class="grupo">
+          <span class="grupo-titulo">Prioridad</span>
+          <div class="opciones-prioridad">
+            @for (p of prioridades; track p.valor) {
+              <ion-chip
+                class="chip-prioridad"
+                [attr.data-prioridad]="p.valor"
+                [class.activa]="prioridad === p.valor"
+                (click)="prioridad = p.valor">
+                <ion-icon name="flag-outline"></ion-icon>
+                <ion-label>{{ p.etiqueta }}</ion-label>
+              </ion-chip>
+            }
+          </div>
+        </div>
+
+        <ion-item lines="none" class="campo">
+          <ion-select
+            label="Categoría"
+            labelPlacement="stacked"
+            interface="popover"
+            [(ngModel)]="categoria">
+            @for (c of categorias; track c.valor) {
+              <ion-select-option [value]="c.valor">{{ c.etiqueta }}</ion-select-option>
+            }
+          </ion-select>
+        </ion-item>
+
+        <ion-item lines="none" class="campo campo-ubicacion">
+          <ion-icon slot="start" name="location-outline" aria-hidden="true"></ion-icon>
+          <ion-toggle
+            data-prueba="interruptor-ubicacion"
+            justify="space-between"
+            [checked]="registrarUbicacion()"
+            (ionChange)="cambiarRegistroUbicacion($event.detail.checked)">
+            <span class="texto-toggle">
+              Registrar mi ubicación
+              <small>Se guarda el lugar donde creas la tarea</small>
+            </span>
+          </ion-toggle>
+        </ion-item>
+
+        <ion-button
+          expand="block"
+          class="boton-principal"
+          (click)="guardar()"
+          [disabled]="!titulo.trim() || guardando()">
+          @if (guardando()) {
+            <ion-spinner slot="start" name="crescent"></ion-spinner>
+            {{ registrarUbicacion() ? 'Obteniendo ubicación...' : 'Guardando...' }}
+          } @else {
+            <ion-icon slot="start" name="add-circle"></ion-icon>
+            Guardar tarea
+          }
+        </ion-button>
+      </ion-card-content>
+    </ion-card>
+
+    <!-- Lista de tareas -->
+    <section class="seccion-lista">
+      <div class="encabezado-lista">
+        <h2 class="titulo-seccion">Lista de tareas</h2>
+        <span class="contador" [appSalto]="tareasVisibles().length">{{ tareasVisibles().length }}</span>
+      </div>
+
+      <ion-searchbar
+        class="buscador"
+        placeholder="Buscar por título o descripción"
+        [debounce]="200"
+        [value]="busqueda()"
+        (ionInput)="cambiarBusqueda($event.detail.value)">
+      </ion-searchbar>
+
+      <ion-segment
+        class="filtros"
+        [value]="filtro()"
+        (ionChange)="cambiarFiltro($event.detail.value)">
+        <ion-segment-button value="todas">
+          <ion-label>Todas</ion-label>
+        </ion-segment-button>
+        <ion-segment-button value="pendientes">
+          <ion-label>Pendientes</ion-label>
+        </ion-segment-button>
+        <ion-segment-button value="completadas">
+          <ion-label>Hechas</ion-label>
+        </ion-segment-button>
+      </ion-segment>
+
+      @if (tareasVisibles().length > 0) {
+        <ion-list class="lista" lines="none" animate.enter="aparece-suave">
+          @for (tarea of tareasVisibles(); track tarea.id) {
+            <ion-item
+              class="tarea"
+              animate.enter="tarea-entra"
+              animate.leave="tarea-sale"
+              [style.--orden]="$index"
+              [class.hecha]="tarea.completada"
+              [attr.data-prioridad]="tarea.prioridad">
+              <ion-checkbox
+                slot="start"
+                aria-label="Marcar como completada"
+                [checked]="tarea.completada"
+                (ionChange)="alternar(tarea)">
+              </ion-checkbox>
+
+              <app-avatar-tarea
+                class="avatar-lista"
+                [imagen]="tarea.imagen"
+                [avatar]="tarea.avatar"
+                [categoria]="tarea.categoria"
+                [tamano]="52">
+              </app-avatar-tarea>
+
+              <ion-label class="ion-text-wrap">
+                <h3>{{ tarea.titulo }}</h3>
+                <p class="descripcion">{{ tarea.descripcion || 'Sin descripción' }}</p>
+                <div class="etiquetas">
+                  <span class="etiqueta prioridad" [attr.data-prioridad]="tarea.prioridad">
+                    {{ tarea.prioridad }}
+                  </span>
+                  <span class="etiqueta categoria">
+                    <ion-icon [name]="iconoCategoria(tarea.categoria)"></ion-icon>
+                    {{ etiquetaCategoria(tarea.categoria) }}
+                  </span>
+                  @if (tarea.origen === 'importada') {
+                    <span class="etiqueta origen">
+                      <ion-icon name="download-outline"></ion-icon>
+                      Importada
+                    </span>
+                  }
+                  <span class="fecha-tarea">{{ tarea.creada | date: 'dd/MM HH:mm' }}</span>
+                  <span
+                    class="estado-nube"
+                    [class.pendiente]="!tarea.sincronizada"
+                    [attr.aria-label]="tarea.sincronizada ? 'Sincronizada' : 'Pendiente de sincronizar'"
+                    [attr.title]="tarea.sincronizada ? 'Sincronizada' : 'Pendiente de sincronizar'">
+                    <ion-icon [name]="tarea.sincronizada ? 'cloud-done-outline' : 'cloud-upload-outline'"></ion-icon>
+                  </span>
+                </div>
+                @if (tarea.ubicacion) {
+                  <p class="ubicacion-tarea">
+                    <ion-icon name="location-outline"></ion-icon>
+                    {{ textoUbicacion(tarea) }}
+                  </p>
+                }
+              </ion-label>
+
+              <div slot="end" class="acciones">
+                <ion-button
+                  fill="clear"
+                  class="boton-icono editar"
+                  aria-label="Editar tarea"
+                  [routerLink]="['/tarea', tarea.id]">
+                  <ion-icon slot="icon-only" name="create-outline"></ion-icon>
+                </ion-button>
+                <ion-button
+                  fill="clear"
+                  class="boton-icono eliminar"
+                  aria-label="Eliminar tarea"
+                  (click)="confirmarEliminar(tarea)">
+                  <ion-icon slot="icon-only" name="trash-outline"></ion-icon>
+                </ion-button>
+              </div>
+            </ion-item>
+          }
+        </ion-list>
+      } @else {
+        <div class="vacio" animate.enter="aparece-suave">
+          <div class="vacio-icono">
+            <ion-icon name="sparkles-outline"></ion-icon>
+          </div>
+          <h3>{{ mensajeVacio }}</h3>
+          <p>Agrega una tarea con el formulario de arriba</p>
+        </div>
+      }
+
+      @if (completadas() > 0) {
+        <ion-button
+          expand="block"
+          fill="outline"
+          class="boton-secundario"
+          animate.enter="aparece-suave"
+          animate.leave="desaparece-suave"
+          (click)="confirmarLimpiar()">
+          <ion-icon slot="start" name="trash-outline"></ion-icon>
+          Limpiar completadas
+        </ion-button>
+      }
+    </section>
+
   </div>
+
+  <!-- Celebración al completar todas las tareas -->
+  @if (celebrando()) {
+    <div
+      class="celebracion"
+      role="button"
+      tabindex="0"
+      aria-label="Cerrar celebración"
+      animate.enter="aparece-suave"
+      animate.leave="desaparece-suave"
+      (click)="celebrando.set(false)"
+      (keyup.enter)="celebrando.set(false)">
+      @for (c of confeti; track $index) {
+        <span
+          class="confeti"
+          [class.redondo]="c.redondo"
+          [style.left.%]="c.izquierda"
+          [style.background]="c.color"
+          [style.animation-delay.ms]="c.retraso"
+          [style.animation-duration.ms]="c.duracion"
+          [style.--giro.deg]="c.giro">
+        </span>
+      }
+      <div class="mensaje-celebracion">
+        <div class="trofeo">
+          <ion-icon name="trophy-outline"></ion-icon>
+        </div>
+        <h2>Completaste todas tus tareas</h2>
+        <p>Excelente trabajo, te mereces un descanso</p>
+      </div>
+    </div>
+  }
 </ion-content>

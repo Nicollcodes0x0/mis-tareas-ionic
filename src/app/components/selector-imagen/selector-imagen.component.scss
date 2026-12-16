@@ -1,0 +1,119 @@
+:host {
+  display: block;
+}
+
+.selector {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.vista-previa {
+  position: relative;
+}
+
+.quitar {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  padding: 0;
+  border: 0;
+  background: #ffffff;
+  border-radius: 50%;
+  line-height: 0;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  animation: entrar 0.3s ease;
+
+  ion-icon {
+    font-size: 24px;
+    color: #db6f9b;
+  }
+}
+
+.opciones {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.botones-foto {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.boton-foto ion-spinner {
+  width: 16px;
+  height: 16px;
+  margin-inline-end: 6px;
+}
+
+.boton-foto {
+  --border-color: #d9c8e6;
+  --border-width: 2px;
+  --border-radius: 999px;
+  --color: var(--pastel-texto);
+  margin: 0;
+  font-weight: 700;
+  text-transform: none;
+}
+
+.error {
+  font-size: 12px;
+  font-weight: 600;
+  color: #db6f9b;
+}
+
+.texto-avatares {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--pastel-texto-suave);
+  margin: 0 0 8px 2px;
+}
+
+.avatares {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 4px 2px 8px;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.opcion-avatar {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border: 2px solid transparent;
+  border-radius: 30%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.2s ease;
+
+  ion-icon {
+    font-size: 22px;
+  }
+
+  &:hover {
+    transform: translateY(-3px);
+  }
+
+  &.activo {
+    border-color: currentColor;
+    transform: scale(1.12);
+  }
+}
+
+@keyframes entrar {
+  from { transform: scale(0); }
+  to   { transform: scale(1); }
+}

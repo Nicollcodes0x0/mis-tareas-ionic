@@ -1,0 +1,70 @@
+<div class="selector">
+  <div class="vista-previa">
+    <app-avatar-tarea
+      [imagen]="imagen()"
+      [avatar]="avatar()"
+      [categoria]="categoria()"
+      [tamano]="72">
+    </app-avatar-tarea>
+
+    @if (imagen()) {
+      <button type="button" class="quitar" aria-label="Quitar foto" (click)="quitarImagen()">
+        <ion-icon name="close-circle"></ion-icon>
+      </button>
+    }
+  </div>
+
+  <div class="opciones">
+    <div class="botones-foto">
+      <ion-button
+        fill="outline"
+        size="small"
+        class="boton-foto"
+        data-prueba="tomar-foto"
+        [disabled]="!!cargando()"
+        (click)="tomarFoto()">
+        @if (cargando() === 'camara') {
+          <ion-spinner slot="start" name="crescent"></ion-spinner>
+        } @else {
+          <ion-icon slot="start" name="camera-outline"></ion-icon>
+        }
+        Tomar foto
+      </ion-button>
+      <ion-button
+        fill="outline"
+        size="small"
+        class="boton-foto"
+        [disabled]="!!cargando()"
+        (click)="elegirDeGaleria()">
+        @if (cargando() === 'galeria') {
+          <ion-spinner slot="start" name="crescent"></ion-spinner>
+        } @else {
+          <ion-icon slot="start" name="images-outline"></ion-icon>
+        }
+        Galería
+      </ion-button>
+    </div>
+
+    @if (error()) {
+      <span class="error" role="alert">{{ error() }}</span>
+    }
+  </div>
+</div>
+
+<span class="texto-avatares">O elige un avatar</span>
+<div class="avatares" role="listbox" aria-label="Avatares">
+  @for (a of avatares; track a.clave) {
+    <button
+      type="button"
+      class="opcion-avatar"
+      role="option"
+      [attr.aria-label]="a.etiqueta"
+      [attr.aria-selected]="avatar() === a.clave"
+      [class.activo]="avatar() === a.clave && !imagen()"
+      [style.background]="a.fondo"
+      [style.color]="a.color"
+      (click)="elegirAvatar(a.clave)">
+      <ion-icon [name]="a.icono"></ion-icon>
+    </button>
+  }
+</div>

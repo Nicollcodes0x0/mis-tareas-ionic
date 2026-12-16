@@ -1,0 +1,265 @@
+:host {
+  --tamano: 160px;
+  position: relative;
+  display: inline-block;
+  width: var(--tamano);
+  height: calc(var(--tamano) * 1.05);
+  flex-shrink: 0;
+}
+
+.dibujo {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+/* ---------- Partes del cuerpo ---------- */
+.cuerpo {
+  transform-box: view-box;
+  transform-origin: 100px 190px;
+  animation: respirar 2.6s ease-in-out infinite;
+}
+
+.sombra {
+  fill: rgba(120, 90, 140, 0.12);
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: sombra 2.6s ease-in-out infinite;
+}
+
+.brillo {
+  fill: rgba(255, 255, 255, 0.55);
+}
+
+.tallo {
+  fill: none;
+  stroke: #6cbf8f;
+  stroke-width: 4;
+  stroke-linecap: round;
+}
+
+.hoja {
+  fill: #8fdcb3;
+}
+
+.brote {
+  transform-box: view-box;
+  transform-origin: 100px 46px;
+  animation: brote 3s ease-in-out infinite;
+}
+
+.petalo {
+  fill: #ffc8dd;
+}
+
+.centro-flor {
+  fill: #ffe08a;
+}
+
+.flor {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: girar-flor 8s linear infinite;
+}
+
+.brazo {
+  transform-box: fill-box;
+  transform-origin: top center;
+
+  &.izquierdo { animation: saludar-izq 2.6s ease-in-out infinite; }
+  &.derecho   { animation: saludar-der 2.6s ease-in-out infinite; }
+}
+
+.ojo {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: parpadear 4.5s ease-in-out infinite;
+}
+
+.pupila {
+  fill: #4f4257;
+}
+
+.reflejo {
+  fill: #ffffff;
+}
+
+.ojo-cerrado {
+  fill: none;
+  stroke: #4f4257;
+  stroke-width: 4;
+  stroke-linecap: round;
+}
+
+.mejilla {
+  fill: #ffb9d0;
+  opacity: 0.75;
+}
+
+.boca {
+  fill: #8a4a5e;
+}
+
+.boca-linea {
+  fill: none;
+  stroke: #8a4a5e;
+  stroke-width: 3.5;
+  stroke-linecap: round;
+}
+
+.masticando {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: masticar 0.28s ease-in-out infinite;
+}
+
+.gota {
+  fill: #bde3f7;
+  animation: gota 2s ease-in infinite;
+}
+
+.z {
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 700;
+  fill: #a898c0;
+  opacity: 0;
+  animation: flotar-z 2.4s ease-in-out infinite;
+
+  &.z1 { font-size: 14px; }
+  &.z2 { font-size: 18px; animation-delay: 0.6s; }
+  &.z3 { font-size: 22px; animation-delay: 1.2s; }
+}
+
+/* ---------- Estados ---------- */
+:host([data-animo='dormido']) .cuerpo {
+  animation: respirar-lento 4s ease-in-out infinite;
+}
+
+:host([data-animo='dormido']) .brazo,
+:host([data-animo='dormido']) .ojo,
+:host([data-animo='hambriento']) .brazo {
+  animation: none;
+}
+
+:host([data-animo='hambriento']) .brote {
+  animation: brote-caido 3s ease-in-out infinite;
+}
+
+:host(.comiendo) .cuerpo,
+:host(.alegre) .cuerpo {
+  animation: saltar 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) 2;
+}
+
+:host(.comiendo) .sombra,
+:host(.alegre) .sombra {
+  animation: sombra-salto 0.5s ease 2;
+}
+
+/* ---------- Corazones ---------- */
+.corazones {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.corazon {
+  position: absolute;
+  top: 30%;
+  left: 50%;
+  font-size: calc(var(--tamano) * 0.14);
+  color: #ff8fb8;
+  opacity: 0;
+  animation: corazon 1.3s ease-out forwards;
+
+  &.c1 { --x: -60%; animation-delay: 0s; }
+  &.c2 { --x: 70%;  animation-delay: 0.15s; color: #ffb3cf; }
+  &.c3 { --x: -140%; animation-delay: 0.3s; font-size: calc(var(--tamano) * 0.1); }
+  &.c4 { --x: 150%; animation-delay: 0.42s; font-size: calc(var(--tamano) * 0.11); color: #ffa0c4; }
+}
+
+/* ---------- Animaciones ---------- */
+@keyframes respirar {
+  0%, 100% { transform: scale(1, 1); }
+  50%      { transform: scale(1.03, 0.97); }
+}
+
+@keyframes respirar-lento {
+  0%, 100% { transform: scale(1, 1); }
+  50%      { transform: scale(1.04, 0.95); }
+}
+
+@keyframes sombra {
+  0%, 100% { transform: scaleX(1); }
+  50%      { transform: scaleX(1.06); }
+}
+
+@keyframes saltar {
+  0%   { transform: translateY(0) scale(1, 1); }
+  30%  { transform: translateY(0) scale(1.08, 0.9); }
+  60%  { transform: translateY(-22px) scale(0.95, 1.06); }
+  100% { transform: translateY(0) scale(1, 1); }
+}
+
+@keyframes sombra-salto {
+  0%, 100% { transform: scaleX(1); opacity: 1; }
+  60%      { transform: scaleX(0.7); opacity: 0.6; }
+}
+
+@keyframes parpadear {
+  0%, 92%, 100% { transform: scaleY(1); }
+  95%           { transform: scaleY(0.1); }
+}
+
+@keyframes masticar {
+  0%, 100% { transform: scaleY(1); }
+  50%      { transform: scaleY(0.4); }
+}
+
+@keyframes brote {
+  0%, 100% { transform: rotate(-6deg); }
+  50%      { transform: rotate(6deg); }
+}
+
+@keyframes brote-caido {
+  0%, 100% { transform: rotate(18deg); }
+  50%      { transform: rotate(24deg); }
+}
+
+@keyframes girar-flor {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes saludar-izq {
+  0%, 100% { transform: rotate(8deg); }
+  50%      { transform: rotate(-6deg); }
+}
+
+@keyframes saludar-der {
+  0%, 100% { transform: rotate(-8deg); }
+  50%      { transform: rotate(6deg); }
+}
+
+@keyframes gota {
+  0%   { opacity: 0; transform: translateY(-4px); }
+  30%  { opacity: 1; }
+  100% { opacity: 0; transform: translateY(12px); }
+}
+
+@keyframes flotar-z {
+  0%   { opacity: 0; transform: translate(0, 6px); }
+  40%  { opacity: 1; }
+  100% { opacity: 0; transform: translate(8px, -10px); }
+}
+
+@keyframes corazon {
+  0%   { opacity: 0; transform: translate(-50%, 0) scale(0.4); }
+  25%  { opacity: 1; }
+  100% { opacity: 0; transform: translate(var(--x), calc(var(--tamano) * -0.45)) scale(1.15); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

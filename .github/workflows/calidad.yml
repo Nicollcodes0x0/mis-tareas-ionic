@@ -1,0 +1,36 @@
+# Auditoría periódica: se ejecuta en cada cambio y automáticamente todos los lunes.
+# Corre las pruebas unitarias, las pruebas en navegador y la auditoría de seguridad.
+name: Calidad y seguridad
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 11 * * 1'
+
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Instalar dependencias
+        run: |
+          npm install --no-audit --no-fund
+          node scripts/configurar-u3.mjs
+      - name: Pruebas unitarias y de integración
+        run: npm run test:unit
+      - name: Auditoría de seguridad
+        run: npm run auditoria
+      - name: Pruebas en navegador (Playwright + emulador de Firebase)
+        run: |
+          npx playwright install --with-deps chromium
+          npm run test:e2e
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reportes
+          path: reportes/
