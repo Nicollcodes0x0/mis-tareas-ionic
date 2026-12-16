@@ -4,9 +4,9 @@
 FILTRO="$1"
 mkdir -p reportes/capturas
 
-# Emulador más estable en la nube: sin avisos de "no responde" y sin el launcher, que consume recursos.
+# Emulador más estable en la nube: sin avisos de "no responde".
+# (No se desactiva el launcher: sin pantalla de inicio, Android entra en "FallbackHome" y el emulador se cae.)
 adb shell settings put global hide_error_dialogs 1 || true
-adb shell pm disable-user --user 0 com.google.android.apps.nexuslauncher || true
 adb shell input keyevent 82 || true
 sleep 15
 
