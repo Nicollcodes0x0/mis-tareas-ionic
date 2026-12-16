@@ -3,7 +3,7 @@
  * y el comportamiento cuando se revoca el permiso.
  */
 const {
-  abrirApp, capturar, cerrar, crearCuenta, escribirTarea, esperar, esperarAviso, guardarTarea,
+  abrirApp, capturar, cerrar, crearCuenta, escribirTarea, esperar, esperarAviso, fijarGps, guardarTarea,
   irAWeb, primeraTarea, registrarUbicacion, responderAlerta, responderPermiso, shell,
 } = require('../ayudantes.cjs');
 const { PAQUETE, SANTIAGO, VALPARAISO } = require('../configuracion.cjs');
@@ -12,7 +12,7 @@ describe('GPS y permisos de ubicación en el emulador', () => {
   let driver;
   beforeAll(async () => {
     driver = await abrirApp();
-    await driver.setGeoLocation(SANTIAGO);
+    await fijarGps(driver, SANTIAGO);
     await crearCuenta(driver, 'Gps');
   });
   afterAll(() => cerrar(driver, 'gps'));
@@ -33,7 +33,7 @@ describe('GPS y permisos de ubicación en el emulador', () => {
   });
 
   test('usa la nueva ubicación cuando el GPS del emulador cambia de ciudad', async () => {
-    await driver.setGeoLocation(VALPARAISO);
+    await fijarGps(driver, VALPARAISO);
     await new Promise(r => setTimeout(r, 3000));
     await escribirTarea(driver, 'Tarea en Valparaíso');
     await guardarTarea(driver);
@@ -41,7 +41,10 @@ describe('GPS y permisos de ubicación en el emulador', () => {
     await driver.waitUntil(
       () => driver.execute(() => [...document.querySelectorAll('app-home ion-item.tarea')].some(t => t.textContent.includes('Valparaíso'))),
       { timeout: 45_000, timeoutMsg: 'La tarea no apareció en la lista' },
-    );
+    ).catch(async error => {
+      await capturar(driver, 'falla-cambio-de-ciudad');
+      throw error;
+    });
     const alertas = await driver.execute(() => document.querySelectorAll('ion-alert').length);
     expect(alertas).toBe(0);
   });

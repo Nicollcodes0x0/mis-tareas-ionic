@@ -81,7 +81,10 @@ async function irANativo(driver) {
 
 async function esperar(driver, selector, timeout = 20_000) {
   const elemento = await driver.$(selector);
-  await elemento.waitForDisplayed({ timeout });
+  await elemento.waitForExist({ timeout });
+  // En pantallas apaisadas (tablet) el elemento puede quedar fuera de la vista: se desplaza hasta él.
+  await driver.execute(el => el.scrollIntoView({ block: 'center' }), elemento).catch(() => undefined);
+  await elemento.waitForDisplayed({ timeout: 10_000 });
   return elemento;
 }
 
@@ -102,6 +105,16 @@ async function esperarUrl(driver, fragmento, timeout = 20_000) {
   });
 }
 
+/**
+ * Cambia la ubicación del GPS del emulador con "adb emu geo fix" (primero longitud, luego latitud)
+ * y vuelve a poner la app en primer plano.
+ */
+async function fijarGps(driver, { latitude, longitude }) {
+  execFileSync(rutaAdb(), ['-s', DISPOSITIVO, 'emu', 'geo', 'fix', String(longitude), String(latitude)], { stdio: 'ignore' });
+  await driver.activateApp(PAQUETE);
+  await irAWeb(driver);
+}
+
 /** Correo único para cada prueba, así se puede repetir sin "cuenta ya existe". */
 function correoUnico(nombre = 'prueba') {
   return `${nombre}.${Date.now()}.${Math.floor(Math.random() * 1e4)}@correo.cl`;
@@ -120,7 +133,7 @@ async function crearCuenta(driver, nombre = 'Nicoll') {
 }
 
 /** Hace clic en un botón de una alerta de Ionic según su texto. */
-async function responderAlerta(driver, texto, timeout = 15_000) {
+async function responderAlerta(driver, texto, timeout = 30_000) {
   await driver.waitUntil(
     () =>
       driver.execute(t => {
@@ -238,6 +251,7 @@ module.exports = {
   crearCuenta,
   escribir,
   escribirTarea,
+  fijarGps,
   esperar,
   esperarAviso,
   esperarUrl,
