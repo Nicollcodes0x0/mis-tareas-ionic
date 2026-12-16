@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="tareas_kRpGwz6lplQpsQoh0BER1X08VvEb">enc:v1:oxGNMW0Mhp2XqQFN:p+dxnu5CizOfhvfUU4+JybbO5wyHQ9TEqzQxcW6qrgSlXlqBk4uW/CSFdY89zGBh+2uycFF8quZ6tviyR0HS/gLJACCGeHjDL2fDPn4UelEnseEhnfC4nk0JCM1c5Zhjp5qtEtxZopN1RBUXwoMD8TqrmF2Iy3D+zqhACKM/ptUGDNMD8+yv4iPz2SOkBx8I3vuHN9S4vtwDKPohyOJV45Hhxl1HtDxDVGkRY/38ixnp2+wOa7q3XBB4pdh6+QjnJP/S3zfJcv+HNFSD+oQYqLNzvCFuSYe+zD3ylZeSzdI5P+sNutgHnN2S1xCeVdXnP2rp6RKjoU3zBuAYJDE3/1fos35A/159yji3SbrHjwdlZ50YP2zqMVghahzUrHEI3bLzkFHFdmPQZBAovbFm2BqL+edCYzFc7ZdsAFjne3hzcpM3zUAaqi9Nnh/Z5WNvbyQfBgDPYH9m0WnjIA==</string>
+    <string name="mascota_kRpGwz6lplQpsQoh0BER1X08VvEb">enc:v1:sA+V4YT50QtGFTV/:i381qav3wfDHYAcB4DrxUkdvyGl8CxmxD6o0Ouu6KFS7TjWl58nv6DDp8UpQQ7ZqWASEv3QCqEa5b0wbi2CySNi+ma8uESssnKnlYfEGLQgz7vLGHnv2Up75v+YwfcwhIbhKBc+zt5qrdN8Tn4dXP0MZWTAWDA==</string>
+    <string name="eliminaciones_kRpGwz6lplQpsQoh0BER1X08VvEb">enc:v1:EyVTG2uWqanpcPco:w8910YPD4J+Su5iULELh7DLR</string>
+    <string name="migracion-version-1">true</string>
+    <string name="migracion-mascota-version-1">true</string>
+    <string name="registrar-ubicacion">false</string>
+</map>

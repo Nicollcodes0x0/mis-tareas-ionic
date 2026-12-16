@@ -1,0 +1,90 @@
+12-16 23:49:21.253 D/AndroidRuntime( 4743): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-16 23:49:21.261 I/AndroidRuntime( 4743): Using default boot image
+12-16 23:49:21.262 I/AndroidRuntime( 4743): Leaving lock profiling enabled
+12-16 23:49:21.363 D/nativeloader( 4743): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-16 23:49:21.438 D/AndroidRuntime( 4743): Calling main entry com.android.commands.am.Am
+12-16 23:49:26.769 W/earchbox:search( 1753): Long monitor contention with owner BG Thread #3 (2454) at void org.chromium.net.impl.CronetUrlRequest.start()(PG:18) waiters=0 in void org.chromium.net.impl.u.run() for 107ms
+12-16 23:49:28.261 I/ActivityManager(  522): Start proc 4965:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {cl.ipss.mistareas/org.chromium.content.app.SandboxedProcessService0:0}
+12-16 23:49:28.551 I/cr_WebViewApkApp( 4965): Launched version=113.0.5672.136 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-16 23:49:28.681 I/ActivityManager(  522): Start proc 5019:com.google.android.webview:webview_apk/u0a134 for service {com.google.android.webview/org.chromium.android_webview.nonembedded.AwComponentUpdateService}
+12-16 23:49:29.263 W/cr_AWNetworkFetcherTask( 5019): 	at org.chromium.android_webview.nonembedded.NetworkFetcherTask.download(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:48)
+12-16 23:49:30.530 E/Capacitor/Console( 4855): File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read properties of null (reading 'style')
+12-16 23:49:32.708 I/Capacitor/Console( 4855): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:32.712 I/Capacitor/Console( 4855): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:32.715 I/Capacitor/Console( 4855): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:32.770 I/Capacitor/Console( 4855): File: https://localhost/chunk-Dk2AdCnm.js - Line 7 - Msg: [MisTareas][app] La aplicación terminó de iniciar
+12-16 23:49:32.839 I/Capacitor/Console( 4855): File:  - Line 334 - Msg: {"value":null}
+12-16 23:49:32.844 I/Capacitor/Console( 4855): File:  - Line 334 - Msg: {"saveGallery":"prompt","readExternalStorage":"prompt","camera":"prompt","photos":"granted"}
+12-16 23:49:32.847 I/Capacitor/Console( 4855): File:  - Line 334 - Msg: {"coarseLocation":"prompt","location":"prompt"}
+12-16 23:49:32.980 I/Capacitor/Console( 4855): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:35.022 I/cr_CronetUrlRequestContext( 4273): destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@f400f81
+12-16 23:49:41.055 I/ActivityManager(  522): Killing 4965:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a195i0 (adj 0): isolated not needed
+12-16 23:49:43.454 I/ActivityManager(  522): Start proc 5295:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i1 for  {cl.ipss.mistareas/org.chromium.content.app.SandboxedProcessService0:0}
+12-16 23:49:43.519 I/cr_WebViewApkApp( 5295): Launched version=113.0.5672.136 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-16 23:49:43.537 E/chromium( 5262): [ERROR:simple_version_upgrade.cc(152)] Failed to write a new fake index.
+12-16 23:49:43.541 E/chromium( 5262): [ERROR:simple_file_enumerator.cc(21)] opendir /data/user/0/cl.ipss.mistareas/cache/WebView/Default/HTTP Cache/Code Cache/js: No such file or directory (2)
+12-16 23:49:43.542 E/chromium( 5262): [ERROR:simple_index_file.cc(614)] Could not reconstruct index from disk
+12-16 23:49:46.843 I/Capacitor/Console( 5262): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:46.864 I/Capacitor/Console( 5262): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:46.875 I/Capacitor/Console( 5262): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:46.935 I/Capacitor/Console( 5262): File: https://localhost/chunk-Dk2AdCnm.js - Line 7 - Msg: [MisTareas][app] La aplicación terminó de iniciar
+12-16 23:49:47.026 I/Capacitor/Console( 5262): File:  - Line 334 - Msg: {"value":null}
+12-16 23:49:47.029 I/Capacitor/Console( 5262): File:  - Line 334 - Msg: {"saveGallery":"prompt","readExternalStorage":"prompt","camera":"prompt","photos":"granted"}
+12-16 23:49:47.041 I/Capacitor/Console( 5262): File:  - Line 334 - Msg: {"coarseLocation":"prompt","location":"prompt"}
+12-16 23:49:47.123 I/Capacitor/Console( 5262): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:07.972 I/Capacitor/Console( 5262): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:08.079 I/Capacitor/Console( 5262): File:  - Line 334 - Msg: {"value":null}
+12-16 23:50:08.109 I/Capacitor/Console( 5262): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:08.208 I/Capacitor/Console( 5262): File:  - Line 334 - Msg: {"value":null}
+12-16 23:50:08.215 I/Capacitor/Console( 5262): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:08.424 I/Capacitor/Console( 5262): File:  - Line 334 - Msg: {"value":null}
+12-16 23:50:08.520 I/Capacitor/Console( 5262): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:08.563 I/Capacitor/Console( 5262): File:  - Line 334 - Msg: {"value":null}
+12-16 23:50:08.568 I/Capacitor/Console( 5262): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:08.635 I/Capacitor/Console( 5262): File:  - Line 334 - Msg: undefined
+12-16 23:50:08.637 I/Capacitor/Console( 5262): File: https://localhost/chunk-Dk2AdCnm.js - Line 7 - Msg: [MisTareas][tareas] Se cargaron 0 tarea(s) del dispositivo
+12-16 23:50:08.843 I/Capacitor/Console( 5262): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:09.066 I/Capacitor/Console( 5262): File:  - Line 334 - Msg: undefined
+12-16 23:50:09.076 I/Capacitor/Console( 5262): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:09.291 I/Capacitor/Console( 5262): File:  - Line 334 - Msg: undefined
+12-16 23:50:09.475 I/Capacitor/Console( 5262): File: https://localhost/chunk-Dk2AdCnm.js - Line 7 - Msg: [MisTareas][auth] Cuenta creada. Se envió el correo de verificación
+12-16 23:50:09.477 I/Capacitor/Console( 5262): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:09.518 I/Capacitor/Console( 5262): File:  - Line 334 - Msg: {"value":"enc:v1:WNiJb+n0gYm8+L3r:1oCl3rVW48I8D+rFa+k98Bug"}
+12-16 23:50:10.211 I/Capacitor/Console( 5262): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:11.097 I/Capacitor/Console( 5262): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:11.423 I/Capacitor/Console( 5262): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:11.444 I/Capacitor/Console( 5262): File:  - Line 334 - Msg: {"value":"enc:v1:xtwhV/YVTDehNWh9:SBUjMf/a1sMp6FC/C1W4PS8u"}
+12-16 23:50:11.445 I/Capacitor/Console( 5262): File:  - Line 334 - Msg: {"value":null}
+12-16 23:50:11.449 I/Capacitor/Console( 5262): File: https://localhost/chunk-Dk2AdCnm.js - Line 7 - Msg: [MisTareas][tareas] Se cargaron 0 tarea(s) del dispositivo
+12-16 23:50:11.815 I/Capacitor/Console( 5262): File:  - Line 334 - Msg: {"value":null}
+12-16 23:50:11.823 I/Capacitor/Console( 5262): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:11.970 I/Capacitor/Console( 5262): File:  - Line 334 - Msg: {"value":null}
+12-16 23:50:11.984 I/Capacitor/Console( 5262): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:13.164 I/Capacitor/Console( 5262): File:  - Line 334 - Msg: undefined
+12-16 23:50:13.166 I/Capacitor/Console( 5262): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:13.345 I/Capacitor/Console( 5262): File:  - Line 334 - Msg: undefined
+12-16 23:50:17.515 I/Capacitor/Console( 5262): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:17.528 I/Capacitor/Console( 5262): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:17.536 I/Capacitor/Console( 5262): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:17.595 I/Capacitor/Console( 5262): File: https://localhost/chunk-Dk2AdCnm.js - Line 7 - Msg: [MisTareas][app] La aplicación terminó de iniciar
+12-16 23:50:17.649 I/Capacitor/Console( 5262): File:  - Line 334 - Msg: {"value":null}
+12-16 23:50:17.655 I/Capacitor/Console( 5262): File:  - Line 334 - Msg: {"saveGallery":"prompt","readExternalStorage":"prompt","camera":"prompt","photos":"granted"}
+12-16 23:50:17.697 I/Capacitor/Console( 5262): File:  - Line 334 - Msg: {"coarseLocation":"prompt","location":"prompt"}
+12-16 23:50:17.899 I/Capacitor/Console( 5262): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:17.949 I/Capacitor/Console( 5262): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:17.956 I/Capacitor/Console( 5262): File:  - Line 334 - Msg: {"value":null}
+12-16 23:50:17.988 I/Capacitor/Console( 5262): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:18.007 I/Capacitor/Console( 5262): File:  - Line 334 - Msg: {"value":"enc:v1:WNiJb+n0gYm8+L3r:1oCl3rVW48I8D+rFa+k98Bug"}
+12-16 23:50:18.187 I/Capacitor/Console( 5262): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:18.438 I/Capacitor/Console( 5262): File:  - Line 334 - Msg: {"memUsed":6635048,"model":"sdk_gphone64_x86_64","operatingSystem":"android","osVersion":"14","androidSDKVersion":34,"platform":"android","manufacturer":"Google","isVirtual":true,"name":"sdk_gphone64_x86_64","webViewVersion":"113.0.5672.136"}
+12-16 23:50:18.440 I/Capacitor/Console( 5262): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:18.635 I/Capacitor/Console( 5262): File:  - Line 334 - Msg: {"batteryLevel":1,"isCharging":true}
+12-16 23:50:18.637 I/Capacitor/Console( 5262): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:18.642 I/Capacitor/Console( 5262): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:18.644 I/Capacitor/Console( 5262): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:18.868 I/Capacitor/Console( 5262): File:  - Line 334 - Msg: {"saveGallery":"prompt","readExternalStorage":"prompt","camera":"prompt","photos":"granted"}
+12-16 23:50:18.871 I/Capacitor/Console( 5262): File:  - Line 334 - Msg: {"coarseLocation":"prompt","location":"prompt"}
+12-16 23:50:18.874 I/Capacitor/Console( 5262): File:  - Line 334 - Msg: {"value":"enc:v1:xtwhV/YVTDehNWh9:SBUjMf/a1sMp6FC/C1W4PS8u"}
+12-16 23:50:18.881 I/Capacitor/Console( 5262): File: https://localhost/chunk-Dk2AdCnm.js - Line 7 - Msg: [MisTareas][tareas] Se cargaron 0 tarea(s) del dispositivo
+12-16 23:50:21.886 I/AndroidRuntime( 4743): VM exiting with result code 0.
+12-16 23:50:23.517 I/ActivityManager(  522): Killing 5295:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a195i1 (adj 0): isolated not needed

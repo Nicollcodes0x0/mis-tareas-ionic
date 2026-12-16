@@ -1,0 +1,85 @@
+12-16 23:48:57.351 D/nativeloader( 2611): Load /data/app/~~NpV0wKIyUa8IyjqveoX2Ag==/com.android.chrome-9SOKjtdCXQRUQEIOSy9Vlw==/Chrome.apk!/lib/x86_64/libchromium_android_linker.so using ns clns-8 from class loader (caller=/data/app/~~NpV0wKIyUa8IyjqveoX2Ag==/com.android.chrome-9SOKjtdCXQRUQEIOSy9Vlw==/Chrome.apk): ok
+12-16 23:49:02.275 W/chromium( 1654): [1216/234902.274911:WARNING:url_request_context_config.cc(716)] Unrecognized Cronet experimental option "enable_telemetry" with params "false
+12-16 23:49:02.275 W/chromium( 1654): 
+12-16 23:49:14.223 W/chromium( 1654): [1216/234914.223695:WARNING:url_request_context_config.cc(716)] Unrecognized Cronet experimental option "enable_telemetry" with params "false
+12-16 23:49:14.223 W/chromium( 1654): 
+12-16 23:49:19.251 D/AndroidRuntime( 3322): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-16 23:49:19.258 I/AndroidRuntime( 3322): Using default boot image
+12-16 23:49:19.258 I/AndroidRuntime( 3322): Leaving lock profiling enabled
+12-16 23:49:19.397 D/nativeloader( 3322): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-16 23:49:19.526 D/AndroidRuntime( 3322): Calling main entry com.android.commands.am.Am
+12-16 23:49:30.376 D/nativeloader( 3648): Load /system/lib64/libwebviewchromium_plat_support.so using ns clns-9 from class loader (caller=/data/app/~~H5P4KXyX5fg14MhSxI5JeA==/com.google.android.webview-ZBEClKptLpQRkSPyycnuwA==/WebViewGoogle.apk): ok
+12-16 23:49:31.136 I/chromium( 3648): [1216/234931.125723:INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+12-16 23:49:31.136 I/chromium( 3648): [INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+12-16 23:49:31.183 I/ActivityManager(  558): Start proc 3711:com.google.android.webview:webview_service/u0a151 for service {com.google.android.webview/org.chromium.android_webview.services.VariationsSeedServer}
+12-16 23:49:31.332 I/ActivityManager(  558): Start proc 3714:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {cl.ipss.mistareas/org.chromium.content.app.SandboxedProcessService0:0}
+12-16 23:49:31.534 I/cr_WebViewApkApp( 3714): Launched version=124.0.6367.219 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-16 23:49:32.344 W/chromium( 3714): [WARNING:runtime_features.cc(694)] SharedStorage for M118+ cannot be enabled in this configuration. Use --enable-features=SharedStorageAPI,SharedStorageAPIM118 in addition.
+12-16 23:49:32.344 W/chromium( 3714): [WARNING:runtime_features.cc(730)] AttributionReportingCrossAppWeb cannot be enabled in this configuration. Use --enable-features=ConversionMeasurement,AttributionReportingCrossAppWeb in addition.
+12-16 23:49:32.579 I/ActivityManager(  558): Start proc 3815:com.google.android.webview:webview_apk/u0a151 for service {com.google.android.webview/org.chromium.android_webview.nonembedded.AwComponentUpdateService}
+12-16 23:49:33.052 I/chromium( 3714): [INFO:viewport_data.cc(133)] E2E_Used ViewportFitCover
+12-16 23:49:33.302 W/cr_AWNetworkFetcherTask( 3815): 	at org.chromium.android_webview.nonembedded.NetworkFetcherTask.download(chromium-TrichromeWebViewGoogle6432.apk-stable-636771938:56)
+12-16 23:49:34.618 I/chromium( 3714): [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-16 23:49:35.223 I/Capacitor/Console( 3648): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:35.231 I/Capacitor/Console( 3648): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:35.243 I/Capacitor/Console( 3648): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:35.332 I/Capacitor/Console( 3648): File: https://localhost/chunk-Dk2AdCnm.js - Line 7 - Msg: [MisTareas][app] La aplicación terminó de iniciar
+12-16 23:49:35.380 I/chromium( 3714): [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-16 23:49:35.398 I/Capacitor/Console( 3648): File:  - Line 334 - Msg: {"value":null}
+12-16 23:49:35.401 I/Capacitor/Console( 3648): File:  - Line 334 - Msg: {"saveGallery":"prompt","readExternalStorage":"prompt","camera":"prompt","photos":"granted"}
+12-16 23:49:35.407 I/Capacitor/Console( 3648): File:  - Line 334 - Msg: {"coarseLocation":"prompt","location":"prompt"}
+12-16 23:49:35.408 I/chromium( 3714): [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-16 23:49:35.462 I/chromium( 3714): [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-16 23:49:35.526 I/Capacitor/Console( 3648): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:46.650 I/chromium( 3714): [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-16 23:49:48.131 I/chromium( 3714): [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-16 23:49:55.318 W/gle.android.gms( 1404): Verification of void org.chromium.net.impl.CronetBidirectionalStream.onWritevCompleted(java.nio.ByteBuffer[], int[], int[], boolean) took 219.652ms (437.05 bytecodes/s) (5032B approximate peak alloc)
+12-16 23:49:56.809 I/cr_CronetUrlRequestContext( 1404): destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@9fb371b
+12-16 23:50:00.598 I/chromium( 3714): [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-16 23:50:01.056 I/chromium( 3714): [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-16 23:50:02.669 I/Capacitor/Console( 3648): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:02.974 I/Capacitor/Console( 3648): File:  - Line 334 - Msg: {"value":null}
+12-16 23:50:03.164 I/Capacitor/Console( 3648): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:03.482 I/Capacitor/Console( 3648): File:  - Line 334 - Msg: {"value":null}
+12-16 23:50:03.482 I/Capacitor/Console( 3648): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:03.908 I/Capacitor/Console( 3648): File:  - Line 334 - Msg: {"value":null}
+12-16 23:50:03.912 I/Capacitor/Console( 3648): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:03.912 I/Capacitor/Console( 3648): File: https://localhost/chunk-Dk2AdCnm.js - Line 7 - Msg: [MisTareas][auth] Cuenta creada. Se envió el correo de verificación
+12-16 23:50:03.914 I/Capacitor/Console( 3648): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:04.151 I/Capacitor/Console( 3648): File:  - Line 334 - Msg: {"value":null}
+12-16 23:50:04.155 I/Capacitor/Console( 3648): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:04.156 I/Capacitor/Console( 3648): File:  - Line 334 - Msg: {"value":null}
+12-16 23:50:04.156 I/Capacitor/Console( 3648): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:04.280 I/Capacitor/Console( 3648): File:  - Line 334 - Msg: undefined
+12-16 23:50:04.520 I/Capacitor/Console( 3648): File:  - Line 334 - Msg: {"value":null}
+12-16 23:50:04.520 I/Capacitor/Console( 3648): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:04.937 I/Capacitor/Console( 3648): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:05.031 I/Capacitor/Console( 3648): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:05.088 I/Capacitor/Console( 3648): File:  - Line 334 - Msg: {"value":"true"}
+12-16 23:50:05.089 I/Capacitor/Console( 3648): File: https://localhost/chunk-Dk2AdCnm.js - Line 7 - Msg: [MisTareas][tareas] Se cargaron 0 tarea(s) del dispositivo
+12-16 23:50:05.257 I/Capacitor/Console( 3648): File:  - Line 334 - Msg: {"value":null}
+12-16 23:50:05.264 I/Capacitor/Console( 3648): File:  - Line 334 - Msg: {"value":null}
+12-16 23:50:05.265 I/Capacitor/Console( 3648): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:05.265 I/Capacitor/Console( 3648): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:07.280 I/Capacitor/Console( 3648): File:  - Line 334 - Msg: {"value":null}
+12-16 23:50:07.281 I/Capacitor/Console( 3648): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:07.282 I/Capacitor/Console( 3648): File:  - Line 334 - Msg: undefined
+12-16 23:50:07.283 I/Capacitor/Console( 3648): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:08.489 I/Capacitor/Console( 3648): File:  - Line 334 - Msg: undefined
+12-16 23:50:08.491 I/Capacitor/Console( 3648): File:  - Line 334 - Msg: undefined
+12-16 23:50:08.642 I/Capacitor/Console( 3648): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:08.657 I/Capacitor/Console( 3648): File:  - Line 334 - Msg: undefined
+12-16 23:50:10.820 I/Capacitor/Console( 3648): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:10.834 I/Capacitor/Console( 3648): File:  - Line 334 - Msg: undefined
+12-16 23:50:14.383 I/chromium( 3714): [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-16 23:50:14.582 I/chromium( 3714): [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-16 23:50:17.096 I/Capacitor/Console( 3648): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:17.129 I/chromium( 3714): [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-16 23:50:17.483 I/Capacitor/Console( 3648): File:  - Line 334 - Msg: undefined
+12-16 23:50:17.509 I/Capacitor/Console( 3648): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:19.205 I/Capacitor/Console( 3648): File:  - Line 334 - Msg: undefined
+12-16 23:50:19.216 I/Capacitor/Console( 3648): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:19.484 I/Capacitor/Console( 3648): File: https://localhost/chunk-Dk2AdCnm.js - Line 7 - Msg: [MisTareas][sync] 1 enviada(s)
+12-16 23:50:19.748 I/Capacitor/Console( 3648): File:  - Line 334 - Msg: undefined
+12-16 23:50:19.752 I/Capacitor/Console( 3648): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:19.988 I/Capacitor/Console( 3648): File:  - Line 334 - Msg: undefined

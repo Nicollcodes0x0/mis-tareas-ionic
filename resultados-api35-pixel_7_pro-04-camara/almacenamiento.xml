@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="eliminaciones_Vrdb2LxmqVxh8ljibjhRqmtNJ59U">enc:v1:uWonauqfQ3xS3O70:yQLaPfNDrmaw/yjlR53Mi97H</string>
+    <string name="tareas_Vrdb2LxmqVxh8ljibjhRqmtNJ59U">enc:v1:YDdMD5D+oKkWgH/+:3j5ZTRGgVqq2/26ANdP0effE</string>
+    <string name="migracion-version-1">true</string>
+    <string name="migracion-mascota-version-1">true</string>
+    <string name="mascota_Vrdb2LxmqVxh8ljibjhRqmtNJ59U">enc:v1:T1TBZm6rEf0GQDfr:52U/wSCr8IhwGAkOdEzKBpl+LcRqSJ9plKANZTuFbEORV6+s3TPL6xKUEvAoXJRAz3J/hgrjqHx64/gSuxr1GJtvZ22spWGr6vi9qB1CQbMFJOu7yoMX+kE4/bv510grRqeD6JGuyVdnaWtquYBeuYhnJlakyg==</string>
+    <string name="registrar-ubicacion">false</string>
+    <string name="permiso-explicado-camara">true</string>
+</map>

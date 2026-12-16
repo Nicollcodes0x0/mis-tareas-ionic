@@ -1,0 +1,73 @@
+12-16 23:49:38.555 D/AndroidRuntime( 4745): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-16 23:49:38.561 I/AndroidRuntime( 4745): Using default boot image
+12-16 23:49:38.561 I/AndroidRuntime( 4745): Leaving lock profiling enabled
+12-16 23:49:38.651 D/nativeloader( 4745): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-16 23:49:38.721 D/AndroidRuntime( 4745): Calling main entry com.android.commands.am.Am
+12-16 23:49:42.482 I/cr_CronetUrlRequestContext( 4250): destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@9db0d19
+12-16 23:49:48.516 I/ActivityManager(  523): Start proc 5015:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {cl.ipss.mistareas/org.chromium.content.app.SandboxedProcessService0:0}
+12-16 23:49:48.583 I/cr_WebViewApkApp( 5015): Launched version=113.0.5672.136 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-16 23:49:48.766 E/chromium( 4968): [ERROR:simple_file_enumerator.cc(21)] opendir /data/user/0/cl.ipss.mistareas/cache/WebView/Default/HTTP Cache/Code Cache/js: No such file or directory (2)
+12-16 23:49:48.768 E/chromium( 4968): [ERROR:simple_index_file.cc(614)] Could not reconstruct index from disk
+12-16 23:49:48.770 E/chromium( 4968): [ERROR:simple_file_enumerator.cc(21)] opendir /data/user/0/cl.ipss.mistareas/cache/WebView/Default/HTTP Cache/Code Cache/wasm: No such file or directory (2)
+12-16 23:49:48.770 E/chromium( 4968): [ERROR:simple_index_file.cc(614)] Could not reconstruct index from disk
+12-16 23:49:48.858 I/ActivityManager(  523): Start proc 5051:com.google.android.webview:webview_apk/u0a134 for service {com.google.android.webview/org.chromium.android_webview.nonembedded.AwComponentUpdateService}
+12-16 23:49:49.428 W/cr_AWNetworkFetcherTask( 5051): 	at org.chromium.android_webview.nonembedded.NetworkFetcherTask.download(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:48)
+12-16 23:49:50.616 E/Capacitor/Console( 4968): File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read properties of null (reading 'style')
+12-16 23:49:52.866 I/Capacitor/Console( 4968): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:52.870 I/Capacitor/Console( 4968): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:52.873 I/Capacitor/Console( 4968): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:52.923 I/Capacitor/Console( 4968): File: https://localhost/chunk-Dk2AdCnm.js - Line 7 - Msg: [MisTareas][app] La aplicación terminó de iniciar
+12-16 23:49:53.076 I/Capacitor/Console( 4968): File:  - Line 334 - Msg: {"value":null}
+12-16 23:49:53.077 I/Capacitor/Console( 4968): File:  - Line 334 - Msg: {"saveGallery":"prompt","readExternalStorage":"prompt","camera":"prompt","photos":"granted"}
+12-16 23:49:53.078 I/Capacitor/Console( 4968): File:  - Line 334 - Msg: {"coarseLocation":"prompt","location":"prompt"}
+12-16 23:49:53.183 I/Capacitor/Console( 4968): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:16.624 I/Capacitor/Console( 4968): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:16.727 I/Capacitor/Console( 4968): File:  - Line 334 - Msg: {"value":null}
+12-16 23:50:16.730 I/Capacitor/Console( 4968): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:16.855 I/Capacitor/Console( 4968): File:  - Line 334 - Msg: {"value":null}
+12-16 23:50:16.859 I/Capacitor/Console( 4968): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:17.090 I/Capacitor/Console( 4968): File:  - Line 334 - Msg: {"value":null}
+12-16 23:50:17.091 I/Capacitor/Console( 4968): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:17.263 I/Capacitor/Console( 4968): File:  - Line 334 - Msg: {"value":null}
+12-16 23:50:17.283 I/Capacitor/Console( 4968): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:17.363 I/Capacitor/Console( 4968): File:  - Line 334 - Msg: undefined
+12-16 23:50:17.371 I/Capacitor/Console( 4968): File: https://localhost/chunk-Dk2AdCnm.js - Line 7 - Msg: [MisTareas][tareas] Se cargaron 0 tarea(s) del dispositivo
+12-16 23:50:18.034 I/Capacitor/Console( 4968): File: https://localhost/chunk-Dk2AdCnm.js - Line 7 - Msg: [MisTareas][auth] Cuenta creada. Se envió el correo de verificación
+12-16 23:50:18.143 I/Capacitor/Console( 4968): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:18.552 I/Capacitor/Console( 4968): File:  - Line 334 - Msg: {"value":null}
+12-16 23:50:18.554 I/Capacitor/Console( 4968): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:18.566 I/Capacitor/Console( 4968): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:18.722 I/Capacitor/Console( 4968): File:  - Line 334 - Msg: {"value":null}
+12-16 23:50:18.727 I/Capacitor/Console( 4968): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:19.098 I/Capacitor/Console( 4968): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:19.177 I/Capacitor/Console( 4968): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:19.290 I/Capacitor/Console( 4968): File:  - Line 334 - Msg: undefined
+12-16 23:50:19.326 I/Capacitor/Console( 4968): File:  - Line 334 - Msg: {"value":"true"}
+12-16 23:50:19.349 I/Capacitor/Console( 4968): File: https://localhost/chunk-Dk2AdCnm.js - Line 7 - Msg: [MisTareas][tareas] Se cargaron 0 tarea(s) del dispositivo
+12-16 23:50:19.355 I/Capacitor/Console( 4968): File:  - Line 334 - Msg: {"value":null}
+12-16 23:50:19.390 I/Capacitor/Console( 4968): File:  - Line 334 - Msg: {"value":null}
+12-16 23:50:19.396 I/Capacitor/Console( 4968): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:19.400 I/Capacitor/Console( 4968): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:19.515 I/Capacitor/Console( 4968): File:  - Line 334 - Msg: {"value":null}
+12-16 23:50:19.515 I/Capacitor/Console( 4968): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:19.544 I/Capacitor/Console( 4968): File:  - Line 334 - Msg: undefined
+12-16 23:50:19.552 I/Capacitor/Console( 4968): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:19.680 I/Capacitor/Console( 4968): File:  - Line 334 - Msg: undefined
+12-16 23:50:19.763 I/Capacitor/Console( 4968): File:  - Line 334 - Msg: undefined
+12-16 23:50:20.607 I/Capacitor/Console( 4968): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:20.609 I/Capacitor/Console( 4968): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:20.809 I/Capacitor/Console( 4968): File:  - Line 334 - Msg: undefined
+12-16 23:50:20.998 I/Capacitor/Console( 4968): File:  - Line 334 - Msg: undefined
+12-16 23:50:26.344 I/Capacitor/Console( 4968): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:26.398 I/Capacitor/Console( 4968): File:  - Line 334 - Msg: undefined
+12-16 23:50:27.106 W/Capacitor/Console( 4968): File: https://localhost/chunk-Dk2AdCnm.js - Line 7 - Msg: [MisTareas][red] Se perdió la conexión: los cambios quedan en cola
+12-16 23:50:27.350 I/Capacitor/Console( 4968): File: https://localhost/chunk-Dk2AdCnm.js - Line 7 - Msg: [MisTareas][red] Se recuperó la conexión a internet
+12-16 23:50:27.680 W/Capacitor/Console( 4968): File: https://localhost/chunk-Dk2AdCnm.js - Line 7 - Msg: [MisTareas][red] Se perdió la conexión: los cambios quedan en cola
+12-16 23:50:28.586 W/CCTUploader( 1412): 	at org.chromium.net.impl.CronetUrlRequest.onNativeAdapterDestroyed(:com.google.android.gms.dynamite_cronetdynamite@231818047@23.18.18 (190800-0):4)
+12-16 23:50:28.586 W/CCTUploader( 1412): 	at org.chromium.net.impl.CronetUrlRequest.onError(:com.google.android.gms.dynamite_cronetdynamite@231818047@23.18.18 (190800-0):5)
+12-16 23:50:33.097 W/chromium( 1831): [1216/235033.097563:WARNING:dns_config_service_android.cc(81)] Failed to read DnsConfig.
+12-16 23:50:53.359 I/Capacitor/Console( 4968): File: https://localhost/chunk-Dk2AdCnm.js - Line 7 - Msg: [MisTareas][red] Se recuperó la conexión a internet
+12-16 23:50:53.654 W/Capacitor/Console( 4968): File: https://localhost/chunk-Dk2AdCnm.js - Line 7 - Msg: [MisTareas][red] Se perdió la conexión: los cambios quedan en cola
+12-16 23:51:19.794 I/Capacitor/Console( 4968): File: https://localhost/chunk-Dk2AdCnm.js - Line 7 - Msg: [MisTareas][red] Se recuperó la conexión a internet
+12-16 23:51:21.288 I/AndroidRuntime( 4745): VM exiting with result code 0.
+12-16 23:51:21.754 I/ActivityManager(  523): Killing 5015:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a195i0 (adj 0): isolated not needed

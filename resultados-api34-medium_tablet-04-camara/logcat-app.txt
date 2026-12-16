@@ -1,0 +1,72 @@
+12-16 23:49:07.842 D/AndroidRuntime( 4745): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-16 23:49:07.849 I/AndroidRuntime( 4745): Using default boot image
+12-16 23:49:07.849 I/AndroidRuntime( 4745): Leaving lock profiling enabled
+12-16 23:49:07.948 D/nativeloader( 4745): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-16 23:49:08.002 D/AndroidRuntime( 4745): Calling main entry com.android.commands.am.Am
+12-16 23:49:14.562 I/ActivityManager(  521): Start proc 5010:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {cl.ipss.mistareas/org.chromium.content.app.SandboxedProcessService0:0}
+12-16 23:49:14.708 I/cr_WebViewApkApp( 5010): Launched version=113.0.5672.136 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-16 23:49:14.718 I/ActivityManager(  521): Start proc 5039:com.google.android.webview:webview_apk/u0a134 for service {com.google.android.webview/org.chromium.android_webview.nonembedded.AwComponentUpdateService}
+12-16 23:49:15.490 W/cr_AWNetworkFetcherTask( 5039): 	at org.chromium.android_webview.nonembedded.NetworkFetcherTask.download(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:48)
+12-16 23:49:16.259 E/Capacitor/Console( 4925): File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read properties of null (reading 'style')
+12-16 23:49:16.260 E/Capacitor/Console( 4925): File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read properties of null (reading 'style')
+12-16 23:49:17.891 I/Capacitor/Console( 4925): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:17.895 I/Capacitor/Console( 4925): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:17.897 I/Capacitor/Console( 4925): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:17.930 I/Capacitor/Console( 4925): File: https://localhost/chunk-Dk2AdCnm.js - Line 7 - Msg: [MisTareas][app] La aplicación terminó de iniciar
+12-16 23:49:17.970 I/Capacitor/Console( 4925): File:  - Line 334 - Msg: {"value":null}
+12-16 23:49:17.971 I/Capacitor/Console( 4925): File:  - Line 334 - Msg: {"saveGallery":"prompt","readExternalStorage":"prompt","camera":"prompt","photos":"granted"}
+12-16 23:49:17.971 I/Capacitor/Console( 4925): File:  - Line 334 - Msg: {"coarseLocation":"prompt","location":"prompt"}
+12-16 23:49:21.198 I/cr_CronetUrlRequestContext( 4323): destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@2887ce2
+12-16 23:49:21.784 I/Capacitor/Console( 4925): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:36.061 I/Capacitor/Console( 4925): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:36.192 I/Capacitor/Console( 4925): File:  - Line 334 - Msg: {"value":null}
+12-16 23:49:36.193 I/Capacitor/Console( 4925): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:36.379 I/Capacitor/Console( 4925): File:  - Line 334 - Msg: {"value":null}
+12-16 23:49:36.379 I/Capacitor/Console( 4925): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:36.459 I/Capacitor/Console( 4925): File:  - Line 334 - Msg: {"value":null}
+12-16 23:49:36.465 I/Capacitor/Console( 4925): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:36.560 I/Capacitor/Console( 4925): File:  - Line 334 - Msg: {"value":null}
+12-16 23:49:36.561 I/Capacitor/Console( 4925): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:36.721 I/Capacitor/Console( 4925): File: https://localhost/chunk-Dk2AdCnm.js - Line 7 - Msg: [MisTareas][auth] Cuenta creada. Se envió el correo de verificación
+12-16 23:49:36.724 I/Capacitor/Console( 4925): File:  - Line 334 - Msg: undefined
+12-16 23:49:36.725 I/Capacitor/Console( 4925): File: https://localhost/chunk-Dk2AdCnm.js - Line 7 - Msg: [MisTareas][tareas] Se cargaron 0 tarea(s) del dispositivo
+12-16 23:49:36.726 I/Capacitor/Console( 4925): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:36.844 I/Capacitor/Console( 4925): File:  - Line 334 - Msg: {"value":null}
+12-16 23:49:36.849 I/Capacitor/Console( 4925): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:37.080 I/Capacitor/Console( 4925): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:37.182 I/Capacitor/Console( 4925): File:  - Line 334 - Msg: {"value":null}
+12-16 23:49:37.183 I/Capacitor/Console( 4925): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:37.188 I/Capacitor/Console( 4925): File:  - Line 334 - Msg: undefined
+12-16 23:49:37.191 I/Capacitor/Console( 4925): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:37.254 I/Capacitor/Console( 4925): File:  - Line 334 - Msg: {"value":"true"}
+12-16 23:49:37.258 I/Capacitor/Console( 4925): File: https://localhost/chunk-Dk2AdCnm.js - Line 7 - Msg: [MisTareas][tareas] Se cargaron 0 tarea(s) del dispositivo
+12-16 23:49:37.470 I/Capacitor/Console( 4925): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:37.550 I/Capacitor/Console( 4925): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:37.651 I/Capacitor/Console( 4925): File:  - Line 334 - Msg: undefined
+12-16 23:49:37.703 I/Capacitor/Console( 4925): File:  - Line 334 - Msg: {"value":null}
+12-16 23:49:37.704 I/Capacitor/Console( 4925): File:  - Line 334 - Msg: {"value":null}
+12-16 23:49:37.711 I/Capacitor/Console( 4925): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:37.714 I/Capacitor/Console( 4925): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:37.752 I/Capacitor/Console( 4925): File:  - Line 334 - Msg: {"value":null}
+12-16 23:49:37.754 I/Capacitor/Console( 4925): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:37.756 I/Capacitor/Console( 4925): File:  - Line 334 - Msg: undefined
+12-16 23:49:37.763 I/Capacitor/Console( 4925): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:37.916 I/Capacitor/Console( 4925): File:  - Line 334 - Msg: undefined
+12-16 23:49:37.920 I/Capacitor/Console( 4925): File:  - Line 334 - Msg: undefined
+12-16 23:49:38.064 I/Capacitor/Console( 4925): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:38.158 I/Capacitor/Console( 4925): File:  - Line 334 - Msg: undefined
+12-16 23:49:42.956 I/Capacitor/Console( 4925): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:42.962 I/Capacitor/Console( 4925): File:  - Line 334 - Msg: undefined
+12-16 23:49:44.049 I/Capacitor/Console( 4925): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:44.070 I/Capacitor/Console( 4925): File:  - Line 334 - Msg: {"saveGallery":"prompt","readExternalStorage":"prompt","camera":"prompt","photos":"granted"}
+12-16 23:49:44.071 I/Capacitor/Console( 4925): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:44.086 I/Capacitor/Console( 4925): File:  - Line 334 - Msg: {"value":null}
+12-16 23:49:45.095 I/Capacitor/Console( 4925): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:45.208 I/Capacitor/Console( 4925): File:  - Line 334 - Msg: undefined
+12-16 23:49:45.209 I/Capacitor/Console( 4925): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:50.476 I/Capacitor/Console( 4925): File:  - Line 334 - Msg: {"saveGallery":"prompt","readExternalStorage":"prompt","camera":"granted","photos":"granted"}
+12-16 23:49:50.477 I/Capacitor/Console( 4925): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:03.202 I/Capacitor/Console( 4925): File:  - Line 334 - Msg: {"type":0,"uri":"/data/user/0/cl.ipss.mistareas/cache/PIC_20261216_234950.jpg","thumbnail":"/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADb/2wBDAAoHBwgHBgoICAgLCgoLDhgQDg0NDh0VFhEYIx8lJCIfIiEmKzcvJik0KSEiMEExNDk7Pj4+JS5ESUM8SDc9Pjv/2wBDAQoLCw4NDhwQEBw7KCIoOzs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozv/wAARCAQAAwADASIAAhEBAxEB/8QAGwABAAEFAQAAAAAAAAAAAAAAAAUBAwQGBwL/xABIEAEAAAIDBw4LBwUBAQEAAAAAAQIDBFIFExQVVJHRBhESFjEzNDVxc5Oho7I2UVNVcoGCksHS4hchMmSiseEiQWFldAcjJP/EABoBAQACAwEAAAAAAAAAAAAAAAABBAIDBQb/xAAtEQEAAQIDCAMAAwADAQEAAAAAAQIDBBJRERMUFTEyM1IFYXEhNIEiI6FBQv/aAAwDAQACEQMRAD8A7EAyZAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACzWaaahkhNLCEYxjrfevMav7zL6QLOH0tmTNEw+lsyZosYBk4fS2ZM0TD6WzJmixgGTh9LZkzRMPpbMmaLGAZOH0tmTNEw+lsyZosYBk4fS2ZM0TD6WzJmixgGTh9LZkzRMPpbMmaLGAZOH0tmTNEw+lsyZosYBk4fS2ZM0TD6WzJmixgGTh9LZkzRMPpbMmaLGAZOH0tmTNEw+lsyZosYBk4fS2ZM0TD6WzJmixgGTh9LZkzRMPpbMmaLGAZOH0tmTNEw+lsyZosYBk4fS2ZM0TD6WzJmixgGTh9LZkzRMPpbMmaLGAZOH0tmTNEw+lsyZosYBk4fS2ZM0TD6WzJmixgGTh9LZkzRMPpbMmaLGAZOH0tmTNEw+lsyZosYBk4fS2ZM0TD6WzJmixgGTh9LZkzRMPpbMmaLGAZOH0tmTNEw+lsyZosYBk4fS2ZM0TD6WzJmixgGTh9LZkzRMPpbMmaLGAZOH0tmTNEw+lsyZosYBk4fS2ZM0TD6WzJmixgGTh9LZkzRMPpbMmaLGAZOH0tmTNEw+lsyZosYBk4fS2ZM0TD6WzJmixgGTh9LZkzRMPpbMmaLGAZOH0tmTNEw+lsyZosYBMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMav7zL6TJY1f3mX0gYAA
+12-16 23:50:04.776 I/Capacitor/Console( 4925): File: https://localhost/chunk-Dk2AdCnm.js - Line 7 - Msg: [MisTareas][camara] Foto lista: 7 KB
+12-16 23:50:08.743 I/AndroidRuntime( 4745): VM exiting with result code 0.
+12-16 23:50:09.429 I/ActivityManager(  521): Killing 5010:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a195i0 (adj 0): isolated not needed

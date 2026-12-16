@@ -1,0 +1,890 @@
+dbug Appium Creating hash file directory: /home/runner/work/mis-tareas-ionic/mis-tareas-ionic/node_modules/.cache/appium
+[38;5;112m[Appium][0m Welcome to Appium v4.1.0 (REV d687c4490049a4de155616cb343aef7293f60666)
+[38;5;112m[Appium][0m Non-default server args:
+[38;5;112m[Appium][0m { relaxedSecurityEnabled: [33mtrue[39m }
+[38;5;112m[Appium][0m Enabling relaxed security. All insecure features will be enabled unless explicitly disabled by --deny-insecure
+[38;5;112m[Appium][0m Attempting to load driver uiautomator2...
+[38;5;86m[HTTP][0m Appium REST http interface listener started on http://0.0.0.0:4723
+[38;5;86m[HTTP][0m You can provide the following URLs in your client code to connect to this server:
+	http://127.0.0.1:4723/ (only accessible from the same host)
+	http://10.1.0.37:4723/
+[38;5;112m[Appium][0m You have enabled CORS requests from any host. Be careful not to visit sites which could maliciously try to start Appium sessions on your machine
+[38;5;112m[Appium][0m Available drivers:
+[38;5;112m[Appium][0m   - uiautomator2@10.8.6 (automationName 'UiAutomator2')
+[38;5;112m[Appium][0m No plugins have been installed. Use the "appium plugin" command to install the one(s) you want to use.
+[38;5;86m[HTTP][0m --> GET /status 
+[38;5;86m[HTTP][0m <-- GET /status 200 6 ms - 199
+[38;5;86m[HTTP][0m --> POST /session {"capabilities":{"alwaysMatch":{"platformName":"Android","appium:automationName":"UiAutomator2","appium:udid":"emulator-5554","appium:app":"/home/runner/work/mis-tareas-ionic/mis-tareas-ionic/android/app/build/outputs/apk/debug/app-debug.apk","appium:appPackage":"cl.ipss.mistareas","appium:appActivity":".MainActivity","appium:noReset":false,"appium:autoGrantPermissions":false,"appium:chromedriverAutodownload":true,"appium:ensureWebviewsHavePages":true,"appium:nativeWebScreenshot":true,"appium:newCommandTimeout":240,"appium:adbExecTimeout":60000,"appium:uiautomator2ServerInstallTimeout":120000},"firstMatch":[{}]}}
+[38;5;112m[Appium][0m Attempting to find matching driver for automationName 'UiAutomator2' and platformName 'Android'
+[38;5;112m[Appium][0m The 'uiautomator2' driver was installed and matched caps.
+[38;5;112m[Appium][0m Will require it at /home/runner/work/mis-tareas-ionic/mis-tareas-ionic/node_modules/appium-uiautomator2-driver
+[38;5;77m[AppiumDriver@395f][0m Appium v4.1.0 creating new AndroidUiautomator2Driver (v10.8.6) session
+[38;5;77m[AppiumDriver@395f][0m Checking BaseDriver versions for Appium and AndroidUiautomator2Driver
+[38;5;77m[AppiumDriver@395f][0m Appium's BaseDriver version is 11.0.3
+[38;5;77m[AppiumDriver@395f][0m AndroidUiautomator2Driver's BaseDriver version is 11.0.3
+[38;5;77m[AppiumDriver@395f][0m Enabling relaxed security for this session as per the server configuration. All insecure features will be enabled unless explicitly disabled by --deny-insecure
+[38;5;-124m[AndroidUiautomator2Driver@514a][0m The following provided capabilities were not recognized by this driver:
+[38;5;-124m[AndroidUiautomator2Driver@514a][0m   chromedriverAutodownload
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Session created with session id: 64b8c158-1055-443c-91d1-7aca1fe8741e
+[38;5;167m[64b8c158][0m[38;5;229m[ADB][0m Found 6 'build-tools' folders under '/usr/local/lib/android/sdk' (newest first):
+[38;5;167m[64b8c158][0m[38;5;229m[ADB][0m     /usr/local/lib/android/sdk/build-tools/37.0.0
+[38;5;167m[64b8c158][0m[38;5;229m[ADB][0m     /usr/local/lib/android/sdk/build-tools/36.1.0
+[38;5;167m[64b8c158][0m[38;5;229m[ADB][0m     /usr/local/lib/android/sdk/build-tools/36.0.0
+[38;5;167m[64b8c158][0m[38;5;229m[ADB][0m     /usr/local/lib/android/sdk/build-tools/35.0.1
+[38;5;167m[64b8c158][0m[38;5;229m[ADB][0m     /usr/local/lib/android/sdk/build-tools/35.0.0
+[38;5;167m[64b8c158][0m[38;5;229m[ADB][0m     /usr/local/lib/android/sdk/build-tools/34.0.0
+[38;5;167m[64b8c158][0m[38;5;229m[ADB][0m Using 'adb' from '/usr/local/lib/android/sdk/platform-tools/adb'
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Retrieving device list
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Using device: emulator-5554
+[38;5;167m[64b8c158][0m[38;5;123m[BaseDriver][0m Subscribing 514a89bb-5dd1-4f9f-825e-fefcbdcdda59 to topic 'uiautomator2:sessionUdidClaimed'
+[38;5;167m[64b8c158][0m[38;5;123m[BaseDriver][0m Subscribing 514a89bb-5dd1-4f9f-825e-fefcbdcdda59 to topic 'uiautomator2:sessionUdidContended'
+[38;5;167m[64b8c158][0m[38;5;123m[BaseDriver][0m Subscribing 514a89bb-5dd1-4f9f-825e-fefcbdcdda59 to topic 'uiautomator2:sessionUdidReleased'
+[38;5;167m[64b8c158][0m[38;5;123m[BaseDriver][0m Unsubscribing 514a89bb-5dd1-4f9f-825e-fefcbdcdda59 from topic 'uiautomator2:sessionUdidContended'
+[38;5;167m[64b8c158][0m[38;5;123m[BaseDriver][0m Unsubscribing 514a89bb-5dd1-4f9f-825e-fefcbdcdda59 from topic 'uiautomator2:sessionUdidReleased'
+[38;5;167m[64b8c158][0m[38;5;229m[ADB][0m Using 'adb' from '/usr/local/lib/android/sdk/platform-tools/adb'
+[38;5;167m[64b8c158][0m[38;5;123m[BaseDriver][0m Using local app '/home/runner/work/mis-tareas-ionic/mis-tareas-ionic/android/app/build/outputs/apk/debug/app-debug.apk'
+[38;5;167m[64b8c158][0m[38;5;229m[ADB][0m Getting device platform version
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Relaxing hidden api policy
+[38;5;167m[64b8c158][0m[38;5;229m[ADB][0m The installation of 'settings_apk-debug.apk' took 515ms
+[38;5;167m[64b8c158][0m[38;5;229m[ADB][0m Using 'apksigner.jar' from '/usr/local/lib/android/sdk/build-tools/37.0.0/lib/apksigner.jar'
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Server packages are going to be (re)installed
+[38;5;167m[64b8c158][0m[38;5;229m[ADB][0m '/home/runner/work/mis-tareas-ionic/mis-tareas-ionic/android/app/build/outputs/apk/debug/app-debug.apk' is signed with a non-default certificate
+[38;5;167m[64b8c158][0m[38;5;229m[ADB][0m The installation of 'appium-uiautomator2-server-debug-androidTest.apk' took 2803ms
+[38;5;167m[64b8c158][0m[38;5;229m[ADB][0m The installation of 'appium-uiautomator2-server-v11.7.12.apk' took 3369ms
+[38;5;167m[64b8c158][0m[38;5;229m[ADB][0m Adding packages ["io.appium.settings","io.appium.uiautomator2.server","io.appium.uiautomator2.server.test"] to Doze whitelist
+[38;5;167m[64b8c158][0m[38;5;229m[ADB][0m The installation of 'app-debug.apk' took 3485ms
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Starting UIAutomator2 server 11.7.12
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Using UIAutomator2 server from '/home/runner/work/mis-tareas-ionic/mis-tareas-ionic/node_modules/appium-uiautomator2-driver/node_modules/appium-uiautomator2-server/apks/appium-uiautomator2-server-v11.7.12.apk' and test from '/home/runner/work/mis-tareas-ionic/mis-tareas-ionic/node_modules/appium-uiautomator2-driver/node_modules/appium-uiautomator2-server/apks/appium-uiautomator2-server-debug-androidTest.apk'
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Waiting up to 30000ms for UiAutomator2 to be online...
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m socket hang up
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m socket hang up
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m socket hang up
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m socket hang up
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Screen already unlocked, doing nothing
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Starting 'cl.ipss.mistareas/.MainActivityand waiting for 'cl.ipss.mistareas/.MainActivity'
+[38;5;167m[64b8c158][0m[38;5;123m[BaseDriver][0m Unsubscribing 514a89bb-5dd1-4f9f-825e-fefcbdcdda59 from topic 'uiautomator2:sessionUdidClaimed'
+[38;5;167m[64b8c158][0m[38;5;123m[BaseDriver][0m Subscribing 514a89bb-5dd1-4f9f-825e-fefcbdcdda59 to topic 'uiautomator2:sessionUdidClaimed'
+[38;5;167m[64b8c158][0m[38;5;77m[AppiumDriver@395f][0m New AndroidUiautomator2Driver session created successfully, session 64b8c158-1055-443c-91d1-7aca1fe8741e added to master session list
+[38;5;86m[HTTP][0m <-- POST /session 200 15384 ms - 1561
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/contexts 
+[38;5;86m[HTTP][0m <-- GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/contexts 200 704 ms - 52
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/context {"name":"WEBVIEW_cl.ipss.mistareas"}
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m No Chromedrivers were found in '/home/runner/work/mis-tareas-ionic/mis-tareas-ionic/node_modules/appium-uiautomator2-driver/node_modules/appium-chromedriver/chromedriver/linux'
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '2.0/chromedriver_linux32.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '2.0/chromedriver_linux64.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '2.0/chromedriver_mac32.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '2.0/chromedriver_win32.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '2.1/chromedriver_linux32.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '2.1/chromedriver_linux64.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '2.1/chromedriver_mac32.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '2.1/chromedriver_win32.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '2.17/chromedriver_linux64.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '2.17/chromedriver_mac32.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '2.17/chromedriver_win32.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '2.2/chromedriver_linux32.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '2.2/chromedriver_linux64.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '2.2/chromedriver_mac32.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '2.2/chromedriver_win32.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '70.0.3538.16/chromedriver_linux64.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '70.0.3538.16/chromedriver_mac64.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '70.0.3538.16/chromedriver_win32.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '70.0.3538.67/chromedriver_linux64.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '70.0.3538.67/chromedriver_mac64.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '70.0.3538.67/chromedriver_win32.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '70.0.3538.97/chromedriver_linux64.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '70.0.3538.97/chromedriver_mac64.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '70.0.3538.97/chromedriver_win32.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '71.0.3578.137/chromedriver_linux64.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '71.0.3578.137/chromedriver_mac64.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '71.0.3578.137/chromedriver_win32.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '71.0.3578.30/chromedriver_linux64.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '71.0.3578.30/chromedriver_mac64.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '71.0.3578.30/chromedriver_win32.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '71.0.3578.33/chromedriver_linux64.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '71.0.3578.33/chromedriver_mac64.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '71.0.3578.33/chromedriver_win32.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '71.0.3578.80/chromedriver_linux64.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '71.0.3578.80/chromedriver_mac64.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '71.0.3578.80/chromedriver_win32.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '72.0.3626.69/chromedriver_linux64.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '72.0.3626.69/chromedriver_mac64.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '72.0.3626.69/chromedriver_win32.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '72.0.3626.7/chromedriver_linux64.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '72.0.3626.7/chromedriver_mac64.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '72.0.3626.7/chromedriver_win32.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '87.0.4280.87/chromedriver_linux64.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '87.0.4280.87/chromedriver_mac64.zip' does not contain any notes. Skipping it
+[38;5;167m[64b8c158][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The total count of entries in the mapping: 546
+[38;5;167m[64b8c158][0m[38;5;24m[ChromedriverChromelabsStorageClient][0m The total count of entries in the mapping: 13517
+[38;5;167m[64b8c158][0m[38;5;-158m[ChromedriverStorageClient][0m Successfully synchronized 1 chromedriver
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m No mapping path provided
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Set chromedriver binary as: /home/runner/work/mis-tareas-ionic/mis-tareas-ionic/node_modules/appium-uiautomator2-driver/node_modules/appium-chromedriver/chromedriver/linux/chromedriver_linux64_v113.0.5672.63
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m No old chromedrivers seem to exist
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Spawning Chromedriver with: /home/runner/work/mis-tareas-ionic/mis-tareas-ionic/node_modules/appium-uiautomator2-driver/node_modules/appium-chromedriver/chromedriver/linux/chromedriver_linux64_v113.0.5672.63 --port=42155 --adb-port=5037 --verbose
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Chromedriver version: 113.0.5672.63
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Starting W3C Chromedriver session with capabilities: {
+  "capabilities": {
+    "alwaysMatch": {
+      "goog:chromeOptions": {
+        "androidPackage": "cl.ipss.mistareas",
+        "androidUseRunningApp": true,
+        "androidProcess": "cl.ipss.mistareas",
+        "androidDeviceSerial": "emulator-5554"
+      },
+      "goog:loggingPrefs": {
+        "browser": "ALL"
+      }
+    }
+  }
+}
+[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/context 200 5865 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element {"using":"css selector","value":"ion-app"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element 200 62 ms - 94
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/elements {"using":"css selector","value":"ion-app"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/elements 200 60 ms - 96
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_3/name 
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_3/name 200 57 ms - 19
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/url 
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/url 200 50 ms - 35
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element {"using":"css selector","value":"ion-segment-button[value=\"registrar\"]"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element 200 60 ms - 95
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/elements {"using":"css selector","value":"ion-segment-button[value=\"registrar\"]"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/elements 200 67 ms - 97
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_23/name 
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_23/name 200 57 ms - 30
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (el => el.scrollIntoView({ block: 'center' })).apply(null, arguments)\n        ","args":[{"element-6066-11e4-a52e-4f735466cecf":"AAE6CE6B66139C3B511E6057C97B0F93_element_23"}]}
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync 200 63 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (function checkVisibility(elem, params) {\n  if (typeof elem.isConnected === \"boolean\" && !elem.isConnected || elem.ownerDocument && elem.ownerDocument !== document) {\n    throw new Error(\"stale element reference: element is not attached to the page document\");\n  }\n  if (typeof elem.checkVisibility === \"function\") {\n    return elem.checkVisibility(params);\n  }\n  return null;\n}).apply(null, arguments)\n        ","args":[{"element-6066-11e4-a52e-4f735466cecf":"AAE6CE6B66139C3B511E6057C97B0F93_element_23"},{"withinViewport":false,"contentVisibilityAuto":true,"opacityPropert…
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (function(elem) {\n      try {\n        const style = window.getComputedStyle(elem);\n        return { value: style?.display ?? \"\" };\n      } catch {\n        if (typeof elem.isConnected === \"boolean\" && !elem.isConnected) {\n          throw new Error(\"stale element reference: element is not attached to the page document\");\n        }\n        return { value: \"\" };\n      }\n    }).apply(null, arguments)\n        ","args":[{"element-6066-11e4-a52e-4f735466cecf":"AAE6CE6B66139C3B511E6057C97B0F93_element_23"}]}
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync 200 59 ms - 14
+[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync 200 114 ms - 26
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_23/click {}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_23/click 200 336 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element {"using":"css selector","value":"ion-input[name=\"nombre\"] input"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element 200 808 ms - 95
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/elements {"using":"css selector","value":"ion-input[name=\"nombre\"] input"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/elements 200 83 ms - 97
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_75/name 
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_75/name 200 51 ms - 17
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (el => el.scrollIntoView({ block: 'center' })).apply(null, arguments)\n        ","args":[{"element-6066-11e4-a52e-4f735466cecf":"AAE6CE6B66139C3B511E6057C97B0F93_element_75"}]}
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync 200 61 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (function checkVisibility(elem, params) {\n  if (typeof elem.isConnected === \"boolean\" && !elem.isConnected || elem.ownerDocument && elem.ownerDocument !== document) {\n    throw new Error(\"stale element reference: element is not attached to the page document\");\n  }\n  if (typeof elem.checkVisibility === \"function\") {\n    return elem.checkVisibility(params);\n  }\n  return null;\n}).apply(null, arguments)\n        ","args":[{"element-6066-11e4-a52e-4f735466cecf":"AAE6CE6B66139C3B511E6057C97B0F93_element_75"},{"withinViewport":false,"contentVisibilityAuto":true,"opacityPropert…
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (function(elem) {\n      try {\n        const style = window.getComputedStyle(elem);\n        return { value: style?.display ?? \"\" };\n      } catch {\n        if (typeof elem.isConnected === \"boolean\" && !elem.isConnected) {\n          throw new Error(\"stale element reference: element is not attached to the page document\");\n        }\n        return { value: \"\" };\n      }\n    }).apply(null, arguments)\n        ","args":[{"element-6066-11e4-a52e-4f735466cecf":"AAE6CE6B66139C3B511E6057C97B0F93_element_75"}]}
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync 200 63 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync 200 138 ms - 27
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_75/property/type 
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_75/property/type 200 55 ms - 16
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_75/clear {}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_75/clear 200 209 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_75/property/value 
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_75/property/value 200 53 ms - 12
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_75/value {"text":"Nicoll"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_75/value 200 1795 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element {"using":"css selector","value":"ion-input[name=\"correo\"] input"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element 200 86 ms - 95
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/elements {"using":"css selector","value":"ion-input[name=\"correo\"] input"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/elements 200 79 ms - 97
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_37/name 
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_37/name 200 77 ms - 17
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (el => el.scrollIntoView({ block: 'center' })).apply(null, arguments)\n        ","args":[{"element-6066-11e4-a52e-4f735466cecf":"AAE6CE6B66139C3B511E6057C97B0F93_element_37"}]}
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync 200 81 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (function checkVisibility(elem, params) {\n  if (typeof elem.isConnected === \"boolean\" && !elem.isConnected || elem.ownerDocument && elem.ownerDocument !== document) {\n    throw new Error(\"stale element reference: element is not attached to the page document\");\n  }\n  if (typeof elem.checkVisibility === \"function\") {\n    return elem.checkVisibility(params);\n  }\n  return null;\n}).apply(null, arguments)\n        ","args":[{"element-6066-11e4-a52e-4f735466cecf":"AAE6CE6B66139C3B511E6057C97B0F93_element_37"},{"withinViewport":false,"contentVisibilityAuto":true,"opacityPropert…
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (function(elem) {\n      try {\n        const style = window.getComputedStyle(elem);\n        return { value: style?.display ?? \"\" };\n      } catch {\n        if (typeof elem.isConnected === \"boolean\" && !elem.isConnected) {\n          throw new Error(\"stale element reference: element is not attached to the page document\");\n        }\n        return { value: \"\" };\n      }\n    }).apply(null, arguments)\n        ","args":[{"element-6066-11e4-a52e-4f735466cecf":"AAE6CE6B66139C3B511E6057C97B0F93_element_37"}]}
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync 200 477 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync 200 516 ms - 27
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_37/property/type 
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_37/property/type 200 81 ms - 17
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_37/clear {}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Got response with status 400: {"value":{"error":"element not interactable","message":"element not interactable\n  (Session info: chrome=113.0.5672.136)","stacktrace":"#0 0x5de2c2af2133 <unknown>\n#1 0x5de2c28267f0 <unknown>\n#2 0x5de2c285b383 <unknown>\n#3 0x5de2c2882bd2 <unknown>\n#4 0x5de2c2858d13 <unknown>\n#5 0x5de2c2882d9e <unknown>\n#6 0x5de2c289b1c7 <unknown>\n#7 0x5de2c28829a3 <unknown>\n#8 0x5de2c285746a <unknown>\n#9 0x5de2c285855e <unknown>\n#10 0x5de2c2ab1cae <unknown>\n#11 0x5de2c2ab58fe <unknown>\n#12 0x5de2c2abef20 <unknown>\n#13 0x5de2c2ab6923 <unknown>\n#14 0x5de2c2a89c0e <unknown>\n#15 0x5de2c2ad9b08 <unknown>\n#16 0x5de2c2ad9c97 <unknown>\n#17 0x5de2c2aea113 <unknown>\n#18 0x79cd31aabdeb <unknown>\n#19 0x79cd31b3f4dc <unknown>\n"}}
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_37/clear 400 933 ms - 730
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (function checkVisibility(elem, params) {\n  if (typeof elem.isConnected === \"boolean\" && !elem.isConnected || elem.ownerDocument && elem.ownerDocument !== document) {\n    throw new Error(\"stale element reference: element is not attached to the page document\");\n  }\n  if (typeof elem.checkVisibility === \"function\") {\n    return elem.checkVisibility(params);\n  }\n  return null;\n}).apply(null, arguments)\n        ","args":[{"element-6066-11e4-a52e-4f735466cecf":"AAE6CE6B66139C3B511E6057C97B0F93_element_37"},{"withinViewport":false,"contentVisibilityAuto":true,"opacityPropert…
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (function(elem) {\n      try {\n        const style = window.getComputedStyle(elem);\n        return { value: style?.display ?? \"\" };\n      } catch {\n        if (typeof elem.isConnected === \"boolean\" && !elem.isConnected) {\n          throw new Error(\"stale element reference: element is not attached to the page document\");\n        }\n        return { value: \"\" };\n      }\n    }).apply(null, arguments)\n        ","args":[{"element-6066-11e4-a52e-4f735466cecf":"AAE6CE6B66139C3B511E6057C97B0F93_element_37"}]}
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync 200 57 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync 200 105 ms - 27
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (function isElementClickable(elem) {\n  if (!elem.getBoundingClientRect || !elem.scrollIntoView || !elem.contains || !elem.getClientRects || !document.elementFromPoint) {\n    return false;\n  }\n  const isOldEdge = !!window.StyleMedia;\n  const scrollIntoViewFullSupport = !(window.safari || isOldEdge);\n  function getOverlappingElement(elem2, context) {\n    context = context || document;\n    const elemDimension = elem2.getBoundingClientRect();\n    const x = elemDimension.left + elem2.clientWidth / 2;\n    const y = elemDimension.top + elem2.clientHeight / 2;\n    return context.e…
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync 200 123 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_37/clear {}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_37/clear 200 302 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_37/property/value 
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_37/property/value 200 55 ms - 12
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_37/value {"text":"debil@correo.cl"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_37/value 200 895 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element {"using":"css selector","value":"ion-input[name=\"contrasena\"] input"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element 200 318 ms - 95
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/elements {"using":"css selector","value":"ion-input[name=\"contrasena\"] input"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/elements 200 90 ms - 97
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_48/name 
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_48/name 200 11 ms - 17
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (el => el.scrollIntoView({ block: 'center' })).apply(null, arguments)\n        ","args":[{"element-6066-11e4-a52e-4f735466cecf":"AAE6CE6B66139C3B511E6057C97B0F93_element_48"}]}
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync 200 61 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (function checkVisibility(elem, params) {\n  if (typeof elem.isConnected === \"boolean\" && !elem.isConnected || elem.ownerDocument && elem.ownerDocument !== document) {\n    throw new Error(\"stale element reference: element is not attached to the page document\");\n  }\n  if (typeof elem.checkVisibility === \"function\") {\n    return elem.checkVisibility(params);\n  }\n  return null;\n}).apply(null, arguments)\n        ","args":[{"element-6066-11e4-a52e-4f735466cecf":"AAE6CE6B66139C3B511E6057C97B0F93_element_48"},{"withinViewport":false,"contentVisibilityAuto":true,"opacityPropert…
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (function(elem) {\n      try {\n        const style = window.getComputedStyle(elem);\n        return { value: style?.display ?? \"\" };\n      } catch {\n        if (typeof elem.isConnected === \"boolean\" && !elem.isConnected) {\n          throw new Error(\"stale element reference: element is not attached to the page document\");\n        }\n        return { value: \"\" };\n      }\n    }).apply(null, arguments)\n        ","args":[{"element-6066-11e4-a52e-4f735466cecf":"AAE6CE6B66139C3B511E6057C97B0F93_element_48"}]}
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync 200 94 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync 200 153 ms - 27
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_48/property/type 
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_48/property/type 200 75 ms - 20
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_48/clear {}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_48/clear 200 205 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_48/property/value 
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_48/property/value 200 52 ms - 12
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_48/value {"text":"clave"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_48/value 200 1512 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element {"using":"css selector","value":"ion-button[data-prueba=\"enviar-login\"]"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element 200 82 ms - 95
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/elements {"using":"css selector","value":"ion-button[data-prueba=\"enviar-login\"]"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/elements 200 73 ms - 97
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_54/name 
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_54/name 200 119 ms - 22
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (el => el.scrollIntoView({ block: 'center' })).apply(null, arguments)\n        ","args":[{"element-6066-11e4-a52e-4f735466cecf":"AAE6CE6B66139C3B511E6057C97B0F93_element_54"}]}
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync 200 131 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (function checkVisibility(elem, params) {\n  if (typeof elem.isConnected === \"boolean\" && !elem.isConnected || elem.ownerDocument && elem.ownerDocument !== document) {\n    throw new Error(\"stale element reference: element is not attached to the page document\");\n  }\n  if (typeof elem.checkVisibility === \"function\") {\n    return elem.checkVisibility(params);\n  }\n  return null;\n}).apply(null, arguments)\n        ","args":[{"element-6066-11e4-a52e-4f735466cecf":"AAE6CE6B66139C3B511E6057C97B0F93_element_54"},{"withinViewport":false,"contentVisibilityAuto":true,"opacityPropert…
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (function(elem) {\n      try {\n        const style = window.getComputedStyle(elem);\n        return { value: style?.display ?? \"\" };\n      } catch {\n        if (typeof elem.isConnected === \"boolean\" && !elem.isConnected) {\n          throw new Error(\"stale element reference: element is not attached to the page document\");\n        }\n        return { value: \"\" };\n      }\n    }).apply(null, arguments)\n        ","args":[{"element-6066-11e4-a52e-4f735466cecf":"AAE6CE6B66139C3B511E6057C97B0F93_element_54"}]}
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync 200 2995 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync 200 3054 ms - 27
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_54/click {}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_54/click 200 760 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element {"using":"css selector","value":".error-login"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element 200 1471 ms - 96
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/elements {"using":"css selector","value":".error-login"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/elements 200 363 ms - 98
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_106/name 
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_106/name 200 50 ms - 13
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (el => el.scrollIntoView({ block: 'center' })).apply(null, arguments)\n        ","args":[{"element-6066-11e4-a52e-4f735466cecf":"AAE6CE6B66139C3B511E6057C97B0F93_element_106"}]}
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync 200 50 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (function checkVisibility(elem, params) {\n  if (typeof elem.isConnected === \"boolean\" && !elem.isConnected || elem.ownerDocument && elem.ownerDocument !== document) {\n    throw new Error(\"stale element reference: element is not attached to the page document\");\n  }\n  if (typeof elem.checkVisibility === \"function\") {\n    return elem.checkVisibility(params);\n  }\n  return null;\n}).apply(null, arguments)\n        ","args":[{"element-6066-11e4-a52e-4f735466cecf":"AAE6CE6B66139C3B511E6057C97B0F93_element_106"},{"withinViewport":false,"contentVisibilityAuto":true,"opacityProper…
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (function(elem) {\n      try {\n        const style = window.getComputedStyle(elem);\n        return { value: style?.display ?? \"\" };\n      } catch {\n        if (typeof elem.isConnected === \"boolean\" && !elem.isConnected) {\n          throw new Error(\"stale element reference: element is not attached to the page document\");\n        }\n        return { value: \"\" };\n      }\n    }).apply(null, arguments)\n        ","args":[{"element-6066-11e4-a52e-4f735466cecf":"AAE6CE6B66139C3B511E6057C97B0F93_element_106"}]}
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync 200 59 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync 200 110 ms - 26
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/screenshot 
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/screenshot 200 684 ms - 447876
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_106/text 
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_106/text 200 78 ms - 95
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element {"using":"css selector","value":"ion-segment-button[value=\"ingresar\"]"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element 200 84 ms - 95
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/elements {"using":"css selector","value":"ion-segment-button[value=\"ingresar\"]"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/elements 200 73 ms - 97
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_18/name 
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_18/name 200 60 ms - 30
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (el => el.scrollIntoView({ block: 'center' })).apply(null, arguments)\n        ","args":[{"element-6066-11e4-a52e-4f735466cecf":"AAE6CE6B66139C3B511E6057C97B0F93_element_18"}]}
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync 200 66 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (function checkVisibility(elem, params) {\n  if (typeof elem.isConnected === \"boolean\" && !elem.isConnected || elem.ownerDocument && elem.ownerDocument !== document) {\n    throw new Error(\"stale element reference: element is not attached to the page document\");\n  }\n  if (typeof elem.checkVisibility === \"function\") {\n    return elem.checkVisibility(params);\n  }\n  return null;\n}).apply(null, arguments)\n        ","args":[{"element-6066-11e4-a52e-4f735466cecf":"AAE6CE6B66139C3B511E6057C97B0F93_element_18"},{"withinViewport":false,"contentVisibilityAuto":true,"opacityPropert…
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (function(elem) {\n      try {\n        const style = window.getComputedStyle(elem);\n        return { value: style?.display ?? \"\" };\n      } catch {\n        if (typeof elem.isConnected === \"boolean\" && !elem.isConnected) {\n          throw new Error(\"stale element reference: element is not attached to the page document\");\n        }\n        return { value: \"\" };\n      }\n    }).apply(null, arguments)\n        ","args":[{"element-6066-11e4-a52e-4f735466cecf":"AAE6CE6B66139C3B511E6057C97B0F93_element_18"}]}
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync 200 107 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync 200 157 ms - 26
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_18/click {}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_18/click 200 428 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/url 
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/url 200 610 ms - 35
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element {"using":"css selector","value":"ion-segment-button[value=\"registrar\"]"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element 200 221 ms - 95
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/elements {"using":"css selector","value":"ion-segment-button[value=\"registrar\"]"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/elements 200 60 ms - 97
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_23/name 
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_23/name 200 59 ms - 30
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (el => el.scrollIntoView({ block: 'center' })).apply(null, arguments)\n        ","args":[{"element-6066-11e4-a52e-4f735466cecf":"AAE6CE6B66139C3B511E6057C97B0F93_element_23"}]}
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync 200 73 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (function checkVisibility(elem, params) {\n  if (typeof elem.isConnected === \"boolean\" && !elem.isConnected || elem.ownerDocument && elem.ownerDocument !== document) {\n    throw new Error(\"stale element reference: element is not attached to the page document\");\n  }\n  if (typeof elem.checkVisibility === \"function\") {\n    return elem.checkVisibility(params);\n  }\n  return null;\n}).apply(null, arguments)\n        ","args":[{"element-6066-11e4-a52e-4f735466cecf":"AAE6CE6B66139C3B511E6057C97B0F93_element_23"},{"withinViewport":false,"contentVisibilityAuto":true,"opacityPropert…
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (function(elem) {\n      try {\n        const style = window.getComputedStyle(elem);\n        return { value: style?.display ?? \"\" };\n      } catch {\n        if (typeof elem.isConnected === \"boolean\" && !elem.isConnected) {\n          throw new Error(\"stale element reference: element is not attached to the page document\");\n        }\n        return { value: \"\" };\n      }\n    }).apply(null, arguments)\n        ","args":[{"element-6066-11e4-a52e-4f735466cecf":"AAE6CE6B66139C3B511E6057C97B0F93_element_23"}]}
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync 200 73 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync 200 89 ms - 26
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_23/click {}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_23/click 200 567 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element {"using":"css selector","value":"ion-input[name=\"nombre\"] input"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element 200 694 ms - 96
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/elements {"using":"css selector","value":"ion-input[name=\"nombre\"] input"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/elements 200 36 ms - 98
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_125/name 
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_125/name 200 60 ms - 17
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (el => el.scrollIntoView({ block: 'center' })).apply(null, arguments)\n        ","args":[{"element-6066-11e4-a52e-4f735466cecf":"AAE6CE6B66139C3B511E6057C97B0F93_element_125"}]}
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync 200 76 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (function checkVisibility(elem, params) {\n  if (typeof elem.isConnected === \"boolean\" && !elem.isConnected || elem.ownerDocument && elem.ownerDocument !== document) {\n    throw new Error(\"stale element reference: element is not attached to the page document\");\n  }\n  if (typeof elem.checkVisibility === \"function\") {\n    return elem.checkVisibility(params);\n  }\n  return null;\n}).apply(null, arguments)\n        ","args":[{"element-6066-11e4-a52e-4f735466cecf":"AAE6CE6B66139C3B511E6057C97B0F93_element_125"},{"withinViewport":false,"contentVisibilityAuto":true,"opacityProper…
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (function(elem) {\n      try {\n        const style = window.getComputedStyle(elem);\n        return { value: style?.display ?? \"\" };\n      } catch {\n        if (typeof elem.isConnected === \"boolean\" && !elem.isConnected) {\n          throw new Error(\"stale element reference: element is not attached to the page document\");\n        }\n        return { value: \"\" };\n      }\n    }).apply(null, arguments)\n        ","args":[{"element-6066-11e4-a52e-4f735466cecf":"AAE6CE6B66139C3B511E6057C97B0F93_element_125"}]}
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync 200 118 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync 200 169 ms - 27
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_125/property/type 
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_125/property/type 200 11 ms - 16
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_125/clear {}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_125/clear 200 332 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_125/property/value 
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_125/property/value 200 96 ms - 12
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_125/value {"text":"Nicoll"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_125/value 200 2905 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element {"using":"css selector","value":"ion-input[name=\"correo\"] input"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element 200 339 ms - 95
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/elements {"using":"css selector","value":"ion-input[name=\"correo\"] input"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/elements 200 416 ms - 97
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_37/name 
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_37/name 200 87 ms - 17
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (el => el.scrollIntoView({ block: 'center' })).apply(null, arguments)\n        ","args":[{"element-6066-11e4-a52e-4f735466cecf":"AAE6CE6B66139C3B511E6057C97B0F93_element_37"}]}
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync 200 109 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (function checkVisibility(elem, params) {\n  if (typeof elem.isConnected === \"boolean\" && !elem.isConnected || elem.ownerDocument && elem.ownerDocument !== document) {\n    throw new Error(\"stale element reference: element is not attached to the page document\");\n  }\n  if (typeof elem.checkVisibility === \"function\") {\n    return elem.checkVisibility(params);\n  }\n  return null;\n}).apply(null, arguments)\n        ","args":[{"element-6066-11e4-a52e-4f735466cecf":"AAE6CE6B66139C3B511E6057C97B0F93_element_37"},{"withinViewport":false,"contentVisibilityAuto":true,"opacityPropert…
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (function(elem) {\n      try {\n        const style = window.getComputedStyle(elem);\n        return { value: style?.display ?? \"\" };\n      } catch {\n        if (typeof elem.isConnected === \"boolean\" && !elem.isConnected) {\n          throw new Error(\"stale element reference: element is not attached to the page document\");\n        }\n        return { value: \"\" };\n      }\n    }).apply(null, arguments)\n        ","args":[{"element-6066-11e4-a52e-4f735466cecf":"AAE6CE6B66139C3B511E6057C97B0F93_element_37"}]}
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync 200 216 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync 200 307 ms - 27
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_37/property/type 
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_37/property/type 200 70 ms - 17
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_37/clear {}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_37/clear 200 982 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_37/property/value 
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_37/property/value 200 1006 ms - 12
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_37/value {"text":"nicoll.1797464982606.3228@correo.cl"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_37/value 200 1296 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element {"using":"css selector","value":"ion-input[name=\"contrasena\"] input"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element 200 101 ms - 95
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/elements {"using":"css selector","value":"ion-input[name=\"contrasena\"] input"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/elements 200 480 ms - 97
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_48/name 
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_48/name 200 570 ms - 17
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (el => el.scrollIntoView({ block: 'center' })).apply(null, arguments)\n        ","args":[{"element-6066-11e4-a52e-4f735466cecf":"AAE6CE6B66139C3B511E6057C97B0F93_element_48"}]}
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync 200 62 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (function checkVisibility(elem, params) {\n  if (typeof elem.isConnected === \"boolean\" && !elem.isConnected || elem.ownerDocument && elem.ownerDocument !== document) {\n    throw new Error(\"stale element reference: element is not attached to the page document\");\n  }\n  if (typeof elem.checkVisibility === \"function\") {\n    return elem.checkVisibility(params);\n  }\n  return null;\n}).apply(null, arguments)\n        ","args":[{"element-6066-11e4-a52e-4f735466cecf":"AAE6CE6B66139C3B511E6057C97B0F93_element_48"},{"withinViewport":false,"contentVisibilityAuto":true,"opacityPropert…
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (function(elem) {\n      try {\n        const style = window.getComputedStyle(elem);\n        return { value: style?.display ?? \"\" };\n      } catch {\n        if (typeof elem.isConnected === \"boolean\" && !elem.isConnected) {\n          throw new Error(\"stale element reference: element is not attached to the page document\");\n        }\n        return { value: \"\" };\n      }\n    }).apply(null, arguments)\n        ","args":[{"element-6066-11e4-a52e-4f735466cecf":"AAE6CE6B66139C3B511E6057C97B0F93_element_48"}]}
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync 200 121 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync 200 178 ms - 27
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_48/property/type 
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_48/property/type 200 60 ms - 20
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_48/clear {}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_48/clear 200 1046 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_48/property/value 
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_48/property/value 200 554 ms - 12
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_48/value {"text":"Clave1234"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_48/value 200 2711 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element {"using":"css selector","value":"ion-button[data-prueba=\"enviar-login\"]"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element 200 472 ms - 95
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/elements {"using":"css selector","value":"ion-button[data-prueba=\"enviar-login\"]"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/elements 200 89 ms - 97
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_54/name 
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_54/name 200 27 ms - 22
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (el => el.scrollIntoView({ block: 'center' })).apply(null, arguments)\n        ","args":[{"element-6066-11e4-a52e-4f735466cecf":"AAE6CE6B66139C3B511E6057C97B0F93_element_54"}]}
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync 200 54 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (function checkVisibility(elem, params) {\n  if (typeof elem.isConnected === \"boolean\" && !elem.isConnected || elem.ownerDocument && elem.ownerDocument !== document) {\n    throw new Error(\"stale element reference: element is not attached to the page document\");\n  }\n  if (typeof elem.checkVisibility === \"function\") {\n    return elem.checkVisibility(params);\n  }\n  return null;\n}).apply(null, arguments)\n        ","args":[{"element-6066-11e4-a52e-4f735466cecf":"AAE6CE6B66139C3B511E6057C97B0F93_element_54"},{"withinViewport":false,"contentVisibilityAuto":true,"opacityPropert…
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (function(elem) {\n      try {\n        const style = window.getComputedStyle(elem);\n        return { value: style?.display ?? \"\" };\n      } catch {\n        if (typeof elem.isConnected === \"boolean\" && !elem.isConnected) {\n          throw new Error(\"stale element reference: element is not attached to the page document\");\n        }\n        return { value: \"\" };\n      }\n    }).apply(null, arguments)\n        ","args":[{"element-6066-11e4-a52e-4f735466cecf":"AAE6CE6B66139C3B511E6057C97B0F93_element_54"}]}
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync 200 155 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/execute/sync 200 246 ms - 27
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_54/click {}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element/AAE6CE6B66139C3B511E6057C97B0F93_element_54/click 200 894 ms - 14
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/url 
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/url 200 961 ms - 35
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/url 
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/url 200 1223 ms - 35
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/url 
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/appium/device/terminate_app {"appId":"cl.ipss.mistareas"}
+[38;5;167m[64b8c158][0m[38;5;160m[Logcat][0m Logcat terminated with code 255, signal null
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Terminating 'cl.ipss.mistareas'
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/url 200 89609 ms - 34
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/appium/device/terminate_app 500 61619 ms - 1757
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/appium/device/terminate_app {"appId":"cl.ipss.mistareas"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Terminating 'cl.ipss.mistareas'
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/appium/device/terminate_app 500 9 ms - 1757
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/appium/device/terminate_app {"appId":"cl.ipss.mistareas"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Terminating 'cl.ipss.mistareas'
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/appium/device/terminate_app 500 7 ms - 1811
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/appium/device/terminate_app {"appId":"cl.ipss.mistareas"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Terminating 'cl.ipss.mistareas'
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/appium/device/terminate_app 500 7 ms - 1811
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element {"using":"css selector","value":"ion-menu-button"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Got response with status 500: {"value":{"error":"disconnected","message":"disconnected: not connected to DevTools\n  (failed to check if window was closed: disconnected: not connected to DevTools)\n  (Session info: chrome=113.0.5672.136)","stacktrace":"#0 0x5de2c2af2133 <unknown>\n#1 0x5de2c2826966 <unknown>\n#2 0x5de2c280f783 <unknown>\n#3 0x5de2c280f623 <unknown>\n#4 0x5de2c28280b2 <unknown>\n#5 0x5de2c289ac98 <unknown>\n#6 0x5de2c28829a3 <unknown>\n#7 0x5de2c285746a <unknown>\n#8 0x5de2c285855e <unknown>\n#9 0x5de2c2ab1cae <unknown>\n#10 0x5de2c2ab58fe <unknown>\n#11 0x5de2c2abef20 <unknown>\n#12 0x5de2c2ab6923 <unknown>\n#13 0x5de2c2a89c0e <unknown>\n#14 0x5de2c2ad9b08 <unknown>\n#15 0x5de2c2ad9c97 <unknown>\n#16 0x5de2c2aea113 <unknown>\n#17 0x79cd31aabdeb <unknown>\n#18 0x79cd31b3f4dc <unknown>\n"}}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Chromedriver lost the webview connection. Restoring the session
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Restarting chromedriver
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Got response with status 500: {"value":{"error":"unknown error","message":"unknown error: Failed to kill forward port of device emulator-5554: 36335: . unknown error: The adb command failed. Extra response: <>.\n  (Session info: chrome=113.0.5672.136)","stacktrace":"#0 0x5de2c2af2133 <unknown>\n#1 0x5de2c2826966 <unknown>\n#2 0x5de2c27f8436 <unknown>\n#3 0x5de2c2808bc7 <unknown>\n#4 0x5de2c27fd135 <unknown>\n#5 0x5de2c28050c7 <unknown>\n#6 0x5de2c288d77f <unknown>\n#7 0x5de2c284b7c3 <unknown>\n#8 0x5de2c285746a <unknown>\n#9 0x5de2c285855e <unknown>\n#10 0x5de2c2ab1cae <unknown>\n#11 0x5de2c2ab58fe <unknown>\n#12 0x5de2c2abef20 <unknown>\n#13 0x5de2c2ab6923 <unknown>\n#14 0x5de2c2a89c0e <unknown>\n#15 0x5de2c2ad9b08 <unknown>\n#16 0x5de2c2ad9c97 <unknown>\n#17 0x5de2c2aea113 <unknown>\n#18 0x79cd31aabdeb <unknown>\n#19 0x79cd31b3f4dc <unknown>\n"}}
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m unknown error: Failed to kill forward port of device emulator-5554: 36335: . unknown error: The adb command failed. Extra response: <>.
+  (Session info: chrome=113.0.5672.136)
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m No old chromedrivers seem to exist
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Spawning Chromedriver with: /home/runner/work/mis-tareas-ionic/mis-tareas-ionic/node_modules/appium-uiautomator2-driver/node_modules/appium-chromedriver/chromedriver/linux/chromedriver_linux64_v113.0.5672.63 --port=42155 --adb-port=5037 --verbose
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m connect ECONNREFUSED 127.0.0.1:42155
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Chromedriver version: 113.0.5672.63
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Starting W3C Chromedriver session with capabilities: {
+  "capabilities": {
+    "alwaysMatch": {
+      "goog:chromeOptions": {
+        "androidPackage": "cl.ipss.mistareas",
+        "androidUseRunningApp": true,
+        "androidProcess": "cl.ipss.mistareas",
+        "androidDeviceSerial": "emulator-5554"
+      },
+      "goog:loggingPrefs": {
+        "browser": "ALL"
+      }
+    }
+  }
+}
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Got response with status 500: {"value":{"error":"unknown error","message":"unknown error: Device emulator-5554 is not online","stacktrace":"#0 0x5b5a88c66133 <unknown>\n#1 0x5b5a8899a966 <unknown>\n#2 0x5b5a8897d717 <unknown>\n#3 0x5b5a889bfc0b <unknown>\n#4 0x5b5a889ff9ad <unknown>\n#5 0x5b5a889ff18f <unknown>\n#6 0x5b5a889f69a3 <unknown>\n#7 0x5b5a889cb46a <unknown>\n#8 0x5b5a889cc55e <unknown>\n#9 0x5b5a88c25cae <unknown>\n#10 0x5b5a88c298fe <unknown>\n#11 0x5b5a88c32f20 <unknown>\n#12 0x5b5a88c2a923 <unknown>\n#13 0x5b5a88bfdc0e <unknown>\n#14 0x5b5a88c4db08 <unknown>\n#15 0x5b5a88c4dc97 <unknown>\n#16 0x5b5a88c5e113 <unknown>\n#17 0x74f1a08abdeb <unknown>\n#18 0x74f1a093f4dc <unknown>\n"}}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Chromedriver lost the webview connection. Restoring the session
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m No old chromedrivers seem to exist
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Spawning Chromedriver with: /home/runner/work/mis-tareas-ionic/mis-tareas-ionic/node_modules/appium-uiautomator2-driver/node_modules/appium-chromedriver/chromedriver/linux/chromedriver_linux64_v113.0.5672.63 --port=42155 --adb-port=5037 --verbose
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Chromedriver version: 113.0.5672.63
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Starting W3C Chromedriver session with capabilities: {
+  "capabilities": {
+    "alwaysMatch": {
+      "goog:chromeOptions": {
+        "androidPackage": "cl.ipss.mistareas",
+        "androidUseRunningApp": true,
+        "androidProcess": "cl.ipss.mistareas",
+        "androidDeviceSerial": "emulator-5554"
+      },
+      "goog:loggingPrefs": {
+        "browser": "ALL"
+      }
+    }
+  }
+}
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Got response with status 500: {"value":{"error":"unknown error","message":"unknown error: Device emulator-5554 is not online","stacktrace":"#0 0x5c89ca297133 <unknown>\n#1 0x5c89c9fcb966 <unknown>\n#2 0x5c89c9fae717 <unknown>\n#3 0x5c89c9ff0c0b <unknown>\n#4 0x5c89ca0309ad <unknown>\n#5 0x5c89ca03018f <unknown>\n#6 0x5c89ca0279a3 <unknown>\n#7 0x5c89c9ffc46a <unknown>\n#8 0x5c89c9ffd55e <unknown>\n#9 0x5c89ca256cae <unknown>\n#10 0x5c89ca25a8fe <unknown>\n#11 0x5c89ca263f20 <unknown>\n#12 0x5c89ca25b923 <unknown>\n#13 0x5c89ca22ec0e <unknown>\n#14 0x5c89ca27eb08 <unknown>\n#15 0x5c89ca27ec97 <unknown>\n#16 0x5c89ca28f113 <unknown>\n#17 0x7e41190abdeb <unknown>\n#18 0x7e411913f4dc <unknown>\n"}}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Chromedriver lost the webview connection. Restoring the session
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m No old chromedrivers seem to exist
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Spawning Chromedriver with: /home/runner/work/mis-tareas-ionic/mis-tareas-ionic/node_modules/appium-uiautomator2-driver/node_modules/appium-chromedriver/chromedriver/linux/chromedriver_linux64_v113.0.5672.63 --port=42155 --adb-port=5037 --verbose
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Chromedriver version: 113.0.5672.63
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Starting W3C Chromedriver session with capabilities: {
+  "capabilities": {
+    "alwaysMatch": {
+      "goog:chromeOptions": {
+        "androidPackage": "cl.ipss.mistareas",
+        "androidUseRunningApp": true,
+        "androidProcess": "cl.ipss.mistareas",
+        "androidDeviceSerial": "emulator-5554"
+      },
+      "goog:loggingPrefs": {
+        "browser": "ALL"
+      }
+    }
+  }
+}
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Got response with status 500: {"value":{"error":"unknown error","message":"unknown error: Device emulator-5554 is not online","stacktrace":"#0 0x5ed5de0fa133 <unknown>\n#1 0x5ed5dde2e966 <unknown>\n#2 0x5ed5dde11717 <unknown>\n#3 0x5ed5dde53c0b <unknown>\n#4 0x5ed5dde939ad <unknown>\n#5 0x5ed5dde9318f <unknown>\n#6 0x5ed5dde8a9a3 <unknown>\n#7 0x5ed5dde5f46a <unknown>\n#8 0x5ed5dde6055e <unknown>\n#9 0x5ed5de0b9cae <unknown>\n#10 0x5ed5de0bd8fe <unknown>\n#11 0x5ed5de0c6f20 <unknown>\n#12 0x5ed5de0be923 <unknown>\n#13 0x5ed5de091c0e <unknown>\n#14 0x5ed5de0e1b08 <unknown>\n#15 0x5ed5de0e1c97 <unknown>\n#16 0x5ed5de0f2113 <unknown>\n#17 0x7609d88abdeb <unknown>\n#18 0x7609d893f4dc <unknown>\n"}}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Chromedriver lost the webview connection. Restoring the session
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m No old chromedrivers seem to exist
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Spawning Chromedriver with: /home/runner/work/mis-tareas-ionic/mis-tareas-ionic/node_modules/appium-uiautomator2-driver/node_modules/appium-chromedriver/chromedriver/linux/chromedriver_linux64_v113.0.5672.63 --port=42155 --adb-port=5037 --verbose
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Chromedriver version: 113.0.5672.63
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Starting W3C Chromedriver session with capabilities: {
+  "capabilities": {
+    "alwaysMatch": {
+      "goog:chromeOptions": {
+        "androidPackage": "cl.ipss.mistareas",
+        "androidUseRunningApp": true,
+        "androidProcess": "cl.ipss.mistareas",
+        "androidDeviceSerial": "emulator-5554"
+      },
+      "goog:loggingPrefs": {
+        "browser": "ALL"
+      }
+    }
+  }
+}
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Got response with status 500: {"value":{"error":"unknown error","message":"unknown error: Device emulator-5554 is not online","stacktrace":"#0 0x62c754d47133 <unknown>\n#1 0x62c754a7b966 <unknown>\n#2 0x62c754a5e717 <unknown>\n#3 0x62c754aa0c0b <unknown>\n#4 0x62c754ae09ad <unknown>\n#5 0x62c754ae018f <unknown>\n#6 0x62c754ad79a3 <unknown>\n#7 0x62c754aac46a <unknown>\n#8 0x62c754aad55e <unknown>\n#9 0x62c754d06cae <unknown>\n#10 0x62c754d0a8fe <unknown>\n#11 0x62c754d13f20 <unknown>\n#12 0x62c754d0b923 <unknown>\n#13 0x62c754cdec0e <unknown>\n#14 0x62c754d2eb08 <unknown>\n#15 0x62c754d2ec97 <unknown>\n#16 0x62c754d3f113 <unknown>\n#17 0x799bdbeabdeb <unknown>\n#18 0x799bdbf3f4dc <unknown>\n"}}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Chromedriver lost the webview connection. Restoring the session
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m No old chromedrivers seem to exist
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Spawning Chromedriver with: /home/runner/work/mis-tareas-ionic/mis-tareas-ionic/node_modules/appium-uiautomator2-driver/node_modules/appium-chromedriver/chromedriver/linux/chromedriver_linux64_v113.0.5672.63 --port=42155 --adb-port=5037 --verbose
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m connect ECONNREFUSED 127.0.0.1:42155
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Chromedriver version: 113.0.5672.63
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Starting W3C Chromedriver session with capabilities: {
+  "capabilities": {
+    "alwaysMatch": {
+      "goog:chromeOptions": {
+        "androidPackage": "cl.ipss.mistareas",
+        "androidUseRunningApp": true,
+        "androidProcess": "cl.ipss.mistareas",
+        "androidDeviceSerial": "emulator-5554"
+      },
+      "goog:loggingPrefs": {
+        "browser": "ALL"
+      }
+    }
+  }
+}
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Got response with status 500: {"value":{"error":"unknown error","message":"unknown error: Device emulator-5554 is not online","stacktrace":"#0 0x5a0ff04d5133 <unknown>\n#1 0x5a0ff0209966 <unknown>\n#2 0x5a0ff01ec717 <unknown>\n#3 0x5a0ff022ec0b <unknown>\n#4 0x5a0ff026e9ad <unknown>\n#5 0x5a0ff026e18f <unknown>\n#6 0x5a0ff02659a3 <unknown>\n#7 0x5a0ff023a46a <unknown>\n#8 0x5a0ff023b55e <unknown>\n#9 0x5a0ff0494cae <unknown>\n#10 0x5a0ff04988fe <unknown>\n#11 0x5a0ff04a1f20 <unknown>\n#12 0x5a0ff0499923 <unknown>\n#13 0x5a0ff046cc0e <unknown>\n#14 0x5a0ff04bcb08 <unknown>\n#15 0x5a0ff04bcc97 <unknown>\n#16 0x5a0ff04cd113 <unknown>\n#17 0x79303e6abdeb <unknown>\n#18 0x79303e73f4dc <unknown>\n"}}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Chromedriver lost the webview connection. Restoring the session
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m No old chromedrivers seem to exist
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Spawning Chromedriver with: /home/runner/work/mis-tareas-ionic/mis-tareas-ionic/node_modules/appium-uiautomator2-driver/node_modules/appium-chromedriver/chromedriver/linux/chromedriver_linux64_v113.0.5672.63 --port=42155 --adb-port=5037 --verbose
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Chromedriver version: 113.0.5672.63
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Starting W3C Chromedriver session with capabilities: {
+  "capabilities": {
+    "alwaysMatch": {
+      "goog:chromeOptions": {
+        "androidPackage": "cl.ipss.mistareas",
+        "androidUseRunningApp": true,
+        "androidProcess": "cl.ipss.mistareas",
+        "androidDeviceSerial": "emulator-5554"
+      },
+      "goog:loggingPrefs": {
+        "browser": "ALL"
+      }
+    }
+  }
+}
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Got response with status 500: {"value":{"error":"unknown error","message":"unknown error: Device emulator-5554 is not online","stacktrace":"#0 0x58d64a2cd133 <unknown>\n#1 0x58d64a001966 <unknown>\n#2 0x58d649fe4717 <unknown>\n#3 0x58d64a026c0b <unknown>\n#4 0x58d64a0669ad <unknown>\n#5 0x58d64a06618f <unknown>\n#6 0x58d64a05d9a3 <unknown>\n#7 0x58d64a03246a <unknown>\n#8 0x58d64a03355e <unknown>\n#9 0x58d64a28ccae <unknown>\n#10 0x58d64a2908fe <unknown>\n#11 0x58d64a299f20 <unknown>\n#12 0x58d64a291923 <unknown>\n#13 0x58d64a264c0e <unknown>\n#14 0x58d64a2b4b08 <unknown>\n#15 0x58d64a2b4c97 <unknown>\n#16 0x58d64a2c5113 <unknown>\n#17 0x70a3924abdeb <unknown>\n#18 0x70a39253f4dc <unknown>\n"}}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Chromedriver lost the webview connection. Restoring the session
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m No old chromedrivers seem to exist
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Spawning Chromedriver with: /home/runner/work/mis-tareas-ionic/mis-tareas-ionic/node_modules/appium-uiautomator2-driver/node_modules/appium-chromedriver/chromedriver/linux/chromedriver_linux64_v113.0.5672.63 --port=42155 --adb-port=5037 --verbose
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Chromedriver version: 113.0.5672.63
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Starting W3C Chromedriver session with capabilities: {
+  "capabilities": {
+    "alwaysMatch": {
+      "goog:chromeOptions": {
+        "androidPackage": "cl.ipss.mistareas",
+        "androidUseRunningApp": true,
+        "androidProcess": "cl.ipss.mistareas",
+        "androidDeviceSerial": "emulator-5554"
+      },
+      "goog:loggingPrefs": {
+        "browser": "ALL"
+      }
+    }
+  }
+}
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Got response with status 500: {"value":{"error":"unknown error","message":"unknown error: Device emulator-5554 is not online","stacktrace":"#0 0x63c6348e4133 <unknown>\n#1 0x63c634618966 <unknown>\n#2 0x63c6345fb717 <unknown>\n#3 0x63c63463dc0b <unknown>\n#4 0x63c63467d9ad <unknown>\n#5 0x63c63467d18f <unknown>\n#6 0x63c6346749a3 <unknown>\n#7 0x63c63464946a <unknown>\n#8 0x63c63464a55e <unknown>\n#9 0x63c6348a3cae <unknown>\n#10 0x63c6348a78fe <unknown>\n#11 0x63c6348b0f20 <unknown>\n#12 0x63c6348a8923 <unknown>\n#13 0x63c63487bc0e <unknown>\n#14 0x63c6348cbb08 <unknown>\n#15 0x63c6348cbc97 <unknown>\n#16 0x63c6348dc113 <unknown>\n#17 0x7bb25a2abdeb <unknown>\n#18 0x7bb25a33f4dc <unknown>\n"}}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Chromedriver lost the webview connection. Restoring the session
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m No old chromedrivers seem to exist
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Spawning Chromedriver with: /home/runner/work/mis-tareas-ionic/mis-tareas-ionic/node_modules/appium-uiautomator2-driver/node_modules/appium-chromedriver/chromedriver/linux/chromedriver_linux64_v113.0.5672.63 --port=42155 --adb-port=5037 --verbose
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m connect ECONNREFUSED 127.0.0.1:42155
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Chromedriver version: 113.0.5672.63
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Starting W3C Chromedriver session with capabilities: {
+  "capabilities": {
+    "alwaysMatch": {
+      "goog:chromeOptions": {
+        "androidPackage": "cl.ipss.mistareas",
+        "androidUseRunningApp": true,
+        "androidProcess": "cl.ipss.mistareas",
+        "androidDeviceSerial": "emulator-5554"
+      },
+      "goog:loggingPrefs": {
+        "browser": "ALL"
+      }
+    }
+  }
+}
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Got response with status 500: {"value":{"error":"unknown error","message":"unknown error: Device emulator-5554 is not online","stacktrace":"#0 0x59540ae4c133 <unknown>\n#1 0x59540ab80966 <unknown>\n#2 0x59540ab63717 <unknown>\n#3 0x59540aba5c0b <unknown>\n#4 0x59540abe59ad <unknown>\n#5 0x59540abe518f <unknown>\n#6 0x59540abdc9a3 <unknown>\n#7 0x59540abb146a <unknown>\n#8 0x59540abb255e <unknown>\n#9 0x59540ae0bcae <unknown>\n#10 0x59540ae0f8fe <unknown>\n#11 0x59540ae18f20 <unknown>\n#12 0x59540ae10923 <unknown>\n#13 0x59540ade3c0e <unknown>\n#14 0x59540ae33b08 <unknown>\n#15 0x59540ae33c97 <unknown>\n#16 0x59540ae44113 <unknown>\n#17 0x7ea405cabdeb <unknown>\n#18 0x7ea405d3f4dc <unknown>\n"}}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Chromedriver lost the webview connection. Restoring the session
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m No old chromedrivers seem to exist
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Spawning Chromedriver with: /home/runner/work/mis-tareas-ionic/mis-tareas-ionic/node_modules/appium-uiautomator2-driver/node_modules/appium-chromedriver/chromedriver/linux/chromedriver_linux64_v113.0.5672.63 --port=42155 --adb-port=5037 --verbose
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m connect ECONNREFUSED 127.0.0.1:42155
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Chromedriver version: 113.0.5672.63
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Starting W3C Chromedriver session with capabilities: {
+  "capabilities": {
+    "alwaysMatch": {
+      "goog:chromeOptions": {
+        "androidPackage": "cl.ipss.mistareas",
+        "androidUseRunningApp": true,
+        "androidProcess": "cl.ipss.mistareas",
+        "androidDeviceSerial": "emulator-5554"
+      },
+      "goog:loggingPrefs": {
+        "browser": "ALL"
+      }
+    }
+  }
+}
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Got response with status 500: {"value":{"error":"unknown error","message":"unknown error: Device emulator-5554 is not online","stacktrace":"#0 0x5d2803455133 <unknown>\n#1 0x5d2803189966 <unknown>\n#2 0x5d280316c717 <unknown>\n#3 0x5d28031aec0b <unknown>\n#4 0x5d28031ee9ad <unknown>\n#5 0x5d28031ee18f <unknown>\n#6 0x5d28031e59a3 <unknown>\n#7 0x5d28031ba46a <unknown>\n#8 0x5d28031bb55e <unknown>\n#9 0x5d2803414cae <unknown>\n#10 0x5d28034188fe <unknown>\n#11 0x5d2803421f20 <unknown>\n#12 0x5d2803419923 <unknown>\n#13 0x5d28033ecc0e <unknown>\n#14 0x5d280343cb08 <unknown>\n#15 0x5d280343cc97 <unknown>\n#16 0x5d280344d113 <unknown>\n#17 0x73f735cabdeb <unknown>\n#18 0x73f735d3f4dc <unknown>\n"}}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Chromedriver lost the webview connection. Restoring the session
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m No old chromedrivers seem to exist
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Spawning Chromedriver with: /home/runner/work/mis-tareas-ionic/mis-tareas-ionic/node_modules/appium-uiautomator2-driver/node_modules/appium-chromedriver/chromedriver/linux/chromedriver_linux64_v113.0.5672.63 --port=42155 --adb-port=5037 --verbose
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Chromedriver version: 113.0.5672.63
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Starting W3C Chromedriver session with capabilities: {
+  "capabilities": {
+    "alwaysMatch": {
+      "goog:chromeOptions": {
+        "androidPackage": "cl.ipss.mistareas",
+        "androidUseRunningApp": true,
+        "androidProcess": "cl.ipss.mistareas",
+        "androidDeviceSerial": "emulator-5554"
+      },
+      "goog:loggingPrefs": {
+        "browser": "ALL"
+      }
+    }
+  }
+}
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Got response with status 500: {"value":{"error":"unknown error","message":"unknown error: Device emulator-5554 is not online","stacktrace":"#0 0x57a32f3bc133 <unknown>\n#1 0x57a32f0f0966 <unknown>\n#2 0x57a32f0d3717 <unknown>\n#3 0x57a32f115c0b <unknown>\n#4 0x57a32f1559ad <unknown>\n#5 0x57a32f15518f <unknown>\n#6 0x57a32f14c9a3 <unknown>\n#7 0x57a32f12146a <unknown>\n#8 0x57a32f12255e <unknown>\n#9 0x57a32f37bcae <unknown>\n#10 0x57a32f37f8fe <unknown>\n#11 0x57a32f388f20 <unknown>\n#12 0x57a32f380923 <unknown>\n#13 0x57a32f353c0e <unknown>\n#14 0x57a32f3a3b08 <unknown>\n#15 0x57a32f3a3c97 <unknown>\n#16 0x57a32f3b4113 <unknown>\n#17 0x748908cabdeb <unknown>\n#18 0x748908d3f4dc <unknown>\n"}}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Chromedriver lost the webview connection. Restoring the session
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m No old chromedrivers seem to exist
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Spawning Chromedriver with: /home/runner/work/mis-tareas-ionic/mis-tareas-ionic/node_modules/appium-uiautomator2-driver/node_modules/appium-chromedriver/chromedriver/linux/chromedriver_linux64_v113.0.5672.63 --port=42155 --adb-port=5037 --verbose
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m connect ECONNREFUSED 127.0.0.1:42155
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Chromedriver version: 113.0.5672.63
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Starting W3C Chromedriver session with capabilities: {
+  "capabilities": {
+    "alwaysMatch": {
+      "goog:chromeOptions": {
+        "androidPackage": "cl.ipss.mistareas",
+        "androidUseRunningApp": true,
+        "androidProcess": "cl.ipss.mistareas",
+        "androidDeviceSerial": "emulator-5554"
+      },
+      "goog:loggingPrefs": {
+        "browser": "ALL"
+      }
+    }
+  }
+}
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Got response with status 500: {"value":{"error":"unknown error","message":"unknown error: Device emulator-5554 is not online","stacktrace":"#0 0x59eb6f74f133 <unknown>\n#1 0x59eb6f483966 <unknown>\n#2 0x59eb6f466717 <unknown>\n#3 0x59eb6f4a8c0b <unknown>\n#4 0x59eb6f4e89ad <unknown>\n#5 0x59eb6f4e818f <unknown>\n#6 0x59eb6f4df9a3 <unknown>\n#7 0x59eb6f4b446a <unknown>\n#8 0x59eb6f4b555e <unknown>\n#9 0x59eb6f70ecae <unknown>\n#10 0x59eb6f7128fe <unknown>\n#11 0x59eb6f71bf20 <unknown>\n#12 0x59eb6f713923 <unknown>\n#13 0x59eb6f6e6c0e <unknown>\n#14 0x59eb6f736b08 <unknown>\n#15 0x59eb6f736c97 <unknown>\n#16 0x59eb6f747113 <unknown>\n#17 0x74c9984abdeb <unknown>\n#18 0x74c99853f4dc <unknown>\n"}}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Chromedriver lost the webview connection. Restoring the session
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m No old chromedrivers seem to exist
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Spawning Chromedriver with: /home/runner/work/mis-tareas-ionic/mis-tareas-ionic/node_modules/appium-uiautomator2-driver/node_modules/appium-chromedriver/chromedriver/linux/chromedriver_linux64_v113.0.5672.63 --port=42155 --adb-port=5037 --verbose
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Chromedriver version: 113.0.5672.63
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Starting W3C Chromedriver session with capabilities: {
+  "capabilities": {
+    "alwaysMatch": {
+      "goog:chromeOptions": {
+        "androidPackage": "cl.ipss.mistareas",
+        "androidUseRunningApp": true,
+        "androidProcess": "cl.ipss.mistareas",
+        "androidDeviceSerial": "emulator-5554"
+      },
+      "goog:loggingPrefs": {
+        "browser": "ALL"
+      }
+    }
+  }
+}
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Got response with status 500: {"value":{"error":"unknown error","message":"unknown error: Device emulator-5554 is not online","stacktrace":"#0 0x5ae49f014133 <unknown>\n#1 0x5ae49ed48966 <unknown>\n#2 0x5ae49ed2b717 <unknown>\n#3 0x5ae49ed6dc0b <unknown>\n#4 0x5ae49edad9ad <unknown>\n#5 0x5ae49edad18f <unknown>\n#6 0x5ae49eda49a3 <unknown>\n#7 0x5ae49ed7946a <unknown>\n#8 0x5ae49ed7a55e <unknown>\n#9 0x5ae49efd3cae <unknown>\n#10 0x5ae49efd78fe <unknown>\n#11 0x5ae49efe0f20 <unknown>\n#12 0x5ae49efd8923 <unknown>\n#13 0x5ae49efabc0e <unknown>\n#14 0x5ae49effbb08 <unknown>\n#15 0x5ae49effbc97 <unknown>\n#16 0x5ae49f00c113 <unknown>\n#17 0x7c49b72abdeb <unknown>\n#18 0x7c49b733f4dc <unknown>\n"}}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Chromedriver lost the webview connection. Restoring the session
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m No old chromedrivers seem to exist
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Spawning Chromedriver with: /home/runner/work/mis-tareas-ionic/mis-tareas-ionic/node_modules/appium-uiautomator2-driver/node_modules/appium-chromedriver/chromedriver/linux/chromedriver_linux64_v113.0.5672.63 --port=42155 --adb-port=5037 --verbose
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m connect ECONNREFUSED 127.0.0.1:42155
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Chromedriver version: 113.0.5672.63
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Starting W3C Chromedriver session with capabilities: {
+  "capabilities": {
+    "alwaysMatch": {
+      "goog:chromeOptions": {
+        "androidPackage": "cl.ipss.mistareas",
+        "androidUseRunningApp": true,
+        "androidProcess": "cl.ipss.mistareas",
+        "androidDeviceSerial": "emulator-5554"
+      },
+      "goog:loggingPrefs": {
+        "browser": "ALL"
+      }
+    }
+  }
+}
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Got response with status 500: {"value":{"error":"unknown error","message":"unknown error: Device emulator-5554 is not online","stacktrace":"#0 0x5b79d8241133 <unknown>\n#1 0x5b79d7f75966 <unknown>\n#2 0x5b79d7f58717 <unknown>\n#3 0x5b79d7f9ac0b <unknown>\n#4 0x5b79d7fda9ad <unknown>\n#5 0x5b79d7fda18f <unknown>\n#6 0x5b79d7fd19a3 <unknown>\n#7 0x5b79d7fa646a <unknown>\n#8 0x5b79d7fa755e <unknown>\n#9 0x5b79d8200cae <unknown>\n#10 0x5b79d82048fe <unknown>\n#11 0x5b79d820df20 <unknown>\n#12 0x5b79d8205923 <unknown>\n#13 0x5b79d81d8c0e <unknown>\n#14 0x5b79d8228b08 <unknown>\n#15 0x5b79d8228c97 <unknown>\n#16 0x5b79d8239113 <unknown>\n#17 0x7af55e6abdeb <unknown>\n#18 0x7af55e73f4dc <unknown>\n"}}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Chromedriver lost the webview connection. Restoring the session
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m No old chromedrivers seem to exist
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Spawning Chromedriver with: /home/runner/work/mis-tareas-ionic/mis-tareas-ionic/node_modules/appium-uiautomator2-driver/node_modules/appium-chromedriver/chromedriver/linux/chromedriver_linux64_v113.0.5672.63 --port=42155 --adb-port=5037 --verbose
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Chromedriver version: 113.0.5672.63
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Starting W3C Chromedriver session with capabilities: {
+  "capabilities": {
+    "alwaysMatch": {
+      "goog:chromeOptions": {
+        "androidPackage": "cl.ipss.mistareas",
+        "androidUseRunningApp": true,
+        "androidProcess": "cl.ipss.mistareas",
+        "androidDeviceSerial": "emulator-5554"
+      },
+      "goog:loggingPrefs": {
+        "browser": "ALL"
+      }
+    }
+  }
+}
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Got response with status 500: {"value":{"error":"unknown error","message":"unknown error: Device emulator-5554 is not online","stacktrace":"#0 0x5b09779e5133 <unknown>\n#1 0x5b0977719966 <unknown>\n#2 0x5b09776fc717 <unknown>\n#3 0x5b097773ec0b <unknown>\n#4 0x5b097777e9ad <unknown>\n#5 0x5b097777e18f <unknown>\n#6 0x5b09777759a3 <unknown>\n#7 0x5b097774a46a <unknown>\n#8 0x5b097774b55e <unknown>\n#9 0x5b09779a4cae <unknown>\n#10 0x5b09779a88fe <unknown>\n#11 0x5b09779b1f20 <unknown>\n#12 0x5b09779a9923 <unknown>\n#13 0x5b097797cc0e <unknown>\n#14 0x5b09779ccb08 <unknown>\n#15 0x5b09779ccc97 <unknown>\n#16 0x5b09779dd113 <unknown>\n#17 0x7eb3f9eabdeb <unknown>\n#18 0x7eb3f9f3f4dc <unknown>\n"}}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Chromedriver lost the webview connection. Restoring the session
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m No old chromedrivers seem to exist
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Spawning Chromedriver with: /home/runner/work/mis-tareas-ionic/mis-tareas-ionic/node_modules/appium-uiautomator2-driver/node_modules/appium-chromedriver/chromedriver/linux/chromedriver_linux64_v113.0.5672.63 --port=42155 --adb-port=5037 --verbose
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m connect ECONNREFUSED 127.0.0.1:42155
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Chromedriver version: 113.0.5672.63
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Starting W3C Chromedriver session with capabilities: {
+  "capabilities": {
+    "alwaysMatch": {
+      "goog:chromeOptions": {
+        "androidPackage": "cl.ipss.mistareas",
+        "androidUseRunningApp": true,
+        "androidProcess": "cl.ipss.mistareas",
+        "androidDeviceSerial": "emulator-5554"
+      },
+      "goog:loggingPrefs": {
+        "browser": "ALL"
+      }
+    }
+  }
+}
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Got response with status 500: {"value":{"error":"unknown error","message":"unknown error: Device emulator-5554 is not online","stacktrace":"#0 0x6033998ae133 <unknown>\n#1 0x6033995e2966 <unknown>\n#2 0x6033995c5717 <unknown>\n#3 0x603399607c0b <unknown>\n#4 0x6033996479ad <unknown>\n#5 0x60339964718f <unknown>\n#6 0x60339963e9a3 <unknown>\n#7 0x60339961346a <unknown>\n#8 0x60339961455e <unknown>\n#9 0x60339986dcae <unknown>\n#10 0x6033998718fe <unknown>\n#11 0x60339987af20 <unknown>\n#12 0x603399872923 <unknown>\n#13 0x603399845c0e <unknown>\n#14 0x603399895b08 <unknown>\n#15 0x603399895c97 <unknown>\n#16 0x6033998a6113 <unknown>\n#17 0x77a2836abdeb <unknown>\n#18 0x77a28373f4dc <unknown>\n"}}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Could not restore Chromedriver within 15000ms
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element 500 15240 ms - 787
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element {"using":"css selector","value":"ion-menu-button"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m connect ECONNREFUSED 127.0.0.1:42155
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element 500 2 ms - 2095
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element {"using":"css selector","value":"ion-menu-button"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m connect ECONNREFUSED 127.0.0.1:42155
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element 500 2 ms - 2095
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element {"using":"css selector","value":"ion-menu-button"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m connect ECONNREFUSED 127.0.0.1:42155
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element 500 3 ms - 2095
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element {"using":"css selector","value":"ion-input[name=\"contrasena\"] input"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m connect ECONNREFUSED 127.0.0.1:42155
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element 500 2 ms - 2095
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element {"using":"css selector","value":"ion-input[name=\"contrasena\"] input"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m connect ECONNREFUSED 127.0.0.1:42155
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element 500 1 ms - 2095
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element {"using":"css selector","value":"ion-input[name=\"contrasena\"] input"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m connect ECONNREFUSED 127.0.0.1:42155
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element 500 2 ms - 2095
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element {"using":"css selector","value":"ion-input[name=\"contrasena\"] input"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m connect ECONNREFUSED 127.0.0.1:42155
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element 500 2 ms - 2095
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element {"using":"css selector","value":"ion-segment-button[value=\"ingresar\"]"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m connect ECONNREFUSED 127.0.0.1:42155
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element 500 2 ms - 2095
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element {"using":"css selector","value":"ion-segment-button[value=\"ingresar\"]"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m connect ECONNREFUSED 127.0.0.1:42155
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element 500 1 ms - 2095
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element {"using":"css selector","value":"ion-segment-button[value=\"ingresar\"]"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m connect ECONNREFUSED 127.0.0.1:42155
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element 500 2 ms - 2095
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element {"using":"css selector","value":"ion-segment-button[value=\"ingresar\"]"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m connect ECONNREFUSED 127.0.0.1:42155
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element 500 3 ms - 2095
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/appium/device/terminate_app {"appId":"cl.ipss.mistareas"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Terminating 'cl.ipss.mistareas'
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/appium/device/terminate_app 500 7 ms - 1811
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/appium/device/terminate_app {"appId":"cl.ipss.mistareas"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Terminating 'cl.ipss.mistareas'
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/appium/device/terminate_app 500 7 ms - 1811
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/appium/device/terminate_app {"appId":"cl.ipss.mistareas"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Terminating 'cl.ipss.mistareas'
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/appium/device/terminate_app 500 7 ms - 1811
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/appium/device/terminate_app {"appId":"cl.ipss.mistareas"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Terminating 'cl.ipss.mistareas'
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/appium/device/terminate_app 500 7 ms - 1811
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element {"using":"css selector","value":"ion-menu-button"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m connect ECONNREFUSED 127.0.0.1:42155
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element 500 3 ms - 2095
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element {"using":"css selector","value":"ion-menu-button"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m connect ECONNREFUSED 127.0.0.1:42155
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element 500 1 ms - 2095
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element {"using":"css selector","value":"ion-menu-button"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m connect ECONNREFUSED 127.0.0.1:42155
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element 500 2 ms - 2095
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element {"using":"css selector","value":"ion-menu-button"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m connect ECONNREFUSED 127.0.0.1:42155
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element 500 4 ms - 2095
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element {"using":"css selector","value":"ion-input[name=\"contrasena\"] input"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m connect ECONNREFUSED 127.0.0.1:42155
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element 500 3 ms - 2095
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element {"using":"css selector","value":"ion-input[name=\"contrasena\"] input"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m connect ECONNREFUSED 127.0.0.1:42155
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element 500 1 ms - 2095
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element {"using":"css selector","value":"ion-input[name=\"contrasena\"] input"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m connect ECONNREFUSED 127.0.0.1:42155
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element 500 3 ms - 2095
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element {"using":"css selector","value":"ion-input[name=\"contrasena\"] input"}
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m connect ECONNREFUSED 127.0.0.1:42155
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- POST /session/64b8c158-1055-443c-91d1-7aca1fe8741e/element 500 2 ms - 2095
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/screenshot 
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/screenshot 500 1 ms - 811
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/screenshot 
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/screenshot 500 0 ms - 811
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/screenshot 
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/screenshot 500 1 ms - 811
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/screenshot 
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- GET /session/64b8c158-1055-443c-91d1-7aca1fe8741e/screenshot 500 1 ms - 811
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> DELETE /session/64b8c158-1055-443c-91d1-7aca1fe8741e 
+[38;5;167m[64b8c158][0m[38;5;123m[BaseDriver][0m Unsubscribing 514a89bb-5dd1-4f9f-825e-fefcbdcdda59 from topic 'uiautomator2:sessionUdidClaimed'
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m connect ECONNREFUSED 127.0.0.1:42155
+[38;5;167m[64b8c158][0m[38;5;157m[Chromedriver@068e][0m Could not proxy command to the remote server. Original error: connect ECONNREFUSED 127.0.0.1:42155
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Did not get the confirmation of UiAutomator2 server session deletion. Original error: 'DELETE /' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Unable to force stop app: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell am force-stop cl.ipss.mistareas' exited with code 1'; Command output: adb: device 'emulator-5554' not found
+
+[38;5;167m[64b8c158][0m[38;5;229m[ADB][0m Error sending command, reconnecting device and retrying: forward,--remove,tcp:8200
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Unable to remove system port forward: Could not find a connected Android device in 20000ms
+[38;5;167m[64b8c158][0m[38;5;-124m[AndroidUiautomator2Driver@514a][0m Restoring hidden api policy to the device default configuration
+[38;5;167m[64b8c158][0m[38;5;77m[AppiumDriver@395f][0m Had trouble ending session 64b8c158-1055-443c-91d1-7aca1fe8741e: Error executing adbExec. Original error: 'Command '/usr/local/lib/android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 1'; Command output: adb: device 'emulator-5554' not found
+
+[38;5;167m[64b8c158][0m[38;5;77m[AppiumDriver@395f][0m Removing session 64b8c158-1055-443c-91d1-7aca1fe8741e from our master session list
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- DELETE /session/64b8c158-1055-443c-91d1-7aca1fe8741e 500 20046 ms - 2159
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m --> DELETE /session/64b8c158-1055-443c-91d1-7aca1fe8741e 
+[38;5;167m[64b8c158][0m[38;5;86m[HTTP][0m <-- DELETE /session/64b8c158-1055-443c-91d1-7aca1fe8741e 404 0 ms - 1415
+[38;5;112m[Appium][0m Received SIGTERM - shutting down
+[38;5;86m[HTTP][0m Closing Appium HTTP server
+[38;5;86m[HTTP][0m Appium HTTP server has been successfully closed after 0ms

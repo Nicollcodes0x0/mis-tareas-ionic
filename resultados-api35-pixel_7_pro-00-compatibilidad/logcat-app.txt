@@ -1,0 +1,72 @@
+12-16 23:49:43.239 W/chromium( 1726): [1216/234943.239053:WARNING:url_request_context_config.cc(716)] Unrecognized Cronet experimental option "enable_telemetry" with params "false
+12-16 23:49:43.239 W/chromium( 1726): 
+12-16 23:49:49.136 D/nativeloader( 3053): Load /data/app/~~V8IZcKDkO7DhPD3lGLK3fw==/com.android.chrome-AHL9tPxw_iFWOeAJ5e0D_Q==/Chrome.apk!/lib/x86_64/libchromium_android_linker.so using ns clns-8 from class loader (caller=/data/app/~~V8IZcKDkO7DhPD3lGLK3fw==/com.android.chrome-AHL9tPxw_iFWOeAJ5e0D_Q==/Chrome.apk): ok
+12-16 23:49:50.715 W/chromium( 1726): [1216/234950.715853:WARNING:url_request_context_config.cc(716)] Unrecognized Cronet experimental option "enable_telemetry" with params "false
+12-16 23:49:50.715 W/chromium( 1726): 
+12-16 23:49:52.518 D/AndroidRuntime( 3199): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-16 23:49:52.539 I/AndroidRuntime( 3199): Using default boot image
+12-16 23:49:52.541 I/AndroidRuntime( 3199): Leaving lock profiling enabled
+12-16 23:49:52.691 D/nativeloader( 3199): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-16 23:49:52.767 D/AndroidRuntime( 3199): Calling main entry com.android.commands.am.Am
+12-16 23:50:06.327 D/nativeloader( 3589): Load /system/lib64/libwebviewchromium_plat_support.so using ns clns-9 from class loader (caller=/data/app/~~pp4RB9RWuZ7pfJhKGMLZwg==/com.google.android.webview-1V-0C_weI79lsSQjv2zrxA==/WebViewGoogle.apk): ok
+12-16 23:50:06.406 I/chromium( 3589): [INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+12-16 23:50:06.407 I/chromium( 3589): [INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+12-16 23:50:06.449 I/ActivityManager(  556): Start proc 3625:com.google.android.webview:webview_service/u0a151 for service {com.google.android.webview/org.chromium.android_webview.services.VariationsSeedServer}
+12-16 23:50:06.790 I/ActivityManager(  556): Start proc 3627:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {cl.ipss.mistareas/org.chromium.content.app.SandboxedProcessService0:0}
+12-16 23:50:07.158 E/chromium( 3589): [ERROR:simple_file_enumerator.cc(21)] opendir /data/user/0/cl.ipss.mistareas/cache/WebView/Default/HTTP Cache/Code Cache/js: No such file or directory (2)
+12-16 23:50:07.159 E/chromium( 3589): [ERROR:simple_index_file.cc(614)] Could not reconstruct index from disk
+12-16 23:50:07.159 E/chromium( 3589): [ERROR:simple_file_enumerator.cc(21)] opendir /data/user/0/cl.ipss.mistareas/cache/WebView/Default/HTTP Cache/Code Cache/wasm: No such file or directory (2)
+12-16 23:50:07.159 E/chromium( 3589): [ERROR:simple_index_file.cc(614)] Could not reconstruct index from disk
+12-16 23:50:07.310 I/cr_WebViewApkApp( 3627): Launched version=124.0.6367.219 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-16 23:50:07.756 I/ActivityManager(  556): Start proc 3689:com.google.android.webview:webview_apk/u0a151 for service {com.google.android.webview/org.chromium.android_webview.nonembedded.AwComponentUpdateService}
+12-16 23:50:08.450 W/chromium( 3627): [WARNING:runtime_features.cc(694)] SharedStorage for M118+ cannot be enabled in this configuration. Use --enable-features=SharedStorageAPI,SharedStorageAPIM118 in addition.
+12-16 23:50:08.451 W/chromium( 3627): [WARNING:runtime_features.cc(730)] AttributionReportingCrossAppWeb cannot be enabled in this configuration. Use --enable-features=ConversionMeasurement,AttributionReportingCrossAppWeb in addition.
+12-16 23:50:09.409 I/chromium( 3627): [INFO:viewport_data.cc(133)] E2E_Used ViewportFitCover
+12-16 23:50:09.426 E/Capacitor/Console( 3589): File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read properties of null (reading 'style')
+12-16 23:50:10.693 W/cr_AWNetworkFetcherTask( 3689): 	at org.chromium.android_webview.nonembedded.NetworkFetcherTask.download(chromium-TrichromeWebViewGoogle6432.apk-stable-636771938:56)
+12-16 23:50:11.076 I/chromium( 3627): [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-16 23:50:12.495 I/Capacitor/Console( 3589): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:12.512 I/Capacitor/Console( 3589): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:12.512 I/Capacitor/Console( 3589): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:12.601 I/Capacitor/Console( 3589): File: https://localhost/chunk-Dk2AdCnm.js - Line 7 - Msg: [MisTareas][app] La aplicación terminó de iniciar
+12-16 23:50:12.638 I/chromium( 3627): [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-16 23:50:12.680 I/Capacitor/Console( 3589): File:  - Line 334 - Msg: {"value":null}
+12-16 23:50:12.680 I/Capacitor/Console( 3589): File:  - Line 334 - Msg: {"saveGallery":"prompt","readExternalStorage":"prompt","camera":"prompt","photos":"granted"}
+12-16 23:50:12.683 I/Capacitor/Console( 3589): File:  - Line 334 - Msg: {"coarseLocation":"prompt","location":"prompt"}
+12-16 23:50:12.703 I/chromium( 3627): [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-16 23:50:12.793 D/nativeloader( 1726): Load /system/lib64/libwebviewchromium_plat_support.so using ns clns-9 from class loader (caller=/data/app/~~pp4RB9RWuZ7pfJhKGMLZwg==/com.google.android.webview-1V-0C_weI79lsSQjv2zrxA==/WebViewGoogle.apk): ok
+12-16 23:50:12.813 I/chromium( 3627): [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-16 23:50:12.842 I/Capacitor/Console( 3589): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:13.171 I/chromium( 1726): [INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+12-16 23:50:13.171 I/chromium( 1726): [INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+12-16 23:50:13.478 I/ActivityManager(  556): Start proc 3839:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i1 for  {com.google.android.googlequicksearchbox/org.chromium.content.app.SandboxedProcessService0:0}
+12-16 23:50:13.613 I/cr_WebViewApkApp( 3839): Launched version=124.0.6367.219 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-16 23:50:19.235 D/StrictMode( 3413): 	at org.chromium.net.CronetEngine$Builder.getEnabledCronetProviders(PG:25)
+12-16 23:50:19.235 D/StrictMode( 3413): 	at org.chromium.net.CronetEngine$Builder.createBuilderDelegate(PG:16)
+12-16 23:50:19.235 D/StrictMode( 3413): 	at org.chromium.net.CronetEngine$Builder.<init>(PG:1)
+12-16 23:50:19.235 D/StrictMode( 3413): 	at org.chromium.net.ExperimentalCronetEngine$Builder.<init>(PG:1)
+12-16 23:50:19.238 D/StrictMode( 3413): 	at org.chromium.net.CronetEngine$Builder.getEnabledCronetProviders(PG:25)
+12-16 23:50:19.238 D/StrictMode( 3413): 	at org.chromium.net.CronetEngine$Builder.createBuilderDelegate(PG:16)
+12-16 23:50:19.238 D/StrictMode( 3413): 	at org.chromium.net.CronetEngine$Builder.<init>(PG:1)
+12-16 23:50:19.238 D/StrictMode( 3413): 	at org.chromium.net.ExperimentalCronetEngine$Builder.<init>(PG:1)
+12-16 23:50:19.242 D/StrictMode( 3413): 	at org.chromium.net.CronetEngine$Builder.getEnabledCronetProviders(PG:25)
+12-16 23:50:19.242 D/StrictMode( 3413): 	at org.chromium.net.CronetEngine$Builder.createBuilderDelegate(PG:16)
+12-16 23:50:19.242 D/StrictMode( 3413): 	at org.chromium.net.CronetEngine$Builder.<init>(PG:1)
+12-16 23:50:19.242 D/StrictMode( 3413): 	at org.chromium.net.ExperimentalCronetEngine$Builder.<init>(PG:1)
+12-16 23:50:19.249 D/StrictMode( 3413): 	at org.chromium.net.CronetEngine$Builder.getEnabledCronetProviders(PG:25)
+12-16 23:50:19.249 D/StrictMode( 3413): 	at org.chromium.net.CronetEngine$Builder.createBuilderDelegate(PG:16)
+12-16 23:50:19.249 D/StrictMode( 3413): 	at org.chromium.net.CronetEngine$Builder.<init>(PG:1)
+12-16 23:50:19.249 D/StrictMode( 3413): 	at org.chromium.net.ExperimentalCronetEngine$Builder.<init>(PG:1)
+12-16 23:50:19.252 D/StrictMode( 3413): 	at org.chromium.net.CronetEngine$Builder.getEnabledCronetProviders(PG:25)
+12-16 23:50:19.252 D/StrictMode( 3413): 	at org.chromium.net.CronetEngine$Builder.createBuilderDelegate(PG:16)
+12-16 23:50:19.252 D/StrictMode( 3413): 	at org.chromium.net.CronetEngine$Builder.<init>(PG:1)
+12-16 23:50:19.252 D/StrictMode( 3413): 	at org.chromium.net.ExperimentalCronetEngine$Builder.<init>(PG:1)
+12-16 23:50:19.253 D/StrictMode( 3413): 	at org.chromium.net.CronetEngine$Builder.getEnabledCronetProviders(PG:25)
+12-16 23:50:19.253 D/StrictMode( 3413): 	at org.chromium.net.CronetEngine$Builder.createBuilderDelegate(PG:16)
+12-16 23:50:19.253 D/StrictMode( 3413): 	at org.chromium.net.CronetEngine$Builder.<init>(PG:1)
+12-16 23:50:19.253 D/StrictMode( 3413): 	at org.chromium.net.ExperimentalCronetEngine$Builder.<init>(PG:1)
+12-16 23:50:20.332 I/cr_CronetUrlRequestContext( 3413): destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@bde68ce
+12-16 23:50:24.185 I/cr_CronetUrlRequestContext( 3413): destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@a40db87
+12-16 23:50:26.643 I/AndroidRuntime( 3199): VM exiting with result code 0.
+12-16 23:50:27.074 I/AndroidRuntime( 3627): VM exiting with result code 0, cleanup skipped.
+12-16 23:50:27.124 I/ActivityManager(  556): Killing 3627:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a212i0 (adj 0): isolated not needed

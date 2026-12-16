@@ -1,0 +1,117 @@
+12-16 23:48:43.925 D/AndroidRuntime( 3673): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-16 23:48:43.929 I/AndroidRuntime( 3673): Using default boot image
+12-16 23:48:43.929 I/AndroidRuntime( 3673): Leaving lock profiling enabled
+12-16 23:48:43.970 D/nativeloader( 3673): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-16 23:48:44.028 D/AndroidRuntime( 3673): Calling main entry com.android.commands.am.Am
+12-16 23:48:44.135 W/chromium( 1572): [1216/234844.135255:WARNING:url_request_context_config.cc(716)] Unrecognized Cronet experimental option "enable_telemetry" with params "false
+12-16 23:48:44.135 W/chromium( 1572): 
+12-16 23:48:44.815 D/nativeloader( 1572): Load /system/lib64/libwebviewchromium_plat_support.so using ns clns-9 from class loader (caller=/data/app/~~ufbvzTt2xwu0mCnUln1pAw==/com.google.android.webview--HbafMDgldGG2nEJPPfwNA==/WebViewGoogle.apk): ok
+12-16 23:48:44.906 I/chromium( 1572): [1216/234844.905117:INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+12-16 23:48:44.906 I/chromium( 1572): [1216/234844.906560:INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+12-16 23:48:44.934 I/ActivityManager(  558): Start proc 3715:com.google.android.webview:webview_service/u0a151 for service {com.google.android.webview/org.chromium.android_webview.services.VariationsSeedServer}
+12-16 23:48:45.092 I/ActivityManager(  558): Start proc 3726:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {com.google.android.googlequicksearchbox/org.chromium.content.app.SandboxedProcessService0:0}
+12-16 23:48:45.195 I/cr_WebViewApkApp( 3726): Launched version=124.0.6367.219 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-16 23:48:45.345 E/cr_CronetUrlRequestContext( 1572): 	at org.chromium.net.impl.af.run(PG:47)
+12-16 23:48:45.547 I/ActivityManager(  558): Start proc 3779:com.google.android.webview:webview_apk/u0a151 for service {com.google.android.webview/org.chromium.android_webview.nonembedded.AwComponentUpdateService}
+12-16 23:48:45.777 W/cr_AWNetworkFetcherTask( 3779): 	at org.chromium.android_webview.nonembedded.NetworkFetcherTask.download(chromium-TrichromeWebViewGoogle6432.apk-stable-636771938:56)
+12-16 23:48:48.275 D/nativeloader( 3847): Load /system/lib64/libwebviewchromium_plat_support.so using ns clns-9 from class loader (caller=/data/app/~~ufbvzTt2xwu0mCnUln1pAw==/com.google.android.webview--HbafMDgldGG2nEJPPfwNA==/WebViewGoogle.apk): ok
+12-16 23:48:48.279 D/StrictMode( 3158): 	at org.chromium.net.CronetEngine$Builder.getEnabledCronetProviders(PG:25)
+12-16 23:48:48.279 D/StrictMode( 3158): 	at org.chromium.net.CronetEngine$Builder.createBuilderDelegate(PG:16)
+12-16 23:48:48.279 D/StrictMode( 3158): 	at org.chromium.net.CronetEngine$Builder.<init>(PG:1)
+12-16 23:48:48.279 D/StrictMode( 3158): 	at org.chromium.net.ExperimentalCronetEngine$Builder.<init>(PG:1)
+12-16 23:48:48.282 I/chromium( 3847): [1216/234848.282248:INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+12-16 23:48:48.282 I/chromium( 3847): [1216/234848.282481:INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+12-16 23:48:48.286 D/StrictMode( 3158): 	at org.chromium.net.CronetEngine$Builder.getEnabledCronetProviders(PG:25)
+12-16 23:48:48.286 D/StrictMode( 3158): 	at org.chromium.net.CronetEngine$Builder.createBuilderDelegate(PG:16)
+12-16 23:48:48.286 D/StrictMode( 3158): 	at org.chromium.net.CronetEngine$Builder.<init>(PG:1)
+12-16 23:48:48.286 D/StrictMode( 3158): 	at org.chromium.net.ExperimentalCronetEngine$Builder.<init>(PG:1)
+12-16 23:48:48.289 D/StrictMode( 3158): 	at org.chromium.net.CronetEngine$Builder.getEnabledCronetProviders(PG:25)
+12-16 23:48:48.289 D/StrictMode( 3158): 	at org.chromium.net.CronetEngine$Builder.createBuilderDelegate(PG:16)
+12-16 23:48:48.289 D/StrictMode( 3158): 	at org.chromium.net.CronetEngine$Builder.<init>(PG:1)
+12-16 23:48:48.289 D/StrictMode( 3158): 	at org.chromium.net.ExperimentalCronetEngine$Builder.<init>(PG:1)
+12-16 23:48:48.290 D/StrictMode( 3158): 	at org.chromium.net.CronetEngine$Builder.getEnabledCronetProviders(PG:25)
+12-16 23:48:48.290 D/StrictMode( 3158): 	at org.chromium.net.CronetEngine$Builder.createBuilderDelegate(PG:16)
+12-16 23:48:48.290 D/StrictMode( 3158): 	at org.chromium.net.CronetEngine$Builder.<init>(PG:1)
+12-16 23:48:48.290 D/StrictMode( 3158): 	at org.chromium.net.ExperimentalCronetEngine$Builder.<init>(PG:1)
+12-16 23:48:48.293 D/StrictMode( 3158): 	at org.chromium.net.CronetEngine$Builder.getEnabledCronetProviders(PG:25)
+12-16 23:48:48.293 D/StrictMode( 3158): 	at org.chromium.net.CronetEngine$Builder.createBuilderDelegate(PG:16)
+12-16 23:48:48.293 D/StrictMode( 3158): 	at org.chromium.net.CronetEngine$Builder.<init>(PG:1)
+12-16 23:48:48.293 D/StrictMode( 3158): 	at org.chromium.net.ExperimentalCronetEngine$Builder.<init>(PG:1)
+12-16 23:48:48.293 D/StrictMode( 3158): 	at org.chromium.net.CronetEngine$Builder.getEnabledCronetProviders(PG:25)
+12-16 23:48:48.293 D/StrictMode( 3158): 	at org.chromium.net.CronetEngine$Builder.createBuilderDelegate(PG:16)
+12-16 23:48:48.293 D/StrictMode( 3158): 	at org.chromium.net.CronetEngine$Builder.<init>(PG:1)
+12-16 23:48:48.293 D/StrictMode( 3158): 	at org.chromium.net.ExperimentalCronetEngine$Builder.<init>(PG:1)
+12-16 23:48:48.432 I/ActivityManager(  558): Start proc 3899:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i1 for  {cl.ipss.mistareas/org.chromium.content.app.SandboxedProcessService0:0}
+12-16 23:48:48.483 I/cr_WebViewApkApp( 3899): Launched version=124.0.6367.219 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-16 23:48:48.601 I/cr_CronetUrlRequestContext( 3158): destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@b6e6a05
+12-16 23:48:49.028 W/chromium( 3899): [WARNING:runtime_features.cc(694)] SharedStorage for M118+ cannot be enabled in this configuration. Use --enable-features=SharedStorageAPI,SharedStorageAPIM118 in addition.
+12-16 23:48:49.028 W/chromium( 3899): [WARNING:runtime_features.cc(730)] AttributionReportingCrossAppWeb cannot be enabled in this configuration. Use --enable-features=ConversionMeasurement,AttributionReportingCrossAppWeb in addition.
+12-16 23:48:49.305 I/chromium( 3899): [INFO:viewport_data.cc(133)] E2E_Used ViewportFitCover
+12-16 23:48:50.242 I/chromium( 3899): [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-16 23:48:50.613 I/Capacitor/Console( 3847): File:  - Line 350 - Msg: [object Object]
+12-16 23:48:50.627 I/Capacitor/Console( 3847): File:  - Line 350 - Msg: [object Object]
+12-16 23:48:50.633 I/Capacitor/Console( 3847): File:  - Line 350 - Msg: [object Object]
+12-16 23:48:50.675 I/Capacitor/Console( 3847): File: https://localhost/chunk-Dk2AdCnm.js - Line 7 - Msg: [MisTareas][app] La aplicación terminó de iniciar
+12-16 23:48:50.706 I/chromium( 3899): [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-16 23:48:50.806 I/chromium( 3899): [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-16 23:48:50.815 I/Capacitor/Console( 3847): File:  - Line 334 - Msg: {"value":null}
+12-16 23:48:50.815 I/Capacitor/Console( 3847): File:  - Line 334 - Msg: {"saveGallery":"prompt","readExternalStorage":"prompt","camera":"prompt","photos":"granted"}
+12-16 23:48:50.816 I/Capacitor/Console( 3847): File:  - Line 334 - Msg: {"coarseLocation":"prompt","location":"prompt"}
+12-16 23:48:51.230 I/Capacitor/Console( 3847): File:  - Line 350 - Msg: [object Object]
+12-16 23:48:51.236 I/chromium( 3899): [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-16 23:48:51.805 I/cr_CronetUrlRequestContext( 3158): destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@5bade9a
+12-16 23:49:04.203 I/chromium( 3899): [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-16 23:49:04.220 I/chromium( 3899): [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-16 23:49:12.024 I/chromium( 3899): [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-16 23:49:12.462 I/cr_CronetUrlRequestContext( 1309): destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@e92de1e
+12-16 23:49:12.666 I/chromium( 3899): [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-16 23:49:13.214 I/Capacitor/Console( 3847): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:13.416 I/Capacitor/Console( 3847): File:  - Line 334 - Msg: {"value":null}
+12-16 23:49:13.428 I/Capacitor/Console( 3847): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:13.619 I/Capacitor/Console( 3847): File:  - Line 334 - Msg: {"value":null}
+12-16 23:49:13.623 I/Capacitor/Console( 3847): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:13.754 I/Capacitor/Console( 3847): File: https://localhost/chunk-Dk2AdCnm.js - Line 7 - Msg: [MisTareas][auth] Cuenta creada. Se envió el correo de verificación
+12-16 23:49:13.824 I/Capacitor/Console( 3847): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:13.922 I/Capacitor/Console( 3847): File:  - Line 334 - Msg: {"value":null}
+12-16 23:49:13.922 I/Capacitor/Console( 3847): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:14.218 I/Capacitor/Console( 3847): File:  - Line 334 - Msg: {"value":null}
+12-16 23:49:14.218 I/Capacitor/Console( 3847): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:14.218 I/Capacitor/Console( 3847): File:  - Line 334 - Msg: {"value":null}
+12-16 23:49:14.218 I/Capacitor/Console( 3847): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:14.405 I/Capacitor/Console( 3847): File:  - Line 334 - Msg: {"value":null}
+12-16 23:49:14.405 I/Capacitor/Console( 3847): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:14.405 I/Capacitor/Console( 3847): File:  - Line 334 - Msg: undefined
+12-16 23:49:14.574 I/Capacitor/Console( 3847): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:14.648 I/Capacitor/Console( 3847): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:14.804 I/Capacitor/Console( 3847): File:  - Line 334 - Msg: {"value":"true"}
+12-16 23:49:14.812 I/Capacitor/Console( 3847): File: https://localhost/chunk-Dk2AdCnm.js - Line 7 - Msg: [MisTareas][tareas] Se cargaron 0 tarea(s) del dispositivo
+12-16 23:49:14.812 I/Capacitor/Console( 3847): File:  - Line 334 - Msg: {"value":null}
+12-16 23:49:14.812 I/Capacitor/Console( 3847): File:  - Line 334 - Msg: {"value":null}
+12-16 23:49:14.812 I/Capacitor/Console( 3847): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:14.812 I/Capacitor/Console( 3847): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:14.914 I/Capacitor/Console( 3847): File:  - Line 334 - Msg: {"value":null}
+12-16 23:49:14.986 I/Capacitor/Console( 3847): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:16.267 I/Capacitor/Console( 3847): File:  - Line 334 - Msg: undefined
+12-16 23:49:16.267 I/Capacitor/Console( 3847): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:16.623 I/Capacitor/Console( 3847): File:  - Line 334 - Msg: undefined
+12-16 23:49:16.623 I/Capacitor/Console( 3847): File:  - Line 334 - Msg: undefined
+12-16 23:49:16.632 I/Capacitor/Console( 3847): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:16.654 I/Capacitor/Console( 3847): File:  - Line 334 - Msg: undefined
+12-16 23:49:19.271 I/Capacitor/Console( 3847): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:19.274 I/Capacitor/Console( 3847): File:  - Line 334 - Msg: undefined
+12-16 23:49:20.547 I/Capacitor/Console( 3847): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:20.567 I/Capacitor/Console( 3847): File:  - Line 334 - Msg: {"saveGallery":"prompt","readExternalStorage":"prompt","camera":"prompt","photos":"granted"}
+12-16 23:49:20.567 I/Capacitor/Console( 3847): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:20.575 I/Capacitor/Console( 3847): File:  - Line 334 - Msg: {"value":null}
+12-16 23:49:21.822 I/Capacitor/Console( 3847): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:21.909 I/Capacitor/Console( 3847): File:  - Line 334 - Msg: undefined
+12-16 23:49:21.911 I/Capacitor/Console( 3847): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:28.297 I/Capacitor/Console( 3847): File:  - Line 334 - Msg: {"saveGallery":"prompt","readExternalStorage":"prompt","camera":"granted","photos":"granted"}
+12-16 23:49:28.299 I/Capacitor/Console( 3847): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:39.193 I/Capacitor/Console( 3847): File:  - Line 334 - Msg: {"type":0,"uri":"/data/user/0/cl.ipss.mistareas/cache/PIC_20261216_234928.jpg","thumbnail":"/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADb/2wBDAAoHBwgHBgoICAgLCgoLDhgQDg0NDh0VFhEYIx8lJCIfIiEmKzcvJik0KSEiMEExNDk7Pj4+JS5ESUM8SDc9Pjv/2wBDAQoLCw4NDhwQEBw7KCIoOzs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozv/wAARCAQAAwADASIAAhEBAxEB/8QAGwABAAIDAQEAAAAAAAAAAAAAAAQFAwYHAQL/xABFEAEAAAMCBQ8JBwUBAQEAAAAAAQIDBFIFFFSh0QYREhUxMzQ1U3FzkZOy0hYXNnKBgpKjwQcTMkFRdLEhImFl4qIkQ//EABoBAQACAwEAAAAAAAAAAAAAAAAEBQEDBgL/xAAtEQEAAQEGBQQDAAMBAQAAAAAAAQIDBBIVM1EFERQxMhNSYXEhNIEiQaEjQv/aAAwDAQACEQMRAD8A7EA9PQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPJ5tjLr62uxffxu50a1vVlZVYapGYYfv43c59/G7nauvsNxmGH7+N3Ox1rVNJLCMssNfX/M6+w3OaUIGP1bsnVHSY/VuydUWMwu+7zjhPEDH6t2TqjpMfq3ZOqOkzC77mOE8QMfq3ZOqOkx+rdk6omYXfcxwniBj9W7J1R0mP1bsnVHSZhd9zHCeIGP1bsnVHSY/VuydUTMLvuY4TxAx+rdk6o6TH6t2TqjpMwu+5jhPEDH6t2TqjpMfq3ZOqJmF33McJ4gY/VuydUdJj9W7J1R0mYXfcxwniBj9W7J1R0mP1bsnVEzC77mOE8QMfq3ZOqOkx+rdk6o6TMLvuY4TxAx+rdk6o6TH6t2TqiZhd9zHCeIGP1bsnVHSY/VuydUdJmF33McJ4gY/VuydUdJj9W7J1RMwu+5jhPEDH6t2TqjpMfq3ZOqOkzC77mOE8QMfq3ZOqOkx+rdk6omYXfcxwniBj9W7J1R0mP1bsnVHSZhd9zHCeIGP1bsnVHSY/VuydUTMLvuY4TxAx+rdk6o6TH6t2TqjpMwu+5jhPEDH6t2TqjpMfq3ZOqJmF33McJ4gY/VuydUdJj9W7J1R0mYXfcxwniBj9W7J1R0mP1bsnVEzC77mOE8QMfq3ZOqOkx+rdk6o6TMLvuY4TxAx+rdk6o6TH6t2TqiZhd9zHCeIGP1bsnVHSY/VuydUdJmF33McJ4gY/VuydUdJj9W7J1RMwu+5jhPEDH6t2TqjpMfq3ZOqOkzC77mOE8QMfq3ZOqOkx+rdk6omYXfcxwniBj9W7J1R0mP1bsnVHSZhd9zHCeIGP1bsnVHSY/VuydUTMLvuY4TxAx+rdk6o6TH6t2TqjpMwu+5jhPEDH6t2TqjpMfq3ZOqJmF33McJ4Ce9AAAAAAAAAAAAAAAAAAAAAAAAAAPitvcUdIrb3FHc/xHW/gAK8GK0fghzsrFaPwQ5
+12-16 23:49:39.406 I/chromium( 3899): [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-16 23:49:39.563 I/chromium( 3899): [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-16 23:49:41.641 I/Capacitor/Console( 3847): File: https://localhost/chunk-Dk2AdCnm.js - Line 7 - Msg: [MisTareas][camara] Foto lista: 7 KB
+12-16 23:49:44.123 I/AndroidRuntime( 3673): VM exiting with result code 0.
+12-16 23:49:44.522 I/AndroidRuntime( 3899): VM exiting with result code 0, cleanup skipped.
+12-16 23:49:44.526 I/ActivityManager(  558): Killing 3899:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a212i1 (adj 0): isolated not needed

@@ -1,0 +1,57 @@
+12-16 23:49:09.603 D/AndroidRuntime( 4860): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-16 23:49:09.611 I/AndroidRuntime( 4860): Using default boot image
+12-16 23:49:09.611 I/AndroidRuntime( 4860): Leaving lock profiling enabled
+12-16 23:49:09.755 D/nativeloader( 4860): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-16 23:49:09.810 D/AndroidRuntime( 4860): Calling main entry com.android.commands.am.Am
+12-16 23:49:16.124 I/ActivityManager(  517): Start proc 5060:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {cl.ipss.mistareas/org.chromium.content.app.SandboxedProcessService0:0}
+12-16 23:49:16.364 I/ActivityManager(  517): Start proc 5094:com.google.android.webview:webview_apk/u0a134 for service {com.google.android.webview/org.chromium.android_webview.nonembedded.AwComponentUpdateService}
+12-16 23:49:16.370 I/cr_WebViewApkApp( 5060): Launched version=113.0.5672.136 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-16 23:49:16.926 W/cr_AWNetworkFetcherTask( 5094): 	at org.chromium.android_webview.nonembedded.NetworkFetcherTask.download(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:48)
+12-16 23:49:18.020 E/Capacitor/Console( 4976): File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read properties of null (reading 'style')
+12-16 23:49:19.846 I/Capacitor/Console( 4976): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:19.859 I/Capacitor/Console( 4976): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:19.861 I/Capacitor/Console( 4976): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:19.929 I/Capacitor/Console( 4976): File: https://localhost/chunk-Dk2AdCnm.js - Line 7 - Msg: [MisTareas][app] La aplicación terminó de iniciar
+12-16 23:49:19.969 I/cr_CronetUrlRequestContext( 4353): destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@42c4a04
+12-16 23:49:19.986 I/Capacitor/Console( 4976): File:  - Line 334 - Msg: {"value":null}
+12-16 23:49:19.987 I/Capacitor/Console( 4976): File:  - Line 334 - Msg: {"saveGallery":"prompt","readExternalStorage":"prompt","camera":"prompt","photos":"granted"}
+12-16 23:49:19.988 I/Capacitor/Console( 4976): File:  - Line 334 - Msg: {"coarseLocation":"prompt","location":"prompt"}
+12-16 23:49:20.105 I/Capacitor/Console( 4976): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:25.069 I/HeterodyneSyncScheduler( 1392): Scheduling Phenotype for a PhenotypeSyncImmediately(6, org.chromium.net.cronet) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-16 23:50:01.862 I/Capacitor/Console( 4976): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:02.056 I/Capacitor/Console( 4976): File:  - Line 334 - Msg: {"value":null}
+12-16 23:50:02.306 I/Capacitor/Console( 4976): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:02.327 I/Capacitor/Console( 4976): File:  - Line 334 - Msg: {"value":null}
+12-16 23:50:02.328 I/Capacitor/Console( 4976): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:02.344 I/Capacitor/Console( 4976): File:  - Line 334 - Msg: {"value":null}
+12-16 23:50:02.345 I/Capacitor/Console( 4976): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:02.459 I/Capacitor/Console( 4976): File:  - Line 334 - Msg: {"value":null}
+12-16 23:50:02.463 I/Capacitor/Console( 4976): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:02.513 I/Capacitor/Console( 4976): File:  - Line 334 - Msg: undefined
+12-16 23:50:02.514 I/Capacitor/Console( 4976): File: https://localhost/chunk-Dk2AdCnm.js - Line 7 - Msg: [MisTareas][tareas] Se cargaron 0 tarea(s) del dispositivo
+12-16 23:50:02.517 I/Capacitor/Console( 4976): File: https://localhost/chunk-Dk2AdCnm.js - Line 7 - Msg: [MisTareas][auth] Cuenta creada. Se envió el correo de verificación
+12-16 23:50:02.617 I/Capacitor/Console( 4976): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:02.866 I/Capacitor/Console( 4976): File:  - Line 334 - Msg: {"value":null}
+12-16 23:50:02.868 I/Capacitor/Console( 4976): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:02.960 I/Capacitor/Console( 4976): File:  - Line 334 - Msg: {"value":null}
+12-16 23:50:02.969 I/Capacitor/Console( 4976): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:02.977 I/Capacitor/Console( 4976): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:03.095 I/Capacitor/Console( 4976): File:  - Line 334 - Msg: {"value":"true"}
+12-16 23:50:03.105 I/Capacitor/Console( 4976): File: https://localhost/chunk-Dk2AdCnm.js - Line 7 - Msg: [MisTareas][tareas] Se cargaron 0 tarea(s) del dispositivo
+12-16 23:50:03.338 I/Capacitor/Console( 4976): File:  - Line 334 - Msg: undefined
+12-16 23:50:03.680 I/Capacitor/Console( 4976): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:03.919 I/Capacitor/Console( 4976): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:04.100 I/Capacitor/Console( 4976): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:04.153 I/Capacitor/Console( 4976): File:  - Line 334 - Msg: {"value":null}
+12-16 23:50:04.159 I/Capacitor/Console( 4976): File:  - Line 334 - Msg: {"value":null}
+12-16 23:50:04.160 I/Capacitor/Console( 4976): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:04.227 I/Capacitor/Console( 4976): File:  - Line 334 - Msg: undefined
+12-16 23:50:04.230 I/Capacitor/Console( 4976): File:  - Line 334 - Msg: {"value":null}
+12-16 23:50:04.231 I/Capacitor/Console( 4976): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:04.237 I/Capacitor/Console( 4976): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:04.264 I/Capacitor/Console( 4976): File:  - Line 334 - Msg: undefined
+12-16 23:50:04.265 I/Capacitor/Console( 4976): File:  - Line 334 - Msg: undefined
+12-16 23:50:04.266 I/Capacitor/Console( 4976): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:04.276 I/Capacitor/Console( 4976): File:  - Line 350 - Msg: [object Object]
+12-16 23:50:04.298 I/Capacitor/Console( 4976): File:  - Line 334 - Msg: undefined
+12-16 23:50:04.304 I/Capacitor/Console( 4976): File:  - Line 334 - Msg: undefined

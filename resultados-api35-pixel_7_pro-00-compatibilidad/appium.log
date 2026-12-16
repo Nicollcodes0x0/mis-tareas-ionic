@@ -1,0 +1,167 @@
+dbug Appium Creating hash file directory: /home/runner/work/mis-tareas-ionic/mis-tareas-ionic/node_modules/.cache/appium
+[38;5;112m[Appium][0m Welcome to Appium v4.1.0 (REV d687c4490049a4de155616cb343aef7293f60666)
+[38;5;112m[Appium][0m Non-default server args:
+[38;5;112m[Appium][0m { relaxedSecurityEnabled: [33mtrue[39m }
+[38;5;112m[Appium][0m Enabling relaxed security. All insecure features will be enabled unless explicitly disabled by --deny-insecure
+[38;5;112m[Appium][0m Attempting to load driver uiautomator2...
+[38;5;86m[HTTP][0m Appium REST http interface listener started on http://0.0.0.0:4723
+[38;5;86m[HTTP][0m You can provide the following URLs in your client code to connect to this server:
+	http://127.0.0.1:4723/ (only accessible from the same host)
+	http://10.1.0.44:4723/
+[38;5;112m[Appium][0m You have enabled CORS requests from any host. Be careful not to visit sites which could maliciously try to start Appium sessions on your machine
+[38;5;112m[Appium][0m Available drivers:
+[38;5;112m[Appium][0m   - uiautomator2@10.8.6 (automationName 'UiAutomator2')
+[38;5;112m[Appium][0m No plugins have been installed. Use the "appium plugin" command to install the one(s) you want to use.
+[38;5;86m[HTTP][0m --> GET /status 
+[38;5;86m[HTTP][0m <-- GET /status 200 7 ms - 199
+[38;5;86m[HTTP][0m --> POST /session {"capabilities":{"alwaysMatch":{"platformName":"Android","appium:automationName":"UiAutomator2","appium:udid":"emulator-5554","appium:app":"/home/runner/work/mis-tareas-ionic/mis-tareas-ionic/android/app/build/outputs/apk/debug/app-debug.apk","appium:appPackage":"cl.ipss.mistareas","appium:appActivity":".MainActivity","appium:noReset":false,"appium:autoGrantPermissions":false,"appium:chromedriverAutodownload":true,"appium:ensureWebviewsHavePages":true,"appium:nativeWebScreenshot":true,"appium:newCommandTimeout":240,"appium:adbExecTimeout":60000,"appium:uiautomator2ServerInstallTimeout":120000},"firstMatch":[{}]}}
+[38;5;112m[Appium][0m Attempting to find matching driver for automationName 'UiAutomator2' and platformName 'Android'
+[38;5;112m[Appium][0m The 'uiautomator2' driver was installed and matched caps.
+[38;5;112m[Appium][0m Will require it at /home/runner/work/mis-tareas-ionic/mis-tareas-ionic/node_modules/appium-uiautomator2-driver
+[38;5;189m[AppiumDriver@b17a][0m Appium v4.1.0 creating new AndroidUiautomator2Driver (v10.8.6) session
+[38;5;189m[AppiumDriver@b17a][0m Checking BaseDriver versions for Appium and AndroidUiautomator2Driver
+[38;5;189m[AppiumDriver@b17a][0m Appium's BaseDriver version is 11.0.3
+[38;5;189m[AppiumDriver@b17a][0m AndroidUiautomator2Driver's BaseDriver version is 11.0.3
+[38;5;189m[AppiumDriver@b17a][0m Enabling relaxed security for this session as per the server configuration. All insecure features will be enabled unless explicitly disabled by --deny-insecure
+[38;5;-137m[AndroidUiautomator2Driver@e049][0m The following provided capabilities were not recognized by this driver:
+[38;5;-137m[AndroidUiautomator2Driver@e049][0m   chromedriverAutodownload
+[38;5;164m[3056701b][0m[38;5;-137m[AndroidUiautomator2Driver@e049][0m Session created with session id: 3056701b-cc03-46dc-9e21-cf7c63887ca3
+[38;5;164m[3056701b][0m[38;5;229m[ADB][0m Found 6 'build-tools' folders under '/usr/local/lib/android/sdk' (newest first):
+[38;5;164m[3056701b][0m[38;5;229m[ADB][0m     /usr/local/lib/android/sdk/build-tools/37.0.0
+[38;5;164m[3056701b][0m[38;5;229m[ADB][0m     /usr/local/lib/android/sdk/build-tools/36.1.0
+[38;5;164m[3056701b][0m[38;5;229m[ADB][0m     /usr/local/lib/android/sdk/build-tools/36.0.0
+[38;5;164m[3056701b][0m[38;5;229m[ADB][0m     /usr/local/lib/android/sdk/build-tools/35.0.1
+[38;5;164m[3056701b][0m[38;5;229m[ADB][0m     /usr/local/lib/android/sdk/build-tools/35.0.0
+[38;5;164m[3056701b][0m[38;5;229m[ADB][0m     /usr/local/lib/android/sdk/build-tools/34.0.0
+[38;5;164m[3056701b][0m[38;5;229m[ADB][0m Using 'adb' from '/usr/local/lib/android/sdk/platform-tools/adb'
+[38;5;164m[3056701b][0m[38;5;-137m[AndroidUiautomator2Driver@e049][0m Retrieving device list
+[38;5;164m[3056701b][0m[38;5;-137m[AndroidUiautomator2Driver@e049][0m Using device: emulator-5554
+[38;5;164m[3056701b][0m[38;5;123m[BaseDriver][0m Subscribing e0498383-4916-466d-8ebe-963860a53fe7 to topic 'uiautomator2:sessionUdidClaimed'
+[38;5;164m[3056701b][0m[38;5;123m[BaseDriver][0m Subscribing e0498383-4916-466d-8ebe-963860a53fe7 to topic 'uiautomator2:sessionUdidContended'
+[38;5;164m[3056701b][0m[38;5;123m[BaseDriver][0m Subscribing e0498383-4916-466d-8ebe-963860a53fe7 to topic 'uiautomator2:sessionUdidReleased'
+[38;5;164m[3056701b][0m[38;5;123m[BaseDriver][0m Unsubscribing e0498383-4916-466d-8ebe-963860a53fe7 from topic 'uiautomator2:sessionUdidContended'
+[38;5;164m[3056701b][0m[38;5;123m[BaseDriver][0m Unsubscribing e0498383-4916-466d-8ebe-963860a53fe7 from topic 'uiautomator2:sessionUdidReleased'
+[38;5;164m[3056701b][0m[38;5;229m[ADB][0m Using 'adb' from '/usr/local/lib/android/sdk/platform-tools/adb'
+[38;5;164m[3056701b][0m[38;5;123m[BaseDriver][0m Using local app '/home/runner/work/mis-tareas-ionic/mis-tareas-ionic/android/app/build/outputs/apk/debug/app-debug.apk'
+[38;5;164m[3056701b][0m[38;5;229m[ADB][0m Getting device platform version
+[38;5;164m[3056701b][0m[38;5;-137m[AndroidUiautomator2Driver@e049][0m Relaxing hidden api policy
+[38;5;164m[3056701b][0m[38;5;229m[ADB][0m The installation of 'settings_apk-debug.apk' took 1033ms
+[38;5;164m[3056701b][0m[38;5;229m[ADB][0m Using 'apksigner.jar' from '/usr/local/lib/android/sdk/build-tools/37.0.0/lib/apksigner.jar'
+[38;5;164m[3056701b][0m[38;5;-137m[AndroidUiautomator2Driver@e049][0m Server packages are going to be (re)installed
+[38;5;164m[3056701b][0m[38;5;229m[ADB][0m '/home/runner/work/mis-tareas-ionic/mis-tareas-ionic/android/app/build/outputs/apk/debug/app-debug.apk' is signed with a non-default certificate
+[38;5;164m[3056701b][0m[38;5;229m[ADB][0m The installation of 'appium-uiautomator2-server-debug-androidTest.apk' took 4135ms
+[38;5;164m[3056701b][0m[38;5;229m[ADB][0m The installation of 'appium-uiautomator2-server-v11.7.12.apk' took 6523ms
+[38;5;164m[3056701b][0m[38;5;229m[ADB][0m Adding packages ["io.appium.settings","io.appium.uiautomator2.server","io.appium.uiautomator2.server.test"] to Doze whitelist
+[38;5;164m[3056701b][0m[38;5;229m[ADB][0m The installation of 'app-debug.apk' took 6850ms
+[38;5;164m[3056701b][0m[38;5;-137m[AndroidUiautomator2Driver@e049][0m Starting UIAutomator2 server 11.7.12
+[38;5;164m[3056701b][0m[38;5;-137m[AndroidUiautomator2Driver@e049][0m Using UIAutomator2 server from '/home/runner/work/mis-tareas-ionic/mis-tareas-ionic/node_modules/appium-uiautomator2-driver/node_modules/appium-uiautomator2-server/apks/appium-uiautomator2-server-v11.7.12.apk' and test from '/home/runner/work/mis-tareas-ionic/mis-tareas-ionic/node_modules/appium-uiautomator2-driver/node_modules/appium-uiautomator2-server/apks/appium-uiautomator2-server-debug-androidTest.apk'
+[38;5;164m[3056701b][0m[38;5;-137m[AndroidUiautomator2Driver@e049][0m Waiting up to 30000ms for UiAutomator2 to be online...
+[38;5;164m[3056701b][0m[38;5;-137m[AndroidUiautomator2Driver@e049][0m socket hang up
+[38;5;164m[3056701b][0m[38;5;-137m[AndroidUiautomator2Driver@e049][0m socket hang up
+[38;5;164m[3056701b][0m[38;5;-137m[AndroidUiautomator2Driver@e049][0m socket hang up
+[38;5;164m[3056701b][0m[38;5;-137m[AndroidUiautomator2Driver@e049][0m socket hang up
+[38;5;164m[3056701b][0m[38;5;-137m[AndroidUiautomator2Driver@e049][0m socket hang up
+[38;5;164m[3056701b][0m[38;5;-137m[AndroidUiautomator2Driver@e049][0m socket hang up
+[38;5;164m[3056701b][0m[38;5;-137m[AndroidUiautomator2Driver@e049][0m socket hang up
+[38;5;164m[3056701b][0m[38;5;-137m[AndroidUiautomator2Driver@e049][0m socket hang up
+[38;5;164m[3056701b][0m[38;5;-137m[AndroidUiautomator2Driver@e049][0m socket hang up
+[38;5;164m[3056701b][0m[38;5;-137m[AndroidUiautomator2Driver@e049][0m socket hang up
+[38;5;164m[3056701b][0m[38;5;-137m[AndroidUiautomator2Driver@e049][0m socket hang up
+[38;5;164m[3056701b][0m[38;5;-137m[AndroidUiautomator2Driver@e049][0m Screen already unlocked, doing nothing
+[38;5;164m[3056701b][0m[38;5;-137m[AndroidUiautomator2Driver@e049][0m Starting 'cl.ipss.mistareas/.MainActivityand waiting for 'cl.ipss.mistareas/.MainActivity'
+[38;5;164m[3056701b][0m[38;5;123m[BaseDriver][0m Unsubscribing e0498383-4916-466d-8ebe-963860a53fe7 from topic 'uiautomator2:sessionUdidClaimed'
+[38;5;164m[3056701b][0m[38;5;123m[BaseDriver][0m Subscribing e0498383-4916-466d-8ebe-963860a53fe7 to topic 'uiautomator2:sessionUdidClaimed'
+[38;5;164m[3056701b][0m[38;5;189m[AppiumDriver@b17a][0m New AndroidUiautomator2Driver session created successfully, session 3056701b-cc03-46dc-9e21-cf7c63887ca3 added to master session list
+[38;5;86m[HTTP][0m <-- POST /session 200 30406 ms - 1565
+[38;5;164m[3056701b][0m[38;5;86m[HTTP][0m --> GET /session/3056701b-cc03-46dc-9e21-cf7c63887ca3/contexts 
+[38;5;86m[HTTP][0m <-- GET /session/3056701b-cc03-46dc-9e21-cf7c63887ca3/contexts 200 1586 ms - 52
+[38;5;164m[3056701b][0m[38;5;86m[HTTP][0m --> POST /session/3056701b-cc03-46dc-9e21-cf7c63887ca3/context {"name":"WEBVIEW_cl.ipss.mistareas"}
+[38;5;164m[3056701b][0m[38;5;193m[Chromedriver@bbf3][0m No Chromedrivers were found in '/home/runner/work/mis-tareas-ionic/mis-tareas-ionic/node_modules/appium-uiautomator2-driver/node_modules/appium-chromedriver/chromedriver/linux'
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '2.0/chromedriver_linux32.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '2.0/chromedriver_linux64.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '2.0/chromedriver_mac32.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '2.0/chromedriver_win32.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '2.1/chromedriver_linux32.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '2.1/chromedriver_linux64.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '2.1/chromedriver_mac32.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '2.1/chromedriver_win32.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '2.17/chromedriver_linux64.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '2.17/chromedriver_mac32.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '2.17/chromedriver_win32.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '2.2/chromedriver_linux32.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '2.2/chromedriver_linux64.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '2.2/chromedriver_mac32.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '2.2/chromedriver_win32.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '70.0.3538.16/chromedriver_linux64.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '70.0.3538.16/chromedriver_mac64.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '70.0.3538.16/chromedriver_win32.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '70.0.3538.67/chromedriver_linux64.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '70.0.3538.67/chromedriver_mac64.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '70.0.3538.67/chromedriver_win32.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '70.0.3538.97/chromedriver_linux64.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '70.0.3538.97/chromedriver_mac64.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '70.0.3538.97/chromedriver_win32.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '71.0.3578.137/chromedriver_linux64.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '71.0.3578.137/chromedriver_mac64.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '71.0.3578.137/chromedriver_win32.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '71.0.3578.30/chromedriver_linux64.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '71.0.3578.30/chromedriver_mac64.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '71.0.3578.30/chromedriver_win32.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '71.0.3578.33/chromedriver_linux64.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '71.0.3578.33/chromedriver_mac64.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '71.0.3578.33/chromedriver_win32.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '71.0.3578.80/chromedriver_linux64.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '71.0.3578.80/chromedriver_mac64.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '71.0.3578.80/chromedriver_win32.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '72.0.3626.69/chromedriver_linux64.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '72.0.3626.69/chromedriver_mac64.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '72.0.3626.69/chromedriver_win32.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '72.0.3626.7/chromedriver_linux64.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '72.0.3626.7/chromedriver_mac64.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '72.0.3626.7/chromedriver_win32.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '87.0.4280.87/chromedriver_linux64.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The entry '87.0.4280.87/chromedriver_mac64.zip' does not contain any notes. Skipping it
+[38;5;164m[3056701b][0m[38;5;204m[ChromedriverGoogleapisStorageClient][0m The total count of entries in the mapping: 546
+[38;5;164m[3056701b][0m[38;5;24m[ChromedriverChromelabsStorageClient][0m The total count of entries in the mapping: 13517
+[38;5;164m[3056701b][0m[38;5;-158m[ChromedriverStorageClient][0m Successfully synchronized 1 chromedriver
+[38;5;164m[3056701b][0m[38;5;193m[Chromedriver@bbf3][0m No mapping path provided
+[38;5;164m[3056701b][0m[38;5;193m[Chromedriver@bbf3][0m Set chromedriver binary as: /home/runner/work/mis-tareas-ionic/mis-tareas-ionic/node_modules/appium-uiautomator2-driver/node_modules/appium-chromedriver/chromedriver/linux/chromedriver-linux64_v124.0.6367.207
+[38;5;164m[3056701b][0m[38;5;193m[Chromedriver@bbf3][0m No old chromedrivers seem to exist
+[38;5;164m[3056701b][0m[38;5;193m[Chromedriver@bbf3][0m Spawning Chromedriver with: /home/runner/work/mis-tareas-ionic/mis-tareas-ionic/node_modules/appium-uiautomator2-driver/node_modules/appium-chromedriver/chromedriver/linux/chromedriver-linux64_v124.0.6367.207 --port=40613 --adb-port=5037 --verbose
+[38;5;164m[3056701b][0m[38;5;193m[Chromedriver@bbf3][0m Chromedriver version: 124.0.6367.207
+[38;5;164m[3056701b][0m[38;5;193m[Chromedriver@bbf3][0m Starting W3C Chromedriver session with capabilities: {
+  "capabilities": {
+    "alwaysMatch": {
+      "goog:chromeOptions": {
+        "androidPackage": "cl.ipss.mistareas",
+        "androidUseRunningApp": true,
+        "androidProcess": "cl.ipss.mistareas",
+        "androidDeviceSerial": "emulator-5554"
+      },
+      "goog:loggingPrefs": {
+        "browser": "ALL"
+      }
+    }
+  }
+}
+[38;5;86m[HTTP][0m <-- POST /session/3056701b-cc03-46dc-9e21-cf7c63887ca3/context 200 10854 ms - 14
+[38;5;164m[3056701b][0m[38;5;86m[HTTP][0m --> POST /session/3056701b-cc03-46dc-9e21-cf7c63887ca3/execute/sync {"script":"mobile: shell","args":[{"command":"dumpsys","args":["package","com.google.android.webview"],"timeout":30000}]}
+[38;5;164m[3056701b][0m[38;5;86m[HTTP][0m <-- POST /session/3056701b-cc03-46dc-9e21-cf7c63887ca3/execute/sync 200 130 ms - 10939
+[38;5;164m[3056701b][0m[38;5;86m[HTTP][0m --> POST /session/3056701b-cc03-46dc-9e21-cf7c63887ca3/execute/sync {"script":"\n            function webdriverioPolyfill() {\n  var __defProp = Object.defineProperty;\n  var __name = function(target, _value) {\n    return __defProp(target, \"name\", { value: _value, configurable: true });\n  };\n  var __globalThis = typeof globalThis === \"object\" && globalThis || typeof window === \"object\" && window;\n  __globalThis.__name = __name;\n}\n            webdriverioPolyfill();\n            return (() => document.body.innerText).apply(null, arguments)\n        ","args":[]}
+[38;5;164m[3056701b][0m[38;5;86m[HTTP][0m <-- POST /session/3056701b-cc03-46dc-9e21-cf7c63887ca3/execute/sync 200 24 ms - 337
+[38;5;164m[3056701b][0m[38;5;86m[HTTP][0m --> GET /session/3056701b-cc03-46dc-9e21-cf7c63887ca3/screenshot 
+[38;5;164m[3056701b][0m[38;5;86m[HTTP][0m <-- GET /session/3056701b-cc03-46dc-9e21-cf7c63887ca3/screenshot 200 700 ms - 556896
+[38;5;164m[3056701b][0m[38;5;86m[HTTP][0m --> POST /session/3056701b-cc03-46dc-9e21-cf7c63887ca3/element {"using":"css selector","value":"ion-app"}
+[38;5;164m[3056701b][0m[38;5;-137m[AndroidUiautomator2Driver@e049][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;164m[3056701b][0m[38;5;86m[HTTP][0m <-- POST /session/3056701b-cc03-46dc-9e21-cf7c63887ca3/element 200 24 ms - 126
+[38;5;164m[3056701b][0m[38;5;86m[HTTP][0m --> POST /session/3056701b-cc03-46dc-9e21-cf7c63887ca3/elements {"using":"css selector","value":"ion-app"}
+[38;5;164m[3056701b][0m[38;5;-137m[AndroidUiautomator2Driver@e049][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;164m[3056701b][0m[38;5;86m[HTTP][0m <-- POST /session/3056701b-cc03-46dc-9e21-cf7c63887ca3/elements 200 27 ms - 128
+[38;5;164m[3056701b][0m[38;5;86m[HTTP][0m --> DELETE /session/3056701b-cc03-46dc-9e21-cf7c63887ca3 
+[38;5;164m[3056701b][0m[38;5;123m[BaseDriver][0m Unsubscribing e0498383-4916-466d-8ebe-963860a53fe7 from topic 'uiautomator2:sessionUdidClaimed'
+[38;5;164m[3056701b][0m[38;5;-137m[AndroidUiautomator2Driver@e049][0m Restoring hidden api policy to the device default configuration
+[38;5;164m[3056701b][0m[38;5;189m[AppiumDriver@b17a][0m Removing session 3056701b-cc03-46dc-9e21-cf7c63887ca3 from our master session list
+[38;5;164m[3056701b][0m[38;5;86m[HTTP][0m <-- DELETE /session/3056701b-cc03-46dc-9e21-cf7c63887ca3 200 1284 ms - 14
+[38;5;112m[Appium][0m Received SIGTERM - shutting down
+[38;5;86m[HTTP][0m Closing Appium HTTP server
+[38;5;86m[HTTP][0m Appium HTTP server has been successfully closed after 0ms

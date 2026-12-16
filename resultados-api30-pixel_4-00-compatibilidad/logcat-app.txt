@@ -1,0 +1,15 @@
+12-16 23:48:25.453 D/AndroidRuntime( 5616): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-16 23:48:25.460 I/AndroidRuntime( 5616): Using default boot image
+12-16 23:48:25.461 I/AndroidRuntime( 5616): Leaving lock profiling enabled
+12-16 23:48:25.569 D/AndroidRuntime( 5616): Calling main entry com.android.commands.am.Am
+12-16 23:48:27.036 I/ActivityManager(  490): Start proc 5711:com.google.android.webview:webview_service/u0a145 for service {com.google.android.webview/org.chromium.android_webview.services.VariationsSeedServer}
+12-16 23:48:27.057 E/chromium( 5682): [ERROR:filesystem_posix.cc(62)] mkdir /data/user/0/cl.ipss.mistareas/cache/WebView/Crashpad: No such file or directory (2)
+12-16 23:48:27.060 I/ActivityManager(  490): Start proc 5720:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {cl.ipss.mistareas/org.chromium.content.app.SandboxedProcessService0:0}
+12-16 23:48:27.766 E/Capacitor/Console( 5682): File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read property 'style' of null
+12-16 23:48:27.768 E/Capacitor/Console( 5682): File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read property 'style' of null
+12-16 23:48:27.768 E/Capacitor/Console( 5682): File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read property 'style' of null
+12-16 23:48:27.824 E/Capacitor/Console( 5682): File: https://localhost/assets/compatibilidad.js - Line 15 - Msg: [MisTareas][compatibilidad] WebView 83 es demasiado antiguo. Se necesita la versión 107 o superior.
+12-16 23:48:27.833 E/Capacitor/Console( 5682): File: https://localhost/ - Line 813 - Msg: SyntaxError: Unexpected token '='
+12-16 23:48:27.835 E/Capacitor/Console( 5682): File: https://localhost/main-YDSTSU75.js - Line 1 - Msg: Uncaught SyntaxError: Unexpected token '='
+12-16 23:48:34.803 I/AndroidRuntime( 5616): VM exiting with result code 0.
+12-16 23:48:34.874 I/ActivityManager(  490): Killing 5720:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a170i0 (adj 0): isolated not needed

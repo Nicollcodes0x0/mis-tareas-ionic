@@ -1,0 +1,27 @@
+
+Auditoría de seguridad · Mis Tareas
+
+┌─────────┬──────────────────┬─────────────────────────────────────────────────────────────────────┬───────────┐
+│ (index) │ Categoría        │ Control                                                             │ Resultado │
+├─────────┼──────────────────┼─────────────────────────────────────────────────────────────────────┼───────────┤
+│ 0       │ 'MASVS-CODE'     │ 'Dependencias de producción (npm audit)'                            │ 'OK'      │
+│ 1       │ 'MASVS-STORAGE'  │ 'Secretos escritos en el código fuente'                             │ 'OK'      │
+│ 2       │ 'MASVS-CODE'     │ 'Código peligroso (innerHTML, eval, localStorage directo)'          │ 'OK'      │
+│ 3       │ 'MASVS-CRYPTO'   │ 'Algoritmo de cifrado (AES-GCM 256 con IV aleatorio)'               │ 'OK'      │
+│ 4       │ 'MASVS-STORAGE'  │ 'Tareas guardadas cifradas en el dispositivo'                       │ 'OK'      │
+│ 5       │ 'MASVS-STORAGE'  │ 'El registro de depuración oculta datos sensibles'                  │ 'OK'      │
+│ 6       │ 'MASVS-PLATFORM' │ 'Política de seguridad de contenido (CSP)'                          │ 'OK'      │
+│ 7       │ 'MASVS-PLATFORM' │ 'La compilación no agrega scripts en línea (compatible con la CSP)' │ 'OK'      │
+│ 8       │ 'MASVS-NETWORK'  │ 'APIs externas solo por HTTPS (producción)'                         │ 'OK'      │
+│ 9       │ 'MASVS-AUTH'     │ 'Producción usa Firebase real (no el emulador)'                     │ 'ALERTA'  │
+│ 10      │ 'MASVS-NETWORK'  │ 'Capacitor sin contenido mixto ni tráfico sin cifrar'               │ 'OK'      │
+│ 11      │ 'MASVS-STORAGE'  │ 'Copias de seguridad desactivadas (allowBackup)'                    │ 'OK'      │
+│ 12      │ 'MASVS-PLATFORM' │ 'La app no se marca como depurable en el manifiesto'                │ 'OK'      │
+│ 13      │ 'MASVS-PLATFORM' │ 'Componentes exportados'                                            │ 'OK'      │
+│ 14      │ 'MASVS-NETWORK'  │ 'Configuración de seguridad de red de Android'                      │ 'OK'      │
+│ 15      │ 'MASVS-PLATFORM' │ 'Solo los permisos necesarios'                                      │ 'OK'      │
+└─────────┴──────────────────┴─────────────────────────────────────────────────────────────────────┴───────────┘
+[ALERTA] Producción usa Firebase real (no el emulador): Aún no se pegó la configuración del proyecto Firebase en environment.prod.ts
+
+16 controles · 15 OK · 1 alerta(s) · 0 falla(s)
+Reporte guardado en reportes/auditoria-2026-12-16.md

@@ -1,0 +1,37 @@
+12-16 23:49:09.240 D/AndroidRuntime( 4782): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-16 23:49:09.244 I/AndroidRuntime( 4782): Using default boot image
+12-16 23:49:09.245 I/AndroidRuntime( 4782): Leaving lock profiling enabled
+12-16 23:49:09.321 D/nativeloader( 4782): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-16 23:49:09.378 D/AndroidRuntime( 4782): Calling main entry com.android.commands.am.Am
+12-16 23:49:13.127 I/ActivityManager(  521): Start proc 4958:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {cl.ipss.mistareas/org.chromium.content.app.SandboxedProcessService0:0}
+12-16 23:49:13.208 E/chromium( 4892): [ERROR:simple_file_enumerator.cc(21)] opendir /data/user/0/cl.ipss.mistareas/cache/WebView/Default/HTTP Cache/Code Cache/js: No such file or directory (2)
+12-16 23:49:13.208 E/chromium( 4892): [ERROR:simple_index_file.cc(614)] Could not reconstruct index from disk
+12-16 23:49:13.208 E/chromium( 4892): [ERROR:simple_file_enumerator.cc(21)] opendir /data/user/0/cl.ipss.mistareas/cache/WebView/Default/HTTP Cache/Code Cache/wasm: No such file or directory (2)
+12-16 23:49:13.208 E/chromium( 4892): [ERROR:simple_index_file.cc(614)] Could not reconstruct index from disk
+12-16 23:49:13.254 I/cr_WebViewApkApp( 4958): Launched version=113.0.5672.136 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-16 23:49:13.302 I/ActivityManager(  521): Start proc 4999:com.google.android.webview:webview_apk/u0a133 for service {com.google.android.webview/org.chromium.android_webview.nonembedded.AwComponentUpdateService}
+12-16 23:49:13.653 W/cr_AWNetworkFetcherTask( 4999): 	at org.chromium.android_webview.nonembedded.NetworkFetcherTask.download(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:48)
+12-16 23:49:16.178 I/Capacitor/Console( 4892): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:16.185 I/Capacitor/Console( 4892): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:16.193 I/Capacitor/Console( 4892): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:16.236 I/Capacitor/Console( 4892): File: https://localhost/chunk-Dk2AdCnm.js - Line 7 - Msg: [MisTareas][app] La aplicación terminó de iniciar
+12-16 23:49:16.299 I/Capacitor/Console( 4892): File:  - Line 334 - Msg: {"value":null}
+12-16 23:49:16.300 I/Capacitor/Console( 4892): File:  - Line 334 - Msg: {"saveGallery":"prompt","readExternalStorage":"prompt","camera":"prompt","photos":"granted"}
+12-16 23:49:16.308 I/Capacitor/Console( 4892): File:  - Line 334 - Msg: {"coarseLocation":"prompt","location":"prompt"}
+12-16 23:49:16.349 I/Capacitor/Console( 4892): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:17.319 I/cr_CronetUrlRequestContext( 4236): destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@a4f1551
+12-16 23:49:21.233 I/HeterodyneSyncScheduler( 1431): Scheduling Phenotype for a PhenotypeSyncImmediately(6, org.chromium.net.cronet) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-16 23:49:33.722 W/cr_AwContents( 4892): 	at org.chromium.android_webview.AwContents.m(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:10)
+12-16 23:49:33.722 W/cr_AwContents( 4892): 	at org.chromium.android_webview.AwContents.h(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:2)
+12-16 23:49:33.722 W/cr_AwContents( 4892): 	at com.android.webview.chromium.WebViewChromium.evaluateJavaScript(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:37)
+12-16 23:49:34.035 E/Capacitor/Console( 4892): File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read properties of null (reading 'style')
+12-16 23:49:34.590 I/Capacitor/Console( 4892): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:34.603 I/Capacitor/Console( 4892): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:34.610 I/Capacitor/Console( 4892): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:34.629 I/Capacitor/Console( 4892): File: https://localhost/chunk-Dk2AdCnm.js - Line 7 - Msg: [MisTareas][app] La aplicación terminó de iniciar
+12-16 23:49:34.646 I/Capacitor/Console( 4892): File:  - Line 334 - Msg: {"value":null}
+12-16 23:49:34.664 I/Capacitor/Console( 4892): File:  - Line 334 - Msg: {"saveGallery":"prompt","readExternalStorage":"prompt","camera":"prompt","photos":"granted"}
+12-16 23:49:34.731 I/Capacitor/Console( 4892): File:  - Line 334 - Msg: {"coarseLocation":"prompt","location":"prompt"}
+12-16 23:49:34.747 I/Capacitor/Console( 4892): File:  - Line 350 - Msg: [object Object]
+12-16 23:49:54.905 I/AndroidRuntime( 4782): VM exiting with result code 0.
+12-16 23:49:55.566 I/ActivityManager(  521): Killing 4958:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a195i0 (adj 0): isolated not needed
