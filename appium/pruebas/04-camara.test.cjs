@@ -19,7 +19,7 @@ describe('Cámara en el emulador', () => {
   test('pide el permiso de cámara y abre la cámara del sistema', async () => {
     await tocar(driver, 'ion-button[data-prueba="tomar-foto"]');
     await responderAlerta(driver, 'Continuar');
-    expect(await responderPermiso(driver, 'permitir')).toBe(true);
+    expect(await responderPermiso(driver, 'permitir', 15_000, '09-permiso-camara')).toBe(true);
 
     await irANativo(driver);
     await driver.waitUntil(async () => (await driver.getCurrentPackage()) !== PAQUETE, {
@@ -27,7 +27,7 @@ describe('Cámara en el emulador', () => {
       timeoutMsg: 'No se abrió la aplicación de cámara',
     });
     console.log(`Cámara abierta: ${await driver.getCurrentPackage()}`);
-    await capturar(driver, '09-camara-abierta');
+    await capturar(driver, '09b-camara-abierta');
   });
 
   test('toma la foto con la cámara del emulador; si no se puede, al cancelar la app vuelve sin errores', async () => {

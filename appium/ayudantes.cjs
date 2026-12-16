@@ -149,7 +149,7 @@ async function cerrarDialogosSistema(driver) {
  * Responde el diálogo de permisos de Android (es nativo, no está en el WebView).
  * Devuelve false si el diálogo no apareció.
  */
-async function responderPermiso(driver, respuesta = 'permitir', timeout = 15_000) {
+async function responderPermiso(driver, respuesta = 'permitir', timeout = 15_000, nombreCaptura = null) {
   await irANativo(driver);
   const xpath =
     respuesta === 'permitir'
@@ -161,6 +161,7 @@ async function responderPermiso(driver, respuesta = 'permitir', timeout = 15_000
     await cerrarDialogosSistema(driver);
     const boton = await driver.$(xpath);
     if (await boton.isDisplayed().catch(() => false)) {
+      if (nombreCaptura) await capturar(driver, nombreCaptura);
       await boton.click();
       aparecio = true;
       break;

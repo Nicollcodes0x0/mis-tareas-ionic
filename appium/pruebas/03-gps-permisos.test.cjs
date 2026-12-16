@@ -23,9 +23,7 @@ describe('GPS y permisos de ubicación en el emulador', () => {
     await guardarTarea(driver);
     await capturar(driver, '05-explicacion-ubicacion');
     await responderAlerta(driver, 'Continuar');
-    await new Promise(r => setTimeout(r, 1500));
-    await capturar(driver, '06-permiso-android');
-    expect(await responderPermiso(driver, 'permitir')).toBe(true);
+    expect(await responderPermiso(driver, 'permitir', 15_000, '06-permiso-android')).toBe(true);
 
     const tarea = await primeraTarea(driver);
     await driver.waitUntil(async () => (await tarea.getText()).includes('Tarea en Santiago'));
@@ -39,14 +37,13 @@ describe('GPS y permisos de ubicación en el emulador', () => {
     await new Promise(r => setTimeout(r, 3000));
     await escribirTarea(driver, 'Tarea en Valparaíso');
     await guardarTarea(driver);
-    // El permiso ya está concedido: no se vuelve a preguntar.
-    await esperarAviso(driver, 'Tarea agregada');
-    await driver.url('https://localhost/home');
-    const latitud = await driver.execute(() => {
-      const tarea = document.querySelector('app-home ion-item.tarea');
-      return tarea?.textContent ?? '';
-    });
-    expect(latitud).toContain('Tarea en Valparaíso');
+    // El permiso ya está concedido: no se vuelve a preguntar. Se espera a que la tarea aparezca en la lista.
+    await driver.waitUntil(
+      () => driver.execute(() => [...document.querySelectorAll('app-home ion-item.tarea')].some(t => t.textContent.includes('Valparaíso'))),
+      { timeout: 45_000, timeoutMsg: 'La tarea no apareció en la lista' },
+    );
+    const alertas = await driver.execute(() => document.querySelectorAll('ion-alert').length);
+    expect(alertas).toBe(0);
   });
 
   test('si se revoca el permiso, la tarea se guarda igual y avisa cómo activarlo', async () => {

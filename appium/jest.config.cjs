@@ -11,6 +11,7 @@ module.exports = {
   maxWorkers: 1,
   // En emuladores en la nube una prueba puede fallar por lentitud del sistema: se reintenta una vez.
   setupFilesAfterEnv: ['<rootDir>/reintentos.cjs'],
+  testSequencer: '<rootDir>/orden.cjs',
   globalSetup: '<rootDir>/inicio-global.cjs',
   globalTeardown: '<rootDir>/fin-global.cjs',
   verbose: true,
